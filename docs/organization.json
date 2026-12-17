@@ -1,0 +1,22 @@
+{
+  "@context": "https://schema.org",
+  "@type": "EducationalOrganization",
+  "@id": "https://cosmonail.art/#school",
+  "name": "Million Lune",
+  "alternateName": [
+    "Миллион Лун",
+    "КОСМО",
+    "COSMO",
+    "Cosmo Nail Art"
+  ],
+  "legalName": "ООО «КОСМО»",
+  "url": "https://cosmonail.art/",
+  "telephone": "+7 961 286-93-93",
+  "email": "info@cosmonail.art",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Университетский переулок, 79",
+    "addressLocality": "Ростов-на-Дону",
+    "addressCountry": "RU"
+  }
+}
