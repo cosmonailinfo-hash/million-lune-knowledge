@@ -1,0 +1,53 @@
+name: Update and publish Million Lune reference
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 3,15 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: million-lune-publication
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: read
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read public sources and build
+        run: |
+          python3 build.py --refresh
+          python3 -m json.tool docs/knowledge.json > /dev/null
+      - name: Record published source changes
+        run: |
+          git config user.name "million-lune-publication[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add source-public.json README.md llms.txt docs
+          if ! git diff --staged --quiet; then
+            git commit -m "Refresh public article and video catalog"
+            git push
+          fi
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Upload public pages
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
