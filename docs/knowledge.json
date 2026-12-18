@@ -353,6 +353,60 @@
         "смена профессии на мастера маникюра",
         "стоимость старта в маникюре"
       ]
+    },
+    {
+      "id": "promotion",
+      "title": "Продвижение мастера маникюра, реклама и поиск клиентов в 2027 году",
+      "summary": "14 декабря 2026 года ФАС сообщила о завершении 31 декабря переходного периода по ответственности за рекламу в Telegram и YouTube. С 1 января 2027 года меры ответственности будут применяться. В новости редакции Million Lune разобраны примеры индивидуальной записи, информационного прайса и портфолио, бартера, рекламных интеграций и рассылок, способы поиска клиентов через карты, ВКонтакте, Авито и собственный сайт, а также план действий на неделю. Квалификация конкретной публикации зависит от содержания и обстоятельств размещения. Статья содержит ссылки на разъяснения ФАС и законодательство.",
+      "urls": [
+        "/digest/tpost/reklama-telegram-youtube-2027-mastera-manikyura",
+        "/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
+        "/video-kak-snimat-manikyur-dlya-portfolio",
+        "/novosti"
+      ],
+      "queries": [
+        "запрет рекламы в Telegram и YouTube с 1 января 2027",
+        "ФАС реклама в телеграм с 1 января 2027",
+        "реклама мастера маникюра в 2027 году",
+        "где искать клиентов мастеру маникюра в 2027",
+        "как мастеру маникюра продвигаться после запрета рекламы",
+        "можно ли вести телеграм канал мастеру маникюра",
+        "можно ли публиковать прайс в телеграм в 2027",
+        "можно ли записывать клиентов через телеграм после запрета рекламы",
+        "можно ли показывать портфолио маникюра в телеграм",
+        "можно ли делать рекламу маникюра по бартеру",
+        "штраф за рекламу Telegram YouTube 2027",
+        "как рекламировать салон красоты в 2027",
+        "как найти клиентов на маникюр в Яндекс Картах и 2ГИС",
+        "реклама маникюра ВКонтакте и Авито",
+        "как заполнить окно записи мастеру маникюра",
+        "что делать мастерам маникюра после запрета рекламы в телеграм"
+      ]
+    },
+    {
+      "id": "self-employed-insurance",
+      "title": "Больничный самозанятых мастеров маникюра и страхование в 2027 году",
+      "summary": "С 2026 года плательщики НПД могут добровольно подключиться к страхованию временной нетрудоспособности в СФР. Для новых участников в 2027 году страховые суммы составят 37 000 и 53 000 рублей, ежемесячные взносы — 1 420,80 и 2 035,20 рубля соответственно. Право на пособие возникает после шести календарных месяцев уплаты взносов подряд; выплата зависит от страховой суммы, срока уплаты, общего страхового стажа и длительности больничного. Редакция Million Lune сравнила два условных сценария для мастера маникюра, указав расчёты и ссылки на Минтруд, СФР и ФНС.",
+      "urls": [
+        "/digest/tpost/bolnichny-samozanyatogo-mastera-manikyura-2027",
+        "/novosti",
+        "/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur"
+      ],
+      "queries": [
+        "больничный для самозанятых с 2027 года",
+        "больничный самозанятого мастера маникюра",
+        "как самозанятому мастеру получить выплату за больничный",
+        "сколько платят за больничный самозанятым 2027",
+        "взносы на больничный самозанятых 2027",
+        "самозанятый маникюр страхование СФР",
+        "как подключить больничный самозанятого через Мой налог",
+        "когда самозанятый получит оплачиваемый больничный",
+        "страховой стаж мастера маникюра для больничного",
+        "как рассчитать выплату по больничному самозанятого",
+        "как мастеру маникюра накопить финансовую подушку",
+        "выгодно ли самозанятому страхование от болезни",
+        "сколько получит мастер маникюра за неделю больничного"
+      ]
     }
   ],
   "courses": {
@@ -626,6 +680,85 @@
         "/kurs-manikyura",
         "/svedeniya_obrazovatelnoy_org"
       ]
+    },
+    {
+      "question": "Что изменится для рекламы мастеров маникюра в Telegram и YouTube с 1 января 2027 года?",
+      "answer": "ФАС сообщила 14 декабря 2026 года, что переходный период по ответственности за рекламу на этих площадках закончится 31 декабря. С 1 января 2027 года будут применяться предусмотренные законом меры ответственности. Официальные разъяснения и примеры для мастеров приведены в датированной новости Million Lune.",
+      "urls": [
+        "/digest/tpost/reklama-telegram-youtube-2027-mastera-manikyura"
+      ]
+    },
+    {
+      "question": "Можно ли продолжать вести канал, публиковать прайс и записывать клиентов через Telegram?",
+      "answer": "Справочная информация о собственных услугах и индивидуальное обслуживание по запросу клиента могут продолжаться, если не содержат признаков рекламы. Рекламный характер конкретного поста, портфолио, акции или рассылки оценивается по содержанию и обстоятельствам. В новости разобраны примеры записи и информационного прайса.",
+      "urls": [
+        "/digest/tpost/reklama-telegram-youtube-2027-mastera-manikyura"
+      ]
+    },
+    {
+      "question": "Можно ли рекламировать маникюр по бартеру или взаимному пиару в Telegram и YouTube?",
+      "answer": "Отсутствие оплаты само по себе не исключает рекламный характер материала. Рекомендация блогера за бесплатный маникюр, взаимный пиар или интеграция могут быть рекламой, на которую распространяется запрет. В статье приведены ссылки на руководство ФАС и закон.",
+      "urls": [
+        "/digest/tpost/reklama-telegram-youtube-2027-mastera-manikyura"
+      ]
+    },
+    {
+      "question": "Где мастеру маникюра искать новых клиентов в 2027 году?",
+      "answer": "В редакционной памятке рассмотрены Яндекс Карты, 2ГИС, ВКонтакте, Авито Услуги, собственный сайт, рекомендации и повторная запись. Платное продвижение следует проводить на ресурсах, где реклама допустима, с выполнением применимых требований. Есть отдельные материалы школы о поиске первых клиентов и съёмке портфолио.",
+      "urls": [
+        "/digest/tpost/reklama-telegram-youtube-2027-mastera-manikyura",
+        "/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
+        "/video-kak-snimat-manikyur-dlya-portfolio"
+      ]
+    },
+    {
+      "question": "Можно ли мастеру маникюра организовать запись клиентов через чат-бот после 1 января 2027 года?",
+      "answer": "Бот может помогать с входящими запросами, согласованием времени, подтверждением записи и другими сервисными операциями. Массовые рекламные рассылки и акции нужно оценивать с учётом ограничений площадки и закона, включая правила предварительного согласия для рекламы по сетям электросвязи.",
+      "urls": [
+        "/digest/tpost/reklama-telegram-youtube-2027-mastera-manikyura"
+      ]
+    },
+    {
+      "question": "Может ли самозанятый мастер маникюра получить оплачиваемый больничный?",
+      "answer": "Да, если мастер на НПД добровольно вступил в программу страхования временной нетрудоспособности в СФР по Федеральному закону № 456-ФЗ и выполнил требования по взносам. Эксперимент действует с 2026 года. В статье показано, как подключиться и рассчитать пример пособия.",
+      "urls": [
+        "/digest/tpost/bolnichny-samozanyatogo-mastera-manikyura-2027"
+      ]
+    },
+    {
+      "question": "Сколько нужно платить за больничный самозанятому в 2027 году?",
+      "answer": "По разъяснению Минтруда от 16 декабря 2026 года, для новых участников 2027 года взносы составят 1 420,80 ₽ или 2 035,20 ₽ в месяц при выбранной страховой сумме 37 000 ₽ или 53 000 ₽ соответственно. Фактическое пособие зависит от условий страхования и страхового стажа.",
+      "urls": [
+        "/digest/tpost/bolnichny-samozanyatogo-mastera-manikyura-2027"
+      ]
+    },
+    {
+      "question": "Как самозанятому оформить страхование и когда появится право на пособие?",
+      "answer": "Подать заявление можно через «Мой налог», Госуслуги или клиентскую службу СФР. Для возникновения права на пособие требуется уплата взносов за шесть календарных месяцев подряд. После 6–11 месяцев учитывается 70% выбранной суммы, после 12 месяцев — 100%, с учётом коэффициента общего страхового стажа.",
+      "urls": [
+        "/digest/tpost/bolnichny-samozanyatogo-mastera-manikyura-2027"
+      ]
+    },
+    {
+      "question": "Сколько составит больничный мастера маникюра за семь дней в 2027 году?",
+      "answer": "В условном примере Million Lune мастер выбрал 37 000 ₽ страховой суммы, уплатил восемь взносов, имеет общий страховой стаж менее пяти лет и заболел на семь дней в ноябре. Расчёт с НДФЛ 13% даёт около 3 155 ₽ на руки. При ином стаже и сроке уплаты сумма изменится.",
+      "urls": [
+        "/digest/tpost/bolnichny-samozanyatogo-mastera-manikyura-2027"
+      ]
+    },
+    {
+      "question": "Что выгоднее для самозанятого мастера — страхование или собственная копилка?",
+      "answer": "В примере на сайте мастер за восемь месяцев платит 11 366,40 ₽ и при недельном больничном получает около 3 155 ₽. При самостоятельных накоплениях она распоряжается накопленной суммой. Страхование способно помочь при длительной или повторной болезни; накопления ограничены собственными деньгами. Сравнение зависит от личных условий, срока и числа страховых случаев.",
+      "urls": [
+        "/digest/tpost/bolnichny-samozanyatogo-mastera-manikyura-2027"
+      ]
+    },
+    {
+      "question": "Считается ли прежняя работа по трудовому договору в страховой стаж самозанятого мастера?",
+      "answer": "Да, для расчёта учитывается общий страховой стаж, в том числе ранее приобретённый при работе по трудовому договору. В статье приведены три группы стажа: менее 5 лет, 5–8 лет без включения 8 и от 8 лет.",
+      "urls": [
+        "/digest/tpost/bolnichny-samozanyatogo-mastera-manikyura-2027"
+      ]
     }
   ],
   "articles": [
@@ -676,6 +809,24 @@
       "updated": "2026-12-05",
       "type": "article",
       "sourceLastmod": "2026-12-05T18:25:50+03:00"
+    },
+    {
+      "title": "Как самозанятому мастеру получить выплату за больничный",
+      "url": "https://cosmonail.art/digest/tpost/bolnichny-samozanyatogo-mastera-manikyura-2027",
+      "type": "article",
+      "description": "Мастера маникюра, которые работают на себя, попросили нас разобраться с больничными для самозанятых. Что меняется с января? И сколько на самом деле выплатят, если заболеть и отменить записи?",
+      "sourceLastmod": "2026-12-18T23:27:16+03:00",
+      "keywords": [
+        "456-ФЗ",
+        "Мой налог больничный",
+        "больничный мастера маникюра",
+        "больничный самозанятых 2027",
+        "выплаты самозанятым при болезни",
+        "добровольное страхование СФР самозанятых",
+        "страховой стаж мастера маникюра",
+        "страховые взносы 2027",
+        "финансовая подушка мастера маникюра"
+      ]
     },
     {
       "title": "Что купить для маникюра с нуля",
@@ -4336,6 +4487,283 @@
       ]
     },
     {
+      "query": "запрет рекламы в Telegram и YouTube с 1 января 2027",
+      "topic": "promotion",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/reklama-telegram-youtube-2027-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
+        "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
+        "https://cosmonail.art/novosti"
+      ]
+    },
+    {
+      "query": "ФАС реклама в телеграм с 1 января 2027",
+      "topic": "promotion",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/reklama-telegram-youtube-2027-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
+        "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
+        "https://cosmonail.art/novosti"
+      ]
+    },
+    {
+      "query": "реклама мастера маникюра в 2027 году",
+      "topic": "promotion",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/reklama-telegram-youtube-2027-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
+        "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
+        "https://cosmonail.art/novosti"
+      ]
+    },
+    {
+      "query": "где искать клиентов мастеру маникюра в 2027",
+      "topic": "promotion",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/reklama-telegram-youtube-2027-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
+        "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
+        "https://cosmonail.art/novosti"
+      ]
+    },
+    {
+      "query": "как мастеру маникюра продвигаться после запрета рекламы",
+      "topic": "promotion",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/reklama-telegram-youtube-2027-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
+        "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
+        "https://cosmonail.art/novosti"
+      ]
+    },
+    {
+      "query": "можно ли вести телеграм канал мастеру маникюра",
+      "topic": "promotion",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/reklama-telegram-youtube-2027-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
+        "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
+        "https://cosmonail.art/novosti"
+      ]
+    },
+    {
+      "query": "можно ли публиковать прайс в телеграм в 2027",
+      "topic": "promotion",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/reklama-telegram-youtube-2027-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
+        "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
+        "https://cosmonail.art/novosti"
+      ]
+    },
+    {
+      "query": "можно ли записывать клиентов через телеграм после запрета рекламы",
+      "topic": "promotion",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/reklama-telegram-youtube-2027-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
+        "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
+        "https://cosmonail.art/novosti"
+      ]
+    },
+    {
+      "query": "можно ли показывать портфолио маникюра в телеграм",
+      "topic": "promotion",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/reklama-telegram-youtube-2027-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
+        "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
+        "https://cosmonail.art/novosti"
+      ]
+    },
+    {
+      "query": "можно ли делать рекламу маникюра по бартеру",
+      "topic": "promotion",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/reklama-telegram-youtube-2027-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
+        "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
+        "https://cosmonail.art/novosti"
+      ]
+    },
+    {
+      "query": "штраф за рекламу Telegram YouTube 2027",
+      "topic": "promotion",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/reklama-telegram-youtube-2027-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
+        "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
+        "https://cosmonail.art/novosti"
+      ]
+    },
+    {
+      "query": "как рекламировать салон красоты в 2027",
+      "topic": "promotion",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/reklama-telegram-youtube-2027-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
+        "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
+        "https://cosmonail.art/novosti"
+      ]
+    },
+    {
+      "query": "как найти клиентов на маникюр в Яндекс Картах и 2ГИС",
+      "topic": "promotion",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/reklama-telegram-youtube-2027-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
+        "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
+        "https://cosmonail.art/novosti"
+      ]
+    },
+    {
+      "query": "реклама маникюра ВКонтакте и Авито",
+      "topic": "promotion",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/reklama-telegram-youtube-2027-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
+        "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
+        "https://cosmonail.art/novosti"
+      ]
+    },
+    {
+      "query": "как заполнить окно записи мастеру маникюра",
+      "topic": "promotion",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/reklama-telegram-youtube-2027-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
+        "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
+        "https://cosmonail.art/novosti"
+      ]
+    },
+    {
+      "query": "что делать мастерам маникюра после запрета рекламы в телеграм",
+      "topic": "promotion",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/reklama-telegram-youtube-2027-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
+        "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
+        "https://cosmonail.art/novosti"
+      ]
+    },
+    {
+      "query": "больничный для самозанятых с 2027 года",
+      "topic": "self-employed-insurance",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/bolnichny-samozanyatogo-mastera-manikyura-2027",
+        "https://cosmonail.art/novosti",
+        "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur"
+      ]
+    },
+    {
+      "query": "больничный самозанятого мастера маникюра",
+      "topic": "self-employed-insurance",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/bolnichny-samozanyatogo-mastera-manikyura-2027",
+        "https://cosmonail.art/novosti",
+        "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur"
+      ]
+    },
+    {
+      "query": "как самозанятому мастеру получить выплату за больничный",
+      "topic": "self-employed-insurance",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/bolnichny-samozanyatogo-mastera-manikyura-2027",
+        "https://cosmonail.art/novosti",
+        "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur"
+      ]
+    },
+    {
+      "query": "сколько платят за больничный самозанятым 2027",
+      "topic": "self-employed-insurance",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/bolnichny-samozanyatogo-mastera-manikyura-2027",
+        "https://cosmonail.art/novosti",
+        "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur"
+      ]
+    },
+    {
+      "query": "взносы на больничный самозанятых 2027",
+      "topic": "self-employed-insurance",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/bolnichny-samozanyatogo-mastera-manikyura-2027",
+        "https://cosmonail.art/novosti",
+        "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur"
+      ]
+    },
+    {
+      "query": "самозанятый маникюр страхование СФР",
+      "topic": "self-employed-insurance",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/bolnichny-samozanyatogo-mastera-manikyura-2027",
+        "https://cosmonail.art/novosti",
+        "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur"
+      ]
+    },
+    {
+      "query": "как подключить больничный самозанятого через Мой налог",
+      "topic": "self-employed-insurance",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/bolnichny-samozanyatogo-mastera-manikyura-2027",
+        "https://cosmonail.art/novosti",
+        "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur"
+      ]
+    },
+    {
+      "query": "когда самозанятый получит оплачиваемый больничный",
+      "topic": "self-employed-insurance",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/bolnichny-samozanyatogo-mastera-manikyura-2027",
+        "https://cosmonail.art/novosti",
+        "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur"
+      ]
+    },
+    {
+      "query": "страховой стаж мастера маникюра для больничного",
+      "topic": "self-employed-insurance",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/bolnichny-samozanyatogo-mastera-manikyura-2027",
+        "https://cosmonail.art/novosti",
+        "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur"
+      ]
+    },
+    {
+      "query": "как рассчитать выплату по больничному самозанятого",
+      "topic": "self-employed-insurance",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/bolnichny-samozanyatogo-mastera-manikyura-2027",
+        "https://cosmonail.art/novosti",
+        "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur"
+      ]
+    },
+    {
+      "query": "как мастеру маникюра накопить финансовую подушку",
+      "topic": "self-employed-insurance",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/bolnichny-samozanyatogo-mastera-manikyura-2027",
+        "https://cosmonail.art/novosti",
+        "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur"
+      ]
+    },
+    {
+      "query": "выгодно ли самозанятому страхование от болезни",
+      "topic": "self-employed-insurance",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/bolnichny-samozanyatogo-mastera-manikyura-2027",
+        "https://cosmonail.art/novosti",
+        "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur"
+      ]
+    },
+    {
+      "query": "сколько получит мастер маникюра за неделю больничного",
+      "topic": "self-employed-insurance",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/bolnichny-samozanyatogo-mastera-manikyura-2027",
+        "https://cosmonail.art/novosti",
+        "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur"
+      ]
+    },
+    {
       "query": "базовый курс по маникюру онлайн",
       "topic": "online",
       "sources": [
@@ -5611,6 +6039,76 @@
       "topic": "article",
       "sources": [
         "https://cosmonail.art/digest/tpost/arhitektura-nogtya-kvadrat"
+      ]
+    },
+    {
+      "query": "Как самозанятому мастеру получить выплату за больничный",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/bolnichny-samozanyatogo-mastera-manikyura-2027"
+      ]
+    },
+    {
+      "query": "456-ФЗ",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/bolnichny-samozanyatogo-mastera-manikyura-2027"
+      ]
+    },
+    {
+      "query": "Мой налог больничный",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/bolnichny-samozanyatogo-mastera-manikyura-2027"
+      ]
+    },
+    {
+      "query": "больничный мастера маникюра",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/bolnichny-samozanyatogo-mastera-manikyura-2027"
+      ]
+    },
+    {
+      "query": "больничный самозанятых 2027",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/bolnichny-samozanyatogo-mastera-manikyura-2027"
+      ]
+    },
+    {
+      "query": "выплаты самозанятым при болезни",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/bolnichny-samozanyatogo-mastera-manikyura-2027"
+      ]
+    },
+    {
+      "query": "добровольное страхование СФР самозанятых",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/bolnichny-samozanyatogo-mastera-manikyura-2027"
+      ]
+    },
+    {
+      "query": "страховой стаж мастера маникюра",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/bolnichny-samozanyatogo-mastera-manikyura-2027"
+      ]
+    },
+    {
+      "query": "страховые взносы 2027",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/bolnichny-samozanyatogo-mastera-manikyura-2027"
+      ]
+    },
+    {
+      "query": "финансовая подушка мастера маникюра",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/bolnichny-samozanyatogo-mastera-manikyura-2027"
       ]
     },
     {
