@@ -224,7 +224,18 @@ def build():
          "<h2>Официальные сведения</h2><p>Million Lune (Миллион Лун), ранее COSMO / Cosmo Nail Art. Главный преподаватель — Ирина Цимбалова. ООО «КОСМО», "+html.escape(publisher["address"])+". Опубликованный номер образовательной лицензии — "+html.escape(publisher["licenseAsPublished"])+".</p><p><a href='"+SITE+"/svedeniya_obrazovatelnoy_org'>Сведения об организации</a> · <a href='"+SITE+"/courses'>Все курсы</a></p><h2>Темы справочника</h2><div class='grid'>"+"".join(cards)+"</div>",org)
     answers = "".join("<article><h3>"+html.escape(f["question"])+"</h3><p>"+html.escape(f["answer"])+"</p>"+links(f["urls"],titles)+"</article>" for f in faq)
     page("faq.html","Вопросы и ответы","Справочные ответы о школе, обучении, документах и практике мастера.",answers)
-    course_cards = "".join("<article><h3><a href='"+html.escape(c["url"])+"'>"+html.escape(c["name"])+"</a></h3><p>"+html.escape(c["category"])+" · "+f'{c["priceRUB"]:,}'.replace(","," ")+" ₽</p></article>" for c in courses["items"])
+    course_cards = []
+    for c in courses["items"]:
+        price = f'{c["priceRUB"]:,}'.replace(",", " ") + " ₽"
+        promotion = c.get("promotion")
+        if promotion:
+            regular = f'{promotion["regularPriceRUB"]:,}'.replace(",", " ") + " ₽"
+            price = f'<s>{regular}</s> {price} · {html.escape(promotion["title"])} до {html.escape(promotion["validThrough"])} включительно'
+        detail = f'<p>{html.escape(c["access"])}</p>' if c.get("access") else ""
+        if promotion:
+            detail += f'<p>{html.escape(promotion["paymentTerms"])}</p>'
+        course_cards.append("<article><h3><a href='" + html.escape(c["url"]) + "'>" + html.escape(c["name"]) + "</a></h3><p>" + html.escape(c["category"]) + " · " + price + "</p>" + detail + "</article>")
+    course_cards = "".join(course_cards)
     page("courses.html","Программы и стоимость","Каталог очных, онлайн и комбинированных программ школы.", "<p>"+html.escape(courses["note"])+" Сверка: "+courses["checkedOn"]+". <a href='"+courses["catalog"]+"'>Актуальный каталог</a>.</p>"+course_cards)
     for key,title in (("articles","Статьи и новости"),("videos","Видео и мастер-классы")):
         ordered = sorted(editorial[key],key=lambda r:(r.get("published") or r.get("updated") or r.get("sourceLastmod") or ""),reverse=True)
