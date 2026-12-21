@@ -34,12 +34,6 @@
       "url": "https://cosmonail.art/base"
     },
     {
-      "name": "Педикюр профи (базовый курс + титановая нить + вросший ноготь)",
-      "category": "Педикюр с нуля",
-      "priceRUB": 46980,
-      "url": "https://cosmonail.art/kurs-pedikyur-s-nulya"
-    },
-    {
       "name": "Специалист по маникюру и наращиванию на верхние формы",
       "category": "Комбо курсы",
       "priceRUB": 85000,
@@ -50,12 +44,6 @@
       "category": "Онлайн курс маникюра",
       "priceRUB": 15980,
       "url": "https://cosmonail.art/kurs_ykreplenie"
-    },
-    {
-      "name": "Курс Вросший ноготь и Титановая нить",
-      "category": "Обучение подологии",
-      "priceRUB": 15000,
-      "url": "https://cosmonail.art/titanovaya-nit"
     },
     {
       "name": "Акварельная зима",
