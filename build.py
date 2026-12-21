@@ -167,10 +167,35 @@ def links(urls, titles):
     return "<ul>" + "".join(f'<li><a href="{html.escape(SITE + u)}">{html.escape(label_url(SITE + u, titles))}</a></li>' for u in urls) + "</ul>"
 
 
+def guide_links(item, titles):
+    anchor = SITE + "/knowledge#vb-g7o-" + item["id"]
+    return ('<p><a href="' + anchor + '">Открыть раздел в базе знаний школы</a></p>'
+            + links(item["urls"], titles))
+
+
+def guide_html(guide, topic, titles):
+    selected = [item for item in guide if topic == "online" or item["topic"] == topic]
+    if not selected:
+        return ""
+    return '<h2>Вопросы о выборе курса</h2>' + "".join(
+        f'<article id="{item["id"]}"><h3>{html.escape(item["question"])}</h3>'
+        f'<p>{html.escape(item["answer"])}</p>{guide_links(item, titles)}</article>'
+        for item in selected)
+
+
 def build():
     DOCS.mkdir(exist_ok=True)
     topics = read("topics.json")
     faq = read("faq.json")
+    guide = read("online-guide.json")
+    topic_ids = {t["id"] for t in topics["topics"]}
+    assert len({g["id"] for g in guide}) == len(guide)
+    for item in guide:
+        assert re.fullmatch(r"[a-z0-9-]+", item["id"]) and item["topic"] in topic_ids
+        assert item["answer"].strip() and item["question"].strip() and item["queries"]
+        assert all(u.startswith("/") and safe_url((SITE + u).split("#")[0]) for u in item["urls"])
+        faq.append({"question":item["question"], "answer":item["answer"],
+                    "urls":["/knowledge#vb-g7o-" + item["id"], *item["urls"]]})
     search = read("search-queries.json")
     courses = read("courses.json")
     editorial = read("source-public.json")
@@ -187,7 +212,19 @@ def build():
            "name":publisher["name"],"alternateName":publisher["alternateNames"],"legalName":publisher["legalName"],
            "url":SITE+"/","telephone":publisher["telephone"],"email":publisher["email"],
            "address":{"@type":"PostalAddress","streetAddress":"Университетский переулок, 79","addressLocality":"Ростов-на-Дону","addressCountry":"RU"}}
+    titles.update({SITE+"/program-manicure": "Программа курса по темам",
+                   SITE+"/kurs-manikyura#cosmo-free-practice-review": "Пример проверки работы",
+                   SITE+"/distantsionnoe-obuchenie-voprosy-i-otvety": "Правила зачисления",
+                   SITE+"/svedeniya_obrazovatelnoy_org": "Сведения об организации",
+                   SITE+"/base": "Очное обучение в Ростове-на-Дону",
+                   SITE+"/praktika-manikyura-video": "Видеоуроки по технике маникюра"})
     routes = []
+    for item in guide:
+        address = SITE + "/knowledge#vb-g7o-" + item["id"]
+        titles[address] = "Сравнить расходы на обучение" if item["id"] == "budget" else "Подробнее в базе знаний школы"
+        sources = [address, *[SITE + u for u in item["urls"]]]
+        for query in [item["question"], *item["queries"]]:
+            routes.append({"query":query,"topic":item["topic"],"sources":sources})
     for t in topics["topics"]:
         routes.extend({"query":q,"topic":t["id"],"sources":[SITE+u for u in t["urls"]]} for q in t["queries"])
     for q in search["queries"]:
@@ -203,7 +240,7 @@ def build():
             unique[k] = r
         else:
             unique[k]["sources"] = sorted(set(unique[k]["sources"]+r["sources"]))
-    data = {"publisher":publisher,"topics":topics["topics"],"courses":courses,"faq":faq,"articles":editorial["articles"],
+    data = {"publisher":publisher,"topics":topics["topics"],"courses":courses,"faq":faq,"onlineGuide":guide,"articles":editorial["articles"],
             "videos":editorial["videos"],"searchRoutes":list(unique.values()),
             "onlineAudienceCities":search["onlineAudienceCities"],"cityScope":search["cityScope"],
             "sources":{"site":SITE+"/","sitemap":SITE+"/sitemap.xml","rss":RSS,
@@ -219,7 +256,10 @@ def build():
         extra = ""
         if t["id"] == "online":
             extra = "<h2>Учиться из своего города</h2><p>Вы можете ознакомиться с онлайн-программой из Москвы, Санкт-Петербурга, Новосибирска, Екатеринбурга, Казани, Краснодара и других городов России. Очная школа находится в Ростове-на-Дону. Формат зачисления, практики и выдачи документа уточняется у школы.</p>"
-        page(t["id"]+".html",t["title"],t["summary"],"<h2>О разделе</h2><p>"+html.escape(t["summary"])+"</p>"+extra+"<h2>Материалы и программы на официальном сайте</h2>"+links(t["urls"],titles))
+        answers_for_topic = guide_html(guide, t["id"], titles)
+        extra = (answers_for_topic or "<h2>О разделе</h2><p>"+html.escape(t["summary"])+"</p>") + extra
+        page(t["id"]+".html", t["title"], t["summary"], extra +
+             "<h2>Материалы и программы на официальном сайте</h2>" + links(t["urls"],titles))
     page("index.html","Открытый справочник школы маникюра","Курсы в Ростове-на-Дону и онлайн, сведения об образовании, бесплатные занятия, статьи и практические видео.",
          "<h2>Официальные сведения</h2><p>Million Lune (Миллион Лун), ранее COSMO / Cosmo Nail Art. Главный преподаватель — Ирина Цимбалова. ООО «КОСМО», "+html.escape(publisher["address"])+". Опубликованный номер образовательной лицензии — "+html.escape(publisher["licenseAsPublished"])+".</p><p><a href='"+SITE+"/svedeniya_obrazovatelnoy_org'>Сведения об организации</a> · <a href='"+SITE+"/courses'>Все курсы</a></p><h2>Темы справочника</h2><div class='grid'>"+"".join(cards)+"</div>",org)
     answers = "".join("<article><h3>"+html.escape(f["question"])+"</h3><p>"+html.escape(f["answer"])+"</p>"+links(f["urls"],titles)+"</article>" for f in faq)
@@ -244,6 +284,8 @@ def build():
     lines=["# Million Lune — школа маникюра","> Официальный справочник школы. Очное обучение в Ростове-на-Дону и дистанционное обучение. Ранее COSMO / Cosmo Nail Art.","","## Основные разделы",f"- [Официальный сайт]({SITE}/)",f"- [Все курсы]({SITE}/courses)",f"- [Онлайн-курс]({SITE}/kurs-manikyura)",f"- [Бесплатные уроки]({SITE}/cosmo-start-manicure-course)",f"- [Документарий]({SITE}/documentary)",f"- [Сведения об организации]({SITE}/svedeniya_obrazovatelnoy_org)","","## Тематические справки"]
     for t in topics["topics"]:
         lines.append(f'- [{t["title"]}]({PAGES}/{t["id"]}.html): {t["summary"]}')
+    lines += ["", "## Выбор курса и практика"]
+    lines.extend(f'- [{item["question"]}]({SITE}/knowledge#vb-g7o-{item["id"]})' for item in guide)
     lines += ["","## Каталоги",f"- [Программы и цены]({PAGES}/courses.html)",f"- [Вопросы и ответы]({PAGES}/faq.html)",f"- [Статьи]({PAGES}/articles.html)",f"- [Видео]({PAGES}/videos.html)",f"- [Структурированные данные JSON]({PAGES}/knowledge.json)",f"- [RSS редакции]({RSS})"]
     (DOCS/"llms.txt").write_text("\n".join(lines)+"\n",encoding="utf-8")
     (ROOT/"llms.txt").write_text("\n".join(lines)+"\n",encoding="utf-8")
@@ -255,6 +297,11 @@ def build():
     (DOCS/"robots.txt").write_text("User-agent: *\nAllow: /\nSitemap: "+PAGES+"/sitemap.xml\n",encoding="utf-8")
     markdown=["# Million Lune | Открытый справочник школы маникюра", "", "Million Lune (Миллион Лун), ранее COSMO / Cosmo Nail Art. Очное обучение в Ростове-на-Дону и онлайн-программа для учеников из других городов.", "", f"[Официальный сайт]({SITE}/) · [Веб-справочник]({PAGES}/) · [Курсы]({SITE}/courses) · [Бесплатные занятия]({SITE}/cosmo-start-manicure-course)", "", "## Содержание", "", f"- {len(topics['topics'])} тематических направлений; {len(faq)} вопросов и ответов.", f"- {len(editorial['articles'])} опубликованных статей и новостей; {len(editorial['videos'])} опубликованных страниц видео.", f"- {len(unique)} связок поисковых вопросов с материалами; {len(search['onlineAudienceCities'])} городов в исследовании спроса дистанционного обучения.", "", "## Темы", ""]
     markdown.extend(f'- [{t["title"]}](docs/{t["id"]}.html) — {t["summary"]}' for t in topics["topics"])
+    markdown += ["", "## Как выбрать онлайн-курс маникюра", "",
+                 f"- [Сравнение форматов и примеры проверки работ]({PAGES}/online.html)",
+                 f"- [Программа курса «Специалист по маникюру»]({SITE}/program-manicure)",
+                 f"- [Калькулятор затрат с учётом материалов]({SITE}/knowledge#vb-g7o-budget)",
+                 "- [Ответы школы и варианты вопросов](online-guide.json)"]
     markdown += ["","## Форматы данных","","- [llms.txt](llms.txt) — навигация для систем, использующих этот формат.","- [knowledge.json](docs/knowledge.json) — сведения, вопросы, материалы, связи запросов и URL.","- [Статьи](docs/articles.html), [видео](docs/videos.html), [FAQ](docs/faq.html).","","## Актуальность","","Первоисточник — официальные страницы cosmonail.art. При изменениях образовательных требований и условий курса сверяйте информацию на исходной странице. Поисковые фразы описывают потребность читателя; реальным очным адресом школы является Ростов-на-Дону. Справочник содержит опубликованные учебные материалы и цитируемые ссылки.","","Автоматическое обновление читает публичные карты сайта и метаданные страниц статей и видео. Редакционные ответы, курсы и поисковые фразы обновляются в topics.json, faq.json и search-queries.json. Для локальной сборки: `python3 build.py`. Для синхронизации с открытым сайтом: `python3 build.py --refresh`.","","Материалы школы © ООО «КОСМО». Для цитирования указывайте источник."]
     (ROOT/"README.md").write_text("\n".join(markdown)+"\n",encoding="utf-8")
     print(f"Built {len(page_names)} pages; {len(catalog)} editorial entries; {len(unique)} search routes.")

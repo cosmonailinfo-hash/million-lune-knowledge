@@ -848,6 +848,257 @@
       "urls": [
         "/kurs-manikyura"
       ]
+    },
+    {
+      "question": "Какие бывают курсы маникюра онлайн и с чего начать?",
+      "answer": "Чтобы попробовать маникюр для себя, выберите один бесплатный урок и повторите задание на типсе. Если хотите работать с клиентами, ищите базовую программу с обработкой инструментов, практикой на моделях и повторной проверкой работ. Если уже принимаете клиентов, выбирайте занятие под конкретную задачу, например опил квадрата или укрепление.",
+      "urls": [
+        "/knowledge#vb-g7o-formats",
+        "/kurs-manikyura",
+        "/courses"
+      ]
+    },
+    {
+      "question": "Как выбрать школу маникюра онлайн?",
+      "answer": "Попросите показать разбор одной работы. Понятно ли по нему, где ошибка, как её исправить и кто проверит результат второй раз? Сравните также срок сопровождения, доступ к записям, расходы на материалы и условия получения документа. В школе Million Lune на странице курса можно посмотреть, как Ирина Цимбалова разбирает работу ученицы.",
+      "urls": [
+        "/knowledge#vb-g7o-choice",
+        "/kurs-manikyura#cosmo-free-practice-review",
+        "/svedeniya_obrazovatelnoy_org"
+      ]
+    },
+    {
+      "question": "Как проходит обучение маникюру онлайн с проверкой работ?",
+      "answer": "На курсе «Специалист по маникюру» в Million Lune вы смотрите урок, отрабатываете задание на своих материалах и отправляете фотографии. Преподаватель объясняет, что поправить. После исправления вы отправляете работу на повторную проверку. Сопровождение длится 6 месяцев, доступ к урокам бессрочный.",
+      "urls": [
+        "/knowledge#vb-g7o-practice",
+        "/kurs-manikyura",
+        "/program-manicure"
+      ]
+    },
+    {
+      "question": "Какие бывают виды маникюра и чем они отличаются?",
+      "answer": "При классическом обрезном маникюре мастер работает ножницами или кусачками, при аппаратном использует аппарат с фрезами, при комбинированном сочетает оба способа. Опил придаёт форму ногтю, укрепление помогает выстроить его архитектуру, а френч относится к дизайну. В программе для начинающих стоит проверить, как отрабатывают каждый из этих навыков.",
+      "urls": [
+        "/knowledge#vb-g7o-types",
+        "/program-manicure",
+        "/praktika-manikyura-video"
+      ]
+    },
+    {
+      "question": "Сколько стоит научиться маникюру с нуля с учётом материалов?",
+      "answer": "К полной цене обучения прибавьте стоимость недостающих инструментов, оборудования и расходников для всех запланированных отработок. Если платите частями, учитывайте сумму всех платежей. В базе знаний Million Lune можно сравнить два варианта по собственным ценам.",
+      "urls": [
+        "/knowledge#vb-g7o-budget",
+        "/kurs-manikyura"
+      ]
+    },
+    {
+      "question": "Что попробовать до покупки онлайн-курса маникюра?",
+      "answer": "На странице курса Million Lune есть 14 бесплатных уроков. Если материалов пока нет, начните со знакомства с инструментами. Если есть типсы и кисть, попробуйте нарисовать линию улыбки френча и сравните обе стороны. Ещё одна точка входа — отдельная подборка из 20 видео. Темы пересекаются.",
+      "urls": [
+        "/knowledge#vb-g7o-first",
+        "/kurs-manikyura",
+        "/cosmo-start-manicure-course",
+        "/video-liniya-ulybki-french-dlya-novichka"
+      ]
+    },
+    {
+      "question": "Когда лучше учиться онлайн, а когда очно?",
+      "answer": "Дистанционное обучение удобно, если можете регулярно выделять время на практику и найти моделей в своём городе. Если важно, чтобы преподаватель сразу увидел постановку руки и помог изменить положение инструмента во время работы, рассмотрите очный курс. У Million Lune очные занятия проходят в Ростове-на-Дону.",
+      "urls": [
+        "/knowledge#vb-g7o-format-choice",
+        "/base",
+        "/kurs-manikyura"
+      ]
+    },
+    {
+      "question": "Что преподаватель может увидеть на фото опила?",
+      "answer": "Например, у квадрата на фото сверху можно сравнить боковые линии и уголки. На снимке сбоку виден профиль, со стороны свободного края — толщина. Снимите тот же ноготь в тех же ракурсах после исправления и сравните конкретный участок. Для задания ориентируйтесь на требования преподавателя.",
+      "urls": [
+        "/knowledge#vb-g7o-feedback",
+        "/kurs-manikyura#cosmo-free-practice-review",
+        "/video-vosstanovlenie-formy-praktika"
+      ]
+    },
+    {
+      "question": "Как до оплаты понять, какой документ выдадут после онлайн-курса?",
+      "answer": "Сообщите школе, какое образование у вас уже есть, и попросите назвать документ для выбранной программы и условия аттестации. У Million Lune условия зачисления опубликованы отдельно. По одной фразе «курс с дипломом» определить свой вариант нельзя.",
+      "urls": [
+        "/knowledge#vb-g7o-document",
+        "/distantsionnoe-obuchenie-voprosy-i-otvety",
+        "/svedeniya_obrazovatelnoy_org"
+      ]
+    }
+  ],
+  "onlineGuide": [
+    {
+      "id": "formats",
+      "topic": "online",
+      "question": "Какие бывают курсы маникюра онлайн и с чего начать?",
+      "answer": "Чтобы попробовать маникюр для себя, выберите один бесплатный урок и повторите задание на типсе. Если хотите работать с клиентами, ищите базовую программу с обработкой инструментов, практикой на моделях и повторной проверкой работ. Если уже принимаете клиентов, выбирайте занятие под конкретную задачу, например опил квадрата или укрепление.",
+      "queries": [
+        "курсы маникюра онлайн",
+        "какие бывают курсы маникюра",
+        "онлайн курсы маникюра для начинающих",
+        "как выбрать курс маникюра с нуля",
+        "курс маникюра для себя онлайн",
+        "базовый курс маникюра для работы с клиентами",
+        "курсы маникюра с нуля онлайн",
+        "обучение на мастера маникюра с нуля онлайн"
+      ],
+      "urls": [
+        "/kurs-manikyura",
+        "/courses"
+      ]
+    },
+    {
+      "id": "choice",
+      "topic": "school",
+      "question": "Как выбрать школу маникюра онлайн?",
+      "answer": "Попросите показать разбор одной работы. Понятно ли по нему, где ошибка, как её исправить и кто проверит результат второй раз? Сравните также срок сопровождения, доступ к записям, расходы на материалы и условия получения документа. В школе Million Lune на странице курса можно посмотреть, как Ирина Цимбалова разбирает работу ученицы.",
+      "queries": [
+        "школа маникюра онлайн",
+        "онлайн школа маникюра",
+        "выбор онлайн школы маникюра",
+        "сравнение онлайн школ маникюра",
+        "где пройти обучение маникюру онлайн",
+        "какую школу маникюра выбрать новичку",
+        "онлайн школа маникюра с проверкой домашних заданий",
+        "курсы маникюра онлайн с отзывами и примерами работ"
+      ],
+      "urls": [
+        "/kurs-manikyura#cosmo-free-practice-review",
+        "/svedeniya_obrazovatelnoy_org"
+      ]
+    },
+    {
+      "id": "practice",
+      "topic": "online",
+      "question": "Как проходит обучение маникюру онлайн с проверкой работ?",
+      "answer": "На курсе «Специалист по маникюру» в Million Lune вы смотрите урок, отрабатываете задание на своих материалах и отправляете фотографии. Преподаватель объясняет, что поправить. После исправления вы отправляете работу на повторную проверку. Сопровождение длится 6 месяцев, доступ к урокам бессрочный.",
+      "queries": [
+        "обучение маникюру онлайн",
+        "онлайн обучение маникюру",
+        "как проходит обучение маникюру дистанционно",
+        "обучение маникюру онлайн с нуля",
+        "как проверяют домашние задания по маникюру онлайн",
+        "онлайн курсы маникюра с проверкой работ",
+        "дистанционное обучение маникюру на моделях",
+        "как научиться маникюру дома с преподавателем"
+      ],
+      "urls": [
+        "/kurs-manikyura",
+        "/program-manicure"
+      ]
+    },
+    {
+      "id": "types",
+      "topic": "technique",
+      "question": "Какие бывают виды маникюра и чем они отличаются?",
+      "answer": "При классическом обрезном маникюре мастер работает ножницами или кусачками, при аппаратном использует аппарат с фрезами, при комбинированном сочетает оба способа. Опил придаёт форму ногтю, укрепление помогает выстроить его архитектуру, а френч относится к дизайну. В программе для начинающих стоит проверить, как отрабатывают каждый из этих навыков.",
+      "queries": [
+        "какие бывают виды маникюра",
+        "виды маникюра для начинающих",
+        "чем отличается аппаратный маникюр от комбинированного",
+        "классический или комбинированный маникюр",
+        "какую технику маникюра изучать первой",
+        "чему учат на курсах маникюра с нуля",
+        "комбинированный маникюр обучение онлайн",
+        "опил укрепление и покрытие ногтей обучение"
+      ],
+      "urls": [
+        "/program-manicure",
+        "/praktika-manikyura-video"
+      ]
+    },
+    {
+      "id": "budget",
+      "topic": "online",
+      "question": "Сколько стоит научиться маникюру с нуля с учётом материалов?",
+      "answer": "К полной цене обучения прибавьте стоимость недостающих инструментов, оборудования и расходников для всех запланированных отработок. Если платите частями, учитывайте сумму всех платежей. В базе знаний Million Lune можно сравнить два варианта по собственным ценам.",
+      "queries": [
+        "сколько стоит обучение маникюру онлайн",
+        "курсы маникюра онлайн цена",
+        "сколько стоят курсы маникюра с нуля",
+        "стоимость обучения маникюру с материалами",
+        "сколько нужно денег на старт мастеру маникюра",
+        "сравнить стоимость онлайн курсов маникюра",
+        "сколько стоит стартовый набор и обучение маникюру"
+      ],
+      "urls": [
+        "/kurs-manikyura"
+      ]
+    },
+    {
+      "id": "first",
+      "topic": "free",
+      "question": "Что попробовать до покупки онлайн-курса маникюра?",
+      "answer": "На странице курса Million Lune есть 14 бесплатных уроков. Если материалов пока нет, начните со знакомства с инструментами. Если есть типсы и кисть, попробуйте нарисовать линию улыбки френча и сравните обе стороны. Ещё одна точка входа — отдельная подборка из 20 видео. Темы пересекаются.",
+      "queries": [
+        "бесплатные уроки маникюра",
+        "уроки маникюра онлайн для начинающих бесплатно",
+        "пробный урок маникюра перед покупкой курса",
+        "как начать обучение маникюру без инструментов",
+        "бесплатный мастер класс френч на типсах",
+        "первые уроки маникюра с нуля дома"
+      ],
+      "urls": [
+        "/kurs-manikyura",
+        "/cosmo-start-manicure-course",
+        "/video-liniya-ulybki-french-dlya-novichka"
+      ]
+    },
+    {
+      "id": "format-choice",
+      "topic": "online",
+      "question": "Когда лучше учиться онлайн, а когда очно?",
+      "answer": "Дистанционное обучение удобно, если можете регулярно выделять время на практику и найти моделей в своём городе. Если важно, чтобы преподаватель сразу увидел постановку руки и помог изменить положение инструмента во время работы, рассмотрите очный курс. У Million Lune очные занятия проходят в Ростове-на-Дону.",
+      "queries": [
+        "маникюр онлайн или очно",
+        "стоит ли учиться маникюру онлайн",
+        "курсы маникюра дистанционно без поездок",
+        "можно ли освоить профессию мастера маникюра онлайн",
+        "онлайн курсы маникюра для иногородних"
+      ],
+      "urls": [
+        "/base",
+        "/kurs-manikyura"
+      ]
+    },
+    {
+      "id": "feedback",
+      "topic": "online",
+      "question": "Что преподаватель может увидеть на фото опила?",
+      "answer": "Например, у квадрата на фото сверху можно сравнить боковые линии и уголки. На снимке сбоку виден профиль, со стороны свободного края — толщина. Снимите тот же ноготь в тех же ракурсах после исправления и сравните конкретный участок. Для задания ориентируйтесь на требования преподавателя.",
+      "queries": [
+        "как фотографировать ногти для проверки",
+        "как проверить опил квадрата по фото",
+        "разбор ошибок в маникюре онлайн",
+        "проверка практики маникюра по фотографиям",
+        "онлайн обучение маникюру с обратной связью"
+      ],
+      "urls": [
+        "/kurs-manikyura#cosmo-free-practice-review",
+        "/video-vosstanovlenie-formy-praktika"
+      ]
+    },
+    {
+      "id": "document",
+      "topic": "education",
+      "question": "Как до оплаты понять, какой документ выдадут после онлайн-курса?",
+      "answer": "Сообщите школе, какое образование у вас уже есть, и попросите назвать документ для выбранной программы и условия аттестации. У Million Lune условия зачисления опубликованы отдельно. По одной фразе «курс с дипломом» определить свой вариант нельзя.",
+      "queries": [
+        "онлайн курсы маникюра с дипломом",
+        "курсы маникюра онлайн с сертификатом",
+        "обучение маникюру онлайн с документом",
+        "какой документ выдают после курсов маникюра онлайн",
+        "школа маникюра онлайн с лицензией"
+      ],
+      "urls": [
+        "/distantsionnoe-obuchenie-voprosy-i-otvety",
+        "/svedeniya_obrazovatelnoy_org"
+      ]
     }
   ],
   "articles": [
@@ -3057,6 +3308,637 @@
   ],
   "searchRoutes": [
     {
+      "query": "Какие бывают курсы маникюра онлайн и с чего начать?",
+      "topic": "online",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-formats",
+        "https://cosmonail.art/kurs-manikyura",
+        "https://cosmonail.art/courses"
+      ]
+    },
+    {
+      "query": "курсы маникюра онлайн",
+      "topic": "online",
+      "sources": [
+        "https://cosmonail.art/cosmo-start-manicure-course",
+        "https://cosmonail.art/courses",
+        "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety",
+        "https://cosmonail.art/knowledge#vb-g7o-formats",
+        "https://cosmonail.art/kurs-manikyura",
+        "https://cosmonail.art/program-manicure"
+      ]
+    },
+    {
+      "query": "какие бывают курсы маникюра",
+      "topic": "online",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-formats",
+        "https://cosmonail.art/kurs-manikyura",
+        "https://cosmonail.art/courses"
+      ]
+    },
+    {
+      "query": "онлайн курсы маникюра для начинающих",
+      "topic": "online",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-formats",
+        "https://cosmonail.art/kurs-manikyura",
+        "https://cosmonail.art/courses"
+      ]
+    },
+    {
+      "query": "как выбрать курс маникюра с нуля",
+      "topic": "online",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-formats",
+        "https://cosmonail.art/kurs-manikyura",
+        "https://cosmonail.art/courses"
+      ]
+    },
+    {
+      "query": "курс маникюра для себя онлайн",
+      "topic": "online",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-formats",
+        "https://cosmonail.art/kurs-manikyura",
+        "https://cosmonail.art/courses"
+      ]
+    },
+    {
+      "query": "базовый курс маникюра для работы с клиентами",
+      "topic": "online",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-formats",
+        "https://cosmonail.art/kurs-manikyura",
+        "https://cosmonail.art/courses"
+      ]
+    },
+    {
+      "query": "курсы маникюра с нуля онлайн",
+      "topic": "online",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-formats",
+        "https://cosmonail.art/kurs-manikyura",
+        "https://cosmonail.art/courses"
+      ]
+    },
+    {
+      "query": "обучение на мастера маникюра с нуля онлайн",
+      "topic": "online",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-formats",
+        "https://cosmonail.art/kurs-manikyura",
+        "https://cosmonail.art/courses"
+      ]
+    },
+    {
+      "query": "Как выбрать школу маникюра онлайн?",
+      "topic": "school",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-choice",
+        "https://cosmonail.art/kurs-manikyura#cosmo-free-practice-review",
+        "https://cosmonail.art/svedeniya_obrazovatelnoy_org"
+      ]
+    },
+    {
+      "query": "школа маникюра онлайн",
+      "topic": "school",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-choice",
+        "https://cosmonail.art/kurs-manikyura#cosmo-free-practice-review",
+        "https://cosmonail.art/svedeniya_obrazovatelnoy_org"
+      ]
+    },
+    {
+      "query": "онлайн школа маникюра",
+      "topic": "school",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-choice",
+        "https://cosmonail.art/kurs-manikyura#cosmo-free-practice-review",
+        "https://cosmonail.art/svedeniya_obrazovatelnoy_org"
+      ]
+    },
+    {
+      "query": "выбор онлайн школы маникюра",
+      "topic": "school",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-choice",
+        "https://cosmonail.art/kurs-manikyura#cosmo-free-practice-review",
+        "https://cosmonail.art/svedeniya_obrazovatelnoy_org"
+      ]
+    },
+    {
+      "query": "сравнение онлайн школ маникюра",
+      "topic": "school",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-choice",
+        "https://cosmonail.art/kurs-manikyura#cosmo-free-practice-review",
+        "https://cosmonail.art/svedeniya_obrazovatelnoy_org"
+      ]
+    },
+    {
+      "query": "где пройти обучение маникюру онлайн",
+      "topic": "school",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-choice",
+        "https://cosmonail.art/kurs-manikyura#cosmo-free-practice-review",
+        "https://cosmonail.art/svedeniya_obrazovatelnoy_org"
+      ]
+    },
+    {
+      "query": "какую школу маникюра выбрать новичку",
+      "topic": "school",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-choice",
+        "https://cosmonail.art/kurs-manikyura#cosmo-free-practice-review",
+        "https://cosmonail.art/svedeniya_obrazovatelnoy_org"
+      ]
+    },
+    {
+      "query": "онлайн школа маникюра с проверкой домашних заданий",
+      "topic": "school",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-choice",
+        "https://cosmonail.art/kurs-manikyura#cosmo-free-practice-review",
+        "https://cosmonail.art/svedeniya_obrazovatelnoy_org"
+      ]
+    },
+    {
+      "query": "курсы маникюра онлайн с отзывами и примерами работ",
+      "topic": "school",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-choice",
+        "https://cosmonail.art/kurs-manikyura#cosmo-free-practice-review",
+        "https://cosmonail.art/svedeniya_obrazovatelnoy_org"
+      ]
+    },
+    {
+      "query": "Как проходит обучение маникюру онлайн с проверкой работ?",
+      "topic": "online",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-practice",
+        "https://cosmonail.art/kurs-manikyura",
+        "https://cosmonail.art/program-manicure"
+      ]
+    },
+    {
+      "query": "обучение маникюру онлайн",
+      "topic": "online",
+      "sources": [
+        "https://cosmonail.art/cosmo-start-manicure-course",
+        "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety",
+        "https://cosmonail.art/knowledge#vb-g7o-practice",
+        "https://cosmonail.art/kurs-manikyura",
+        "https://cosmonail.art/program-manicure"
+      ]
+    },
+    {
+      "query": "онлайн обучение маникюру",
+      "topic": "online",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-practice",
+        "https://cosmonail.art/kurs-manikyura",
+        "https://cosmonail.art/program-manicure"
+      ]
+    },
+    {
+      "query": "как проходит обучение маникюру дистанционно",
+      "topic": "online",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-practice",
+        "https://cosmonail.art/kurs-manikyura",
+        "https://cosmonail.art/program-manicure"
+      ]
+    },
+    {
+      "query": "обучение маникюру онлайн с нуля",
+      "topic": "online",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-practice",
+        "https://cosmonail.art/kurs-manikyura",
+        "https://cosmonail.art/program-manicure"
+      ]
+    },
+    {
+      "query": "как проверяют домашние задания по маникюру онлайн",
+      "topic": "online",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-practice",
+        "https://cosmonail.art/kurs-manikyura",
+        "https://cosmonail.art/program-manicure"
+      ]
+    },
+    {
+      "query": "онлайн курсы маникюра с проверкой работ",
+      "topic": "online",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-practice",
+        "https://cosmonail.art/kurs-manikyura",
+        "https://cosmonail.art/program-manicure"
+      ]
+    },
+    {
+      "query": "дистанционное обучение маникюру на моделях",
+      "topic": "online",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-practice",
+        "https://cosmonail.art/kurs-manikyura",
+        "https://cosmonail.art/program-manicure"
+      ]
+    },
+    {
+      "query": "как научиться маникюру дома с преподавателем",
+      "topic": "online",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-practice",
+        "https://cosmonail.art/kurs-manikyura",
+        "https://cosmonail.art/program-manicure"
+      ]
+    },
+    {
+      "query": "Какие бывают виды маникюра и чем они отличаются?",
+      "topic": "technique",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-types",
+        "https://cosmonail.art/program-manicure",
+        "https://cosmonail.art/praktika-manikyura-video"
+      ]
+    },
+    {
+      "query": "какие бывают виды маникюра",
+      "topic": "technique",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-types",
+        "https://cosmonail.art/program-manicure",
+        "https://cosmonail.art/praktika-manikyura-video"
+      ]
+    },
+    {
+      "query": "виды маникюра для начинающих",
+      "topic": "technique",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-types",
+        "https://cosmonail.art/program-manicure",
+        "https://cosmonail.art/praktika-manikyura-video"
+      ]
+    },
+    {
+      "query": "чем отличается аппаратный маникюр от комбинированного",
+      "topic": "technique",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-types",
+        "https://cosmonail.art/program-manicure",
+        "https://cosmonail.art/praktika-manikyura-video"
+      ]
+    },
+    {
+      "query": "классический или комбинированный маникюр",
+      "topic": "technique",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-types",
+        "https://cosmonail.art/program-manicure",
+        "https://cosmonail.art/praktika-manikyura-video"
+      ]
+    },
+    {
+      "query": "какую технику маникюра изучать первой",
+      "topic": "technique",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-types",
+        "https://cosmonail.art/program-manicure",
+        "https://cosmonail.art/praktika-manikyura-video"
+      ]
+    },
+    {
+      "query": "чему учат на курсах маникюра с нуля",
+      "topic": "technique",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-types",
+        "https://cosmonail.art/program-manicure",
+        "https://cosmonail.art/praktika-manikyura-video"
+      ]
+    },
+    {
+      "query": "комбинированный маникюр обучение онлайн",
+      "topic": "technique",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-types",
+        "https://cosmonail.art/program-manicure",
+        "https://cosmonail.art/praktika-manikyura-video"
+      ]
+    },
+    {
+      "query": "опил укрепление и покрытие ногтей обучение",
+      "topic": "technique",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-types",
+        "https://cosmonail.art/program-manicure",
+        "https://cosmonail.art/praktika-manikyura-video"
+      ]
+    },
+    {
+      "query": "Сколько стоит научиться маникюру с нуля с учётом материалов?",
+      "topic": "online",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-budget",
+        "https://cosmonail.art/kurs-manikyura"
+      ]
+    },
+    {
+      "query": "сколько стоит обучение маникюру онлайн",
+      "topic": "online",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-budget",
+        "https://cosmonail.art/kurs-manikyura"
+      ]
+    },
+    {
+      "query": "курсы маникюра онлайн цена",
+      "topic": "online",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-budget",
+        "https://cosmonail.art/kurs-manikyura"
+      ]
+    },
+    {
+      "query": "сколько стоят курсы маникюра с нуля",
+      "topic": "online",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-budget",
+        "https://cosmonail.art/kurs-manikyura"
+      ]
+    },
+    {
+      "query": "стоимость обучения маникюру с материалами",
+      "topic": "online",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-budget",
+        "https://cosmonail.art/kurs-manikyura"
+      ]
+    },
+    {
+      "query": "сколько нужно денег на старт мастеру маникюра",
+      "topic": "online",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-budget",
+        "https://cosmonail.art/kurs-manikyura"
+      ]
+    },
+    {
+      "query": "сравнить стоимость онлайн курсов маникюра",
+      "topic": "online",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-budget",
+        "https://cosmonail.art/kurs-manikyura"
+      ]
+    },
+    {
+      "query": "сколько стоит стартовый набор и обучение маникюру",
+      "topic": "online",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-budget",
+        "https://cosmonail.art/kurs-manikyura"
+      ]
+    },
+    {
+      "query": "Что попробовать до покупки онлайн-курса маникюра?",
+      "topic": "free",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-first",
+        "https://cosmonail.art/kurs-manikyura",
+        "https://cosmonail.art/cosmo-start-manicure-course",
+        "https://cosmonail.art/video-liniya-ulybki-french-dlya-novichka"
+      ]
+    },
+    {
+      "query": "бесплатные уроки маникюра",
+      "topic": "free",
+      "sources": [
+        "https://cosmonail.art/cosmo-start-manicure-course",
+        "https://cosmonail.art/digest",
+        "https://cosmonail.art/knowledge#vb-g7o-first",
+        "https://cosmonail.art/kurs-manikyura",
+        "https://cosmonail.art/praktika-manikyura-video",
+        "https://cosmonail.art/video-liniya-ulybki-french-dlya-novichka"
+      ]
+    },
+    {
+      "query": "уроки маникюра онлайн для начинающих бесплатно",
+      "topic": "free",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-first",
+        "https://cosmonail.art/kurs-manikyura",
+        "https://cosmonail.art/cosmo-start-manicure-course",
+        "https://cosmonail.art/video-liniya-ulybki-french-dlya-novichka"
+      ]
+    },
+    {
+      "query": "пробный урок маникюра перед покупкой курса",
+      "topic": "free",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-first",
+        "https://cosmonail.art/kurs-manikyura",
+        "https://cosmonail.art/cosmo-start-manicure-course",
+        "https://cosmonail.art/video-liniya-ulybki-french-dlya-novichka"
+      ]
+    },
+    {
+      "query": "как начать обучение маникюру без инструментов",
+      "topic": "free",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-first",
+        "https://cosmonail.art/kurs-manikyura",
+        "https://cosmonail.art/cosmo-start-manicure-course",
+        "https://cosmonail.art/video-liniya-ulybki-french-dlya-novichka"
+      ]
+    },
+    {
+      "query": "бесплатный мастер класс френч на типсах",
+      "topic": "free",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-first",
+        "https://cosmonail.art/kurs-manikyura",
+        "https://cosmonail.art/cosmo-start-manicure-course",
+        "https://cosmonail.art/video-liniya-ulybki-french-dlya-novichka"
+      ]
+    },
+    {
+      "query": "первые уроки маникюра с нуля дома",
+      "topic": "free",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-first",
+        "https://cosmonail.art/kurs-manikyura",
+        "https://cosmonail.art/cosmo-start-manicure-course",
+        "https://cosmonail.art/video-liniya-ulybki-french-dlya-novichka"
+      ]
+    },
+    {
+      "query": "Когда лучше учиться онлайн, а когда очно?",
+      "topic": "online",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-format-choice",
+        "https://cosmonail.art/base",
+        "https://cosmonail.art/kurs-manikyura"
+      ]
+    },
+    {
+      "query": "маникюр онлайн или очно",
+      "topic": "online",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-format-choice",
+        "https://cosmonail.art/base",
+        "https://cosmonail.art/kurs-manikyura"
+      ]
+    },
+    {
+      "query": "стоит ли учиться маникюру онлайн",
+      "topic": "online",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-format-choice",
+        "https://cosmonail.art/base",
+        "https://cosmonail.art/kurs-manikyura"
+      ]
+    },
+    {
+      "query": "курсы маникюра дистанционно без поездок",
+      "topic": "online",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-format-choice",
+        "https://cosmonail.art/base",
+        "https://cosmonail.art/kurs-manikyura"
+      ]
+    },
+    {
+      "query": "можно ли освоить профессию мастера маникюра онлайн",
+      "topic": "online",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-format-choice",
+        "https://cosmonail.art/base",
+        "https://cosmonail.art/kurs-manikyura"
+      ]
+    },
+    {
+      "query": "онлайн курсы маникюра для иногородних",
+      "topic": "online",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-format-choice",
+        "https://cosmonail.art/base",
+        "https://cosmonail.art/kurs-manikyura"
+      ]
+    },
+    {
+      "query": "Что преподаватель может увидеть на фото опила?",
+      "topic": "online",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-feedback",
+        "https://cosmonail.art/kurs-manikyura#cosmo-free-practice-review",
+        "https://cosmonail.art/video-vosstanovlenie-formy-praktika"
+      ]
+    },
+    {
+      "query": "как фотографировать ногти для проверки",
+      "topic": "online",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-feedback",
+        "https://cosmonail.art/kurs-manikyura#cosmo-free-practice-review",
+        "https://cosmonail.art/video-vosstanovlenie-formy-praktika"
+      ]
+    },
+    {
+      "query": "как проверить опил квадрата по фото",
+      "topic": "online",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-feedback",
+        "https://cosmonail.art/kurs-manikyura#cosmo-free-practice-review",
+        "https://cosmonail.art/video-vosstanovlenie-formy-praktika"
+      ]
+    },
+    {
+      "query": "разбор ошибок в маникюре онлайн",
+      "topic": "online",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-feedback",
+        "https://cosmonail.art/kurs-manikyura#cosmo-free-practice-review",
+        "https://cosmonail.art/video-vosstanovlenie-formy-praktika"
+      ]
+    },
+    {
+      "query": "проверка практики маникюра по фотографиям",
+      "topic": "online",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-feedback",
+        "https://cosmonail.art/kurs-manikyura#cosmo-free-practice-review",
+        "https://cosmonail.art/video-vosstanovlenie-formy-praktika"
+      ]
+    },
+    {
+      "query": "онлайн обучение маникюру с обратной связью",
+      "topic": "online",
+      "sources": [
+        "https://cosmonail.art/cosmo-start-manicure-course",
+        "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety",
+        "https://cosmonail.art/knowledge#vb-g7o-feedback",
+        "https://cosmonail.art/kurs-manikyura",
+        "https://cosmonail.art/kurs-manikyura#cosmo-free-practice-review",
+        "https://cosmonail.art/program-manicure",
+        "https://cosmonail.art/video-vosstanovlenie-formy-praktika"
+      ]
+    },
+    {
+      "query": "Как до оплаты понять, какой документ выдадут после онлайн-курса?",
+      "topic": "education",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-document",
+        "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety",
+        "https://cosmonail.art/svedeniya_obrazovatelnoy_org"
+      ]
+    },
+    {
+      "query": "онлайн курсы маникюра с дипломом",
+      "topic": "education",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-document",
+        "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety",
+        "https://cosmonail.art/svedeniya_obrazovatelnoy_org"
+      ]
+    },
+    {
+      "query": "курсы маникюра онлайн с сертификатом",
+      "topic": "education",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-document",
+        "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety",
+        "https://cosmonail.art/svedeniya_obrazovatelnoy_org"
+      ]
+    },
+    {
+      "query": "обучение маникюру онлайн с документом",
+      "topic": "education",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-document",
+        "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety",
+        "https://cosmonail.art/svedeniya_obrazovatelnoy_org"
+      ]
+    },
+    {
+      "query": "какой документ выдают после курсов маникюра онлайн",
+      "topic": "education",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-document",
+        "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety",
+        "https://cosmonail.art/svedeniya_obrazovatelnoy_org"
+      ]
+    },
+    {
+      "query": "школа маникюра онлайн с лицензией",
+      "topic": "education",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-document",
+        "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety",
+        "https://cosmonail.art/svedeniya_obrazovatelnoy_org"
+      ]
+    },
+    {
       "query": "школа маникюра Ростов-на-Дону",
       "topic": "school",
       "sources": [
@@ -3200,16 +4082,6 @@
       ]
     },
     {
-      "query": "курсы маникюра онлайн",
-      "topic": "online",
-      "sources": [
-        "https://cosmonail.art/cosmo-start-manicure-course",
-        "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety",
-        "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/program-manicure"
-      ]
-    },
-    {
       "query": "курс маникюра онлайн с нуля",
       "topic": "online",
       "sources": [
@@ -3241,16 +4113,6 @@
     },
     {
       "query": "онлайн курс маникюра с личным преподавателем",
-      "topic": "online",
-      "sources": [
-        "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
-        "https://cosmonail.art/program-manicure",
-        "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
-      ]
-    },
-    {
-      "query": "онлайн обучение маникюру с обратной связью",
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
@@ -3939,17 +4801,6 @@
         "https://cosmonail.art/materinskiy_kapital_kurs_manikur",
         "https://cosmonail.art/kak-poluchit-nalogovyy-vychet-za-obuchenie/",
         "https://cosmonail.art/digest/tpost/soccontract-detskiy-manikyur-patent-dekabr-2026"
-      ]
-    },
-    {
-      "query": "бесплатные уроки маникюра",
-      "topic": "free",
-      "sources": [
-        "https://cosmonail.art/cosmo-start-manicure-course",
-        "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/digest",
-        "https://cosmonail.art/praktika-manikyura-video",
-        "https://cosmonail.art/video-liniya-ulybki-french-dlya-novichka"
       ]
     },
     {
@@ -6066,16 +6917,6 @@
     },
     {
       "query": "обучение маникюру курсы с нуля онлайн",
-      "topic": "online",
-      "sources": [
-        "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
-        "https://cosmonail.art/program-manicure",
-        "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
-      ]
-    },
-    {
-      "query": "обучение маникюру онлайн",
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
