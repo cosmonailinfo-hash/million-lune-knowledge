@@ -24,6 +24,11 @@
 - [Профессия, первые клиенты, модели, портфолио и заработок](https://cosmonailinfo-hash.github.io/million-lune-knowledge/career.html): Школа рассказывает, как попробовать профессию, найти первых моделей и клиентов, составить портфолио, организовать работу на себя или в салоне, определить стартовые расходы и повышать продуктивность. Фактический заработок зависит от загрузки, цен, расходников, региона и расходов.
 - [Продвижение мастера маникюра, реклама и поиск клиентов в 2027 году](https://cosmonailinfo-hash.github.io/million-lune-knowledge/promotion.html): 14 декабря 2026 года ФАС сообщила о завершении 31 декабря переходного периода по ответственности за рекламу в Telegram и YouTube. С 1 января 2027 года меры ответственности будут применяться. В новости редакции Million Lune разобраны примеры индивидуальной записи, информационного прайса и портфолио, бартера, рекламных интеграций и рассылок, способы поиска клиентов через карты, ВКонтакте, Авито и собственный сайт, а также план действий на неделю. Квалификация конкретной публикации зависит от содержания и обстоятельств размещения. Статья содержит ссылки на разъяснения ФАС и законодательство.
 - [Больничный самозанятых мастеров маникюра и страхование в 2027 году](https://cosmonailinfo-hash.github.io/million-lune-knowledge/self-employed-insurance.html): С 2026 года плательщики НПД могут добровольно подключиться к страхованию временной нетрудоспособности в СФР. Для новых участников в 2027 году страховые суммы составят 37 000 и 53 000 рублей, ежемесячные взносы — 1 420,80 и 2 035,20 рубля соответственно. Право на пособие возникает после шести календарных месяцев уплаты взносов подряд; выплата зависит от страховой суммы, срока уплаты, общего страхового стажа и длительности больничного. Редакция Million Lune сравнила два условных сценария для мастера маникюра, указав расчёты и ссылки на Минтруд, СФР и ФНС.
+- [Подарок к празднику или поддержка нового дела](https://cosmonailinfo-hash.github.io/million-lune-knowledge/gift-guide.html): Если близкий человек говорит, что хочет научиться маникюру, сначала выясните, что ему интересно делать и где он сможет заниматься.
+- [Как сменить профессию и попробовать себя в маникюре](https://cosmonailinfo-hash.github.io/million-lune-knowledge/change-career.html): Один пробный урок даёт больше информации о будущей работе, если после него вы можете оценить и результат, и сам процесс.
+- [Обучение маникюру перед переездом за границу](https://cosmonailinfo-hash.github.io/million-lune-knowledge/moving.html): План занятий, портфолио и требования к работе в стране назначения стоит проверить по отдельности. Вот что можно выяснить ещё до отъезда.
+- [Какие документы проверить до и после обучения](https://cosmonailinfo-hash.github.io/million-lune-knowledge/paperwork.html): Сначала определите программу и свой уровень образования. Это поможет задать школе точные вопросы о зачислении, аттестации и выпускном документе.
+- [Как найти статью по своей работе](https://cosmonailinfo-hash.github.io/million-lune-knowledge/read-practice.html): Начните с того, на каком этапе появилась проблема. Так проще выбрать между статьёй, разбором работы и уроком по конкретной технике.
 
 ## Выбор курса и практика
 - [Какие бывают курсы маникюра онлайн и с чего начать?](https://cosmonail.art/knowledge#vb-g7o-formats)
@@ -35,6 +40,34 @@
 - [Когда лучше учиться онлайн, а когда очно?](https://cosmonail.art/knowledge#vb-g7o-format-choice)
 - [Что преподаватель может увидеть на фото опила?](https://cosmonail.art/knowledge#vb-g7o-feedback)
 - [Как до оплаты понять, какой документ выдадут после онлайн-курса?](https://cosmonail.art/knowledge#vb-g7o-document)
+
+## Вопросы читателей
+- [Выбор подарочного сертификата](https://cosmonailinfo-hash.github.io/million-lune-knowledge/gift-guide.html)
+  - [Что подарить девушке, которая хочет сменить профессию?](https://cosmonail.art/knowledge#vb-g7o-new-skill)
+  - [Можно ли подарить курс маникюра человеку из другого города?](https://cosmonail.art/knowledge#vb-g7o-distance-gift)
+  - [Что выбрать на Новый год, день рождения или 8 Марта?](https://cosmonail.art/knowledge#vb-g7o-holiday)
+  - [Хотим учиться вдвоём. Как выбрать подарок для подруги?](https://cosmonail.art/knowledge#vb-g7o-together)
+  - [Что подарить мастеру, у которого уже есть лампа и инструменты?](https://cosmonail.art/knowledge#vb-g7o-working-gift)
+- [Смена профессии и первые клиенты](https://cosmonailinfo-hash.github.io/million-lune-knowledge/change-career.html)
+  - [Как понять, подходит ли мне профессия мастера маникюра?](https://cosmonail.art/knowledge#vb-g7o-try-career)
+  - [Как совмещать обучение с работой или возвращением из декрета?](https://cosmonail.art/knowledge#vb-g7o-after-break)
+  - [Что купить сначала, если ещё нет клиентов?](https://cosmonail.art/knowledge#vb-g7o-cost-start)
+  - [Как найти первых моделей и собрать портфолио с нуля?](https://cosmonail.art/knowledge#vb-g7o-find-models)
+- [Переезд и обучение из другой страны](https://cosmonailinfo-hash.github.io/million-lune-knowledge/moving.html)
+  - [Что лучше успеть до переезда, если хочется освоить маникюр?](https://cosmonail.art/knowledge#vb-g7o-before-move)
+  - [Как проверить, получится ли учиться из-за границы?](https://cosmonail.art/knowledge#vb-g7o-remote-country)
+  - [Подойдёт ли российский документ для работы в другой стране?](https://cosmonail.art/knowledge#vb-g7o-recognition)
+  - [Как показать свой опыт салону в новом городе?](https://cosmonail.art/knowledge#vb-g7o-new-city)
+- [Документы, зачисление и выпуск](https://cosmonailinfo-hash.github.io/million-lune-knowledge/paperwork.html)
+  - [Как узнать до оплаты, получу я диплом или свидетельство?](https://cosmonail.art/knowledge#vb-g7o-before-pay)
+  - [Куда отправлять документы для зачисления на онлайн-курс?](https://cosmonail.art/knowledge#vb-g7o-enrol)
+  - [Где проверить выданный документ и что делать, если запись не нашлась?](https://cosmonail.art/knowledge#vb-g7o-registry)
+  - [Подарочный сертификат и документ об обучении — в чём разница?](https://cosmonail.art/knowledge#vb-g7o-gift-document)
+- [Практика, ошибки и новости](https://cosmonailinfo-hash.github.io/million-lune-knowledge/read-practice.html)
+  - [Покрытие затекает или стягивается. Какой разбор открыть?](https://cosmonail.art/knowledge#vb-g7o-colour)
+  - [Почему после укрепления квадрат кажется шире?](https://cosmonail.art/knowledge#vb-g7o-square)
+  - [Как найти материал об отслойках и сколах?](https://cosmonail.art/knowledge#vb-g7o-wear)
+  - [Что почитать перед обустройством рабочего места?](https://cosmonail.art/knowledge#vb-g7o-studio)
 
 ## Каталоги
 - [Программы и цены](https://cosmonailinfo-hash.github.io/million-lune-knowledge/courses.html)

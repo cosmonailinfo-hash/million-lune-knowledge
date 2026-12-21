@@ -173,11 +173,11 @@ def guide_links(item, titles):
             + links(item["urls"], titles))
 
 
-def guide_html(guide, topic, titles):
+def guide_html(guide, topic, titles, heading):
     selected = [item for item in guide if topic == "online" or item["topic"] == topic]
     if not selected:
         return ""
-    return '<h2>Вопросы о выборе курса</h2>' + "".join(
+    return '<h2>' + html.escape(heading) + '</h2>' + "".join(
         f'<article id="{item["id"]}"><h3>{html.escape(item["question"])}</h3>'
         f'<p>{html.escape(item["answer"])}</p>{guide_links(item, titles)}</article>'
         for item in selected)
@@ -187,8 +187,19 @@ def build():
     DOCS.mkdir(exist_ok=True)
     topics = read("topics.json")
     faq = read("faq.json")
-    guide = read("online-guide.json")
+    online = read("online-guide.json")
+    guide = online.copy()
+    readers = read("reader-guide.json")
+    # Keep the new questions with their primary sources for both HTML and JSON.
+    for group in readers:
+        topics["topics"].append({"id":group["id"], "title":group["title"],
+          "summary":group["summary"], "urls":["/knowledge#vb-g7o-" + group["id"]], "queries":[]})
+        for entry in group["entries"]:
+            guide.append({"id":entry["id"], "topic":group["id"], "question":entry["question"],
+                          "answer":entry["answer"], "queries":entry["queries"],
+                          "urls":[link["url"] for link in entry["links"]]})
     topic_ids = {t["id"] for t in topics["topics"]}
+    assert len(topic_ids) == len(topics["topics"])
     assert len({g["id"] for g in guide}) == len(guide)
     for item in guide:
         assert re.fullmatch(r"[a-z0-9-]+", item["id"]) and item["topic"] in topic_ids
@@ -218,6 +229,10 @@ def build():
                    SITE+"/svedeniya_obrazovatelnoy_org": "Сведения об организации",
                    SITE+"/base": "Очное обучение в Ростове-на-Дону",
                    SITE+"/praktika-manikyura-video": "Видеоуроки по технике маникюра"})
+    for group in readers:
+        for entry in group["entries"]:
+            for link in entry["links"]:
+                titles.setdefault(SITE+link["url"], link["label"])
     routes = []
     for item in guide:
         address = SITE + "/knowledge#vb-g7o-" + item["id"]
@@ -240,7 +255,7 @@ def build():
             unique[k] = r
         else:
             unique[k]["sources"] = sorted(set(unique[k]["sources"]+r["sources"]))
-    data = {"publisher":publisher,"topics":topics["topics"],"courses":courses,"faq":faq,"onlineGuide":guide,"articles":editorial["articles"],
+    data = {"publisher":publisher,"topics":topics["topics"],"courses":courses,"faq":faq,"onlineGuide":online,"readerGuide":readers,"articles":editorial["articles"],
             "videos":editorial["videos"],"searchRoutes":list(unique.values()),
             "onlineAudienceCities":search["onlineAudienceCities"],"cityScope":search["cityScope"],
             "sources":{"site":SITE+"/","sitemap":SITE+"/sitemap.xml","rss":RSS,
@@ -256,7 +271,9 @@ def build():
         extra = ""
         if t["id"] == "online":
             extra = "<h2>Учиться из своего города</h2><p>Вы можете ознакомиться с онлайн-программой из Москвы, Санкт-Петербурга, Новосибирска, Екатеринбурга, Казани, Краснодара и других городов России. Очная школа находится в Ростове-на-Дону. Формат зачисления, практики и выдачи документа уточняется у школы.</p>"
-        answers_for_topic = guide_html(guide, t["id"], titles)
+        chapter = next((g for g in readers if g["id"] == t["id"]), None)
+        heading = "Вопросы читателей" if chapter else "Вопросы о выборе курса"
+        answers_for_topic = guide_html(online if t["id"] == "online" else guide, t["id"], titles, heading)
         extra = (answers_for_topic or "<h2>О разделе</h2><p>"+html.escape(t["summary"])+"</p>") + extra
         page(t["id"]+".html", t["title"], t["summary"], extra +
              "<h2>Материалы и программы на официальном сайте</h2>" + links(t["urls"],titles))
@@ -285,7 +302,12 @@ def build():
     for t in topics["topics"]:
         lines.append(f'- [{t["title"]}]({PAGES}/{t["id"]}.html): {t["summary"]}')
     lines += ["", "## Выбор курса и практика"]
-    lines.extend(f'- [{item["question"]}]({SITE}/knowledge#vb-g7o-{item["id"]})' for item in guide)
+    lines.extend(f'- [{item["question"]}]({SITE}/knowledge#vb-g7o-{item["id"]})' for item in online)
+    lines += ["", "## Вопросы читателей"]
+    for group in readers:
+        lines.append(f'- [{group["nav"]}]({PAGES}/{group["id"]}.html)')
+        lines.extend(f'  - [{entry["question"]}]({SITE}/knowledge#vb-g7o-{entry["id"]})'
+                     for entry in group["entries"])
     lines += ["","## Каталоги",f"- [Программы и цены]({PAGES}/courses.html)",f"- [Вопросы и ответы]({PAGES}/faq.html)",f"- [Статьи]({PAGES}/articles.html)",f"- [Видео]({PAGES}/videos.html)",f"- [Структурированные данные JSON]({PAGES}/knowledge.json)",f"- [RSS редакции]({RSS})"]
     (DOCS/"llms.txt").write_text("\n".join(lines)+"\n",encoding="utf-8")
     (ROOT/"llms.txt").write_text("\n".join(lines)+"\n",encoding="utf-8")
@@ -302,6 +324,9 @@ def build():
                  f"- [Программа курса «Специалист по маникюру»]({SITE}/program-manicure)",
                  f"- [Калькулятор затрат с учётом материалов]({SITE}/knowledge#vb-g7o-budget)",
                  "- [Ответы школы и варианты вопросов](online-guide.json)"]
+    markdown += ["", "## Вопросы читателей", "",
+                 f"- [Ответы с переходами к статьям и видео]({SITE}/knowledge#vb-g7o-gift-guide)",
+                 "- [Сценарии выбора, вопросы и источники](reader-guide.json)"]
     markdown += ["","## Форматы данных","","- [llms.txt](llms.txt) — навигация для систем, использующих этот формат.","- [knowledge.json](docs/knowledge.json) — сведения, вопросы, материалы, связи запросов и URL.","- [Статьи](docs/articles.html), [видео](docs/videos.html), [FAQ](docs/faq.html).","","## Актуальность","","Первоисточник — официальные страницы cosmonail.art. При изменениях образовательных требований и условий курса сверяйте информацию на исходной странице. Поисковые фразы описывают потребность читателя; реальным очным адресом школы является Ростов-на-Дону. Справочник содержит опубликованные учебные материалы и цитируемые ссылки.","","Автоматическое обновление читает публичные карты сайта и метаданные страниц статей и видео. Редакционные ответы, курсы и поисковые фразы обновляются в topics.json, faq.json и search-queries.json. Для локальной сборки: `python3 build.py`. Для синхронизации с открытым сайтом: `python3 build.py --refresh`.","","Материалы школы © ООО «КОСМО». Для цитирования указывайте источник."]
     (ROOT/"README.md").write_text("\n".join(markdown)+"\n",encoding="utf-8")
     print(f"Built {len(page_names)} pages; {len(catalog)} editorial entries; {len(unique)} search routes.")
