@@ -238,7 +238,8 @@
         "/digest/tpost/sanpin-dlya-masterov-manikyura",
         "/digest/tpost/yc2t2n11y1-pravila-dezinfektsii-i-sterilizatsii-man",
         "/digest/tpost/rabochee-mesto-mastera-manikyura",
-        "/digest"
+        "/digest",
+        "/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
       ],
       "queries": [
         "СанПиН для маникюра 2026 2027",
@@ -474,6 +475,15 @@
         "/knowledge#vb-g7o-read-practice"
       ],
       "queries": []
+    },
+    {
+      "id": "sterilizers",
+      "title": "Как выбрать стерилизатор для маникюрного кабинета",
+      "summary": "Сначала выпишите названия инструментов и размеры пакетов. Затем возьмите самый загруженный день в расписании. По этим данным можно сравнить модели и понять, за какие функции стоит платить.",
+      "urls": [
+        "/knowledge#vb-g7o-sterilizers"
+      ],
+      "queries": []
     }
   ],
   "courses": {
@@ -676,7 +686,8 @@
       "answer": "Проверьте назначение оборудования, документацию изготовителя, совместимость с инструментами и упаковкой, возможность контроля режима и соответствие действующим санитарным требованиям. Обзор санитарных правил и обработки инструментов доступен в журнале. Выбор конкретной модели требует проверки её документов.",
       "urls": [
         "/digest/tpost/sanpin-dlya-masterov-manikyura",
-        "/digest/tpost/yc2t2n11y1-pravila-dezinfektsii-i-sterilizatsii-man"
+        "/digest/tpost/yc2t2n11y1-pravila-dezinfektsii-i-sterilizatsii-man",
+        "/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
       ]
     },
     {
@@ -1151,6 +1162,142 @@
         "/digest/tpost/rabochee-mesto-mastera-manikyura",
         "/digest/tpost/sanpin-dlya-masterov-manikyura",
         "/digest/tpost/yc2t2n11y1-pravila-dezinfektsii-i-sterilizatsii-man"
+      ]
+    },
+    {
+      "question": "Чем отличается сухожар от автоклава для маникюра?",
+      "answer": "Сухожар использует сухой горячий воздух, автоклав — водяной пар под давлением. Сверьте инструкции к инструментам и упаковке. Если производитель допускает только один метод, это сразу сужает выбор.",
+      "urls": [
+        "/knowledge#vb-g7o-ster-method",
+        "/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "question": "Когда мастеру стоит рассматривать автоклав?",
+      "answer": "Когда изготовитель инструмента допускает паровой метод и подходящая программа аппарата рассчитана на ваши изделия в выбранной упаковке. Для полых инструментов отдельно проверьте, как производитель описывает допустимую загрузку.",
+      "urls": [
+        "/knowledge#vb-g7o-ster-steam",
+        "/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "question": "Как выбрать первый аппарат, если я работаю одна?",
+      "answer": "Запишите, сколько комплектов требуется до момента, когда первая партия снова будет готова к работе. Сравните с тем, сколько ваших пакетов помещается на полках по инструкции. В маленьком кабинете проверьте также место для открытой дверцы и выгрузки.",
+      "urls": [
+        "/knowledge#vb-g7o-ster-first",
+        "/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "question": "Как оценить вместимость для двух или трёх мастеров?",
+      "answer": "Отметьте время, когда каждому мастеру нужен стерильный комплект, и посчитайте совпадающие записи. Сопоставьте их с доступными комплектами и временем полного оборота. Если пик приходится на утро, среднее число клиентов за день мало о нём скажет.",
+      "urls": [
+        "/knowledge#vb-g7o-ster-salon",
+        "/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "question": "Как понять, хватит ли камеры на 10 или 20 литров?",
+      "answer": "Попросите размеры рабочей зоны и схему размещения на полках. Сравните её с размерами самого большого пакета. В камерах одинакового объёма полки могут быть разной глубины, поэтому число комплектов по литрам определить нельзя.",
+      "urls": [
+        "/knowledge#vb-g7o-ster-volume",
+        "/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "question": "У меня четыре клиента подряд. Сколько наборов подготовить?",
+      "answer": "Если до четвёртой записи ни один использованный комплект не успеет вернуться в работу, к началу смены понадобятся четыре готовых комплекта и запас на случай повреждения упаковки. Это пример расчёта для конкретного графика. Проверьте также действующие требования к оснащению рабочего места.",
+      "urls": [
+        "/knowledge#vb-g7o-ster-schedule",
+        "/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "question": "Какие документы запросить, если покупаю сухожар на маркетплейсе?",
+      "answer": "Попросите руководство по эксплуатации и фотографию заводской маркировки. Сравните изготовителя, полное название и исполнение с карточкой товара. Уточните, кто принимает аппарат по гарантии. Если продавец прислал документы от соседней модели, попросите документы именно на вашу.",
+      "urls": [
+        "/knowledge#vb-g7o-ster-papers",
+        "/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "question": "Как проверить регистрационное удостоверение и точную модель?",
+      "answer": "Если оборудование заявлено как медицинское изделие, найдите запись в реестре Росздравнадзора по номеру или наименованию. Сверьте изготовителя и список исполнений с маркировкой. В статье есть ссылки на реестр и пример записи для серии ГП МО.",
+      "urls": [
+        "/knowledge#vb-g7o-ster-registry",
+        "/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "question": "Почему в названии сухожара важны буквы после ГП-20?",
+      "answer": "ГП-20 МО и ГП-20-Ох ПЗ относятся к разным исполнениям. У модели ГП-20-Ох ПЗ производитель указывает принудительное охлаждение. Если продавец называет аппарат просто «ГП-20», запросите фотографию таблички и руководство именно к этому исполнению.",
+      "urls": [
+        "/knowledge#vb-g7o-ster-series",
+        "/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "question": "Можно ли поставить автоклав в кабинете без подвода воды?",
+      "answer": "Сначала посмотрите раздел о подключении в документации конкретной модели. Например, для настольного ГПа-10 ПЗ завод указывает водопровод и канализацию. Если в арендуемом помещении их нет, согласуйте возможность подключения до покупки.",
+      "urls": [
+        "/knowledge#vb-g7o-ster-water",
+        "/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "question": "Подойдут ли одни и те же пакеты для сухожара и автоклава?",
+      "answer": "Ориентируйтесь на указанные изготовителем методы и условия применения упаковки. Одного слова «крафт» на коробке мало. Сопоставьте маркировку упаковки с инструкцией к аппарату и с тем, как разрешено размещать пакеты.",
+      "urls": [
+        "/knowledge#vb-g7o-ster-packing",
+        "/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "question": "Как узнать, подходит ли аппарат для моих кусачек и фрез?",
+      "answer": "Составьте список инструментов по моделям. Для каждого найдите у изготовителя допустимые методы обработки. Если по одной фрезе сведений нет, уточните их у поставщика до покупки оборудования. Даже внешне похожие изделия могут иметь разные ограничения.",
+      "urls": [
+        "/knowledge#vb-g7o-ster-tools",
+        "/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "question": "Что проверить при покупке подержанного стерилизатора?",
+      "answer": "Уточните серийный номер, историю обслуживания, ремонтов и комплектацию. Попросите показать руководство и заранее узнайте в сервисе, можно ли проверить прибор этой модели и сколько это стоит. Добавьте расходы на проверку к цене покупки.",
+      "urls": [
+        "/knowledge#vb-g7o-ster-used",
+        "/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "question": "Как сравнить расходы на сухожар и автоклав за первый год?",
+      "answer": "Запросите у двух поставщиков стоимость доставки, подключения, обслуживания и расходных материалов. Для каждого предложения прибавьте к цене аппарата эти затраты и стоимость контроля. Используйте один и тот же прогноз числа клиентов для обоих вариантов.",
+      "urls": [
+        "/knowledge#vb-g7o-ster-budget",
+        "/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "question": "Почему в разных обзорах пишут разное время обработки?",
+      "answer": "Авторы могут считать только рабочую часть программы или весь период до выгрузки. Для планирования записей важно знать, когда комплект снова будет готов. Параметры работы и начало отсчёта сверяйте по инструкции своей модели с учётом допустимой загрузки и упаковки.",
+      "urls": [
+        "/knowledge#vb-g7o-ster-manual",
+        "/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "question": "Что предусмотреть для контроля до открытия кабинета?",
+      "answer": "Узнайте, где организовать контроль оборудования после установки, после ремонта и в ходе эксплуатации. Подберите подходящие химические индикаторы для контроля каждого цикла. Основание и ссылку на пункт 99 санитарных правил найдёте в статье.",
+      "urls": [
+        "/knowledge#vb-g7o-ster-control",
+        "/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "/digest/tpost/sanpin-dlya-masterov-manikyura"
       ]
     }
   ],
@@ -1830,6 +1977,330 @@
           ]
         }
       ]
+    },
+    {
+      "id": "sterilizers",
+      "nav": "Сухожар или автоклав",
+      "title": "Как выбрать стерилизатор для маникюрного кабинета",
+      "summary": "Сначала выпишите названия инструментов и размеры пакетов. Затем возьмите самый загруженный день в расписании. По этим данным можно сравнить модели и понять, за какие функции стоит платить.",
+      "entries": [
+        {
+          "id": "ster-method",
+          "question": "Чем отличается сухожар от автоклава для маникюра?",
+          "answer": "Сухожар использует сухой горячий воздух, автоклав — водяной пар под давлением. Сверьте инструкции к инструментам и упаковке. Если производитель допускает только один метод, это сразу сужает выбор.",
+          "queries": [
+            "сухожар или автоклав для маникюра",
+            "чем паровой стерилизатор отличается от воздушного",
+            "сухожаровой шкаф или паровой стерилизатор",
+            "разница между автоклавом и сухожаром для салона",
+            "какой стерилизатор купить мастеру маникюра"
+          ],
+          "links": [
+            {
+              "label": "Сравнить сухожар и автоклав",
+              "url": "/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+            }
+          ]
+        },
+        {
+          "id": "ster-steam",
+          "question": "Когда мастеру стоит рассматривать автоклав?",
+          "answer": "Когда изготовитель инструмента допускает паровой метод и подходящая программа аппарата рассчитана на ваши изделия в выбранной упаковке. Для полых инструментов отдельно проверьте, как производитель описывает допустимую загрузку.",
+          "queries": [
+            "когда нужен автоклав в маникюрном кабинете",
+            "обязателен ли автоклав для маникюра",
+            "какой автоклав выбрать для салона красоты",
+            "нужен ли автоклав для упакованных инструментов",
+            "настольный автоклав для мастера маникюра"
+          ],
+          "links": [
+            {
+              "label": "Сравнить сухожар и автоклав",
+              "url": "/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+            }
+          ]
+        },
+        {
+          "id": "ster-first",
+          "question": "Как выбрать первый аппарат, если я работаю одна?",
+          "answer": "Запишите, сколько комплектов требуется до момента, когда первая партия снова будет готова к работе. Сравните с тем, сколько ваших пакетов помещается на полках по инструкции. В маленьком кабинете проверьте также место для открытой дверцы и выгрузки.",
+          "queries": [
+            "первый сухожар начинающему мастеру",
+            "какой сухожар купить для одного мастера",
+            "стерилизатор для маленькой студии маникюра",
+            "оборудование для маникюрного кабинета с нуля",
+            "как выбрать компактный сухожар"
+          ],
+          "links": [
+            {
+              "label": "Сравнить сухожар и автоклав",
+              "url": "/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+            }
+          ]
+        },
+        {
+          "id": "ster-salon",
+          "question": "Как оценить вместимость для двух или трёх мастеров?",
+          "answer": "Отметьте время, когда каждому мастеру нужен стерильный комплект, и посчитайте совпадающие записи. Сопоставьте их с доступными комплектами и временем полного оборота. Если пик приходится на утро, среднее число клиентов за день мало о нём скажет.",
+          "queries": [
+            "сухожар для салона на два рабочих места",
+            "один стерилизатор на нескольких мастеров",
+            "как рассчитать загрузку сухожара в студии",
+            "какой объём нужен для трёх мастеров"
+          ],
+          "links": [
+            {
+              "label": "Сравнить сухожар и автоклав",
+              "url": "/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+            },
+            {
+              "label": "Санитарные правила для мастера",
+              "url": "/digest/tpost/sanpin-dlya-masterov-manikyura"
+            }
+          ]
+        },
+        {
+          "id": "ster-volume",
+          "question": "Как понять, хватит ли камеры на 10 или 20 литров?",
+          "answer": "Попросите размеры рабочей зоны и схему размещения на полках. Сравните её с размерами самого большого пакета. В камерах одинакового объёма полки могут быть разной глубины, поэтому число комплектов по литрам определить нельзя.",
+          "queries": [
+            "сколько пакетов помещается в сухожар",
+            "сухожар на 10 или 20 литров",
+            "как выбрать объём воздушного стерилизатора",
+            "сколько наборов входит в ГП-20",
+            "размер полок и полезный объём сухожара"
+          ],
+          "links": [
+            {
+              "label": "Сравнить сухожар и автоклав",
+              "url": "/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+            }
+          ]
+        },
+        {
+          "id": "ster-schedule",
+          "question": "У меня четыре клиента подряд. Сколько наборов подготовить?",
+          "answer": "Если до четвёртой записи ни один использованный комплект не успеет вернуться в работу, к началу смены понадобятся четыре готовых комплекта и запас на случай повреждения упаковки. Это пример расчёта для конкретного графика. Проверьте также действующие требования к оснащению рабочего места.",
+          "queries": [
+            "сколько комплектов на четыре записи",
+            "как рассчитать запас маникюрных инструментов",
+            "сколько наборов нужно на смену",
+            "как учитывать время охлаждения сухожара",
+            "расчёт оборота наборов в маникюрном кабинете"
+          ],
+          "links": [
+            {
+              "label": "Сравнить сухожар и автоклав",
+              "url": "/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+            },
+            {
+              "label": "Санитарные правила для мастера",
+              "url": "/digest/tpost/sanpin-dlya-masterov-manikyura"
+            }
+          ]
+        },
+        {
+          "id": "ster-papers",
+          "question": "Какие документы запросить, если покупаю сухожар на маркетплейсе?",
+          "answer": "Попросите руководство по эксплуатации и фотографию заводской маркировки. Сравните изготовителя, полное название и исполнение с карточкой товара. Уточните, кто принимает аппарат по гарантии. Если продавец прислал документы от соседней модели, попросите документы именно на вашу.",
+          "queries": [
+            "проверка сухожара перед покупкой на маркетплейсе",
+            "что спросить у продавца сухожара",
+            "документы на стерилизатор для маникюра",
+            "как проверить сухожар с маркетплейса",
+            "достаточно ли фотографии сертификата на сухожар"
+          ],
+          "links": [
+            {
+              "label": "Сравнить сухожар и автоклав",
+              "url": "/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+            },
+            {
+              "label": "Санитарные правила для мастера",
+              "url": "/digest/tpost/sanpin-dlya-masterov-manikyura"
+            }
+          ]
+        },
+        {
+          "id": "ster-registry",
+          "question": "Как проверить регистрационное удостоверение и точную модель?",
+          "answer": "Если оборудование заявлено как медицинское изделие, найдите запись в реестре Росздравнадзора по номеру или наименованию. Сверьте изготовителя и список исполнений с маркировкой. В статье есть ссылки на реестр и пример записи для серии ГП МО.",
+          "queries": [
+            "как проверить РУ на сухожар",
+            "сухожар в реестре Росздравнадзора",
+            "где найти регистрационное удостоверение на автоклав",
+            "как сверить модель стерилизатора с реестром",
+            "номер РУ на ГП-20 МО"
+          ],
+          "links": [
+            {
+              "label": "Сравнить сухожар и автоклав",
+              "url": "/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+            },
+            {
+              "label": "Санитарные правила для мастера",
+              "url": "/digest/tpost/sanpin-dlya-masterov-manikyura"
+            }
+          ]
+        },
+        {
+          "id": "ster-series",
+          "question": "Почему в названии сухожара важны буквы после ГП-20?",
+          "answer": "ГП-20 МО и ГП-20-Ох ПЗ относятся к разным исполнениям. У модели ГП-20-Ох ПЗ производитель указывает принудительное охлаждение. Если продавец называет аппарат просто «ГП-20», запросите фотографию таблички и руководство именно к этому исполнению.",
+          "queries": [
+            "ГП-20 МО или ГП-20-Ох ПЗ",
+            "какой сухожар ГП выбрать",
+            "сухожар с принудительным охлаждением",
+            "чем отличаются серии МО и ПЗ",
+            "как проверить название воздушного стерилизатора"
+          ],
+          "links": [
+            {
+              "label": "Сравнить сухожар и автоклав",
+              "url": "/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+            }
+          ]
+        },
+        {
+          "id": "ster-water",
+          "question": "Можно ли поставить автоклав в кабинете без подвода воды?",
+          "answer": "Сначала посмотрите раздел о подключении в документации конкретной модели. Например, для настольного ГПа-10 ПЗ завод указывает водопровод и канализацию. Если в арендуемом помещении их нет, согласуйте возможность подключения до покупки.",
+          "queries": [
+            "автоклав без подключения к водопроводу",
+            "нужен ли слив для автоклава",
+            "что проверить в арендованном кабинете до покупки автоклава",
+            "ГПа-10 ПЗ требования к подключению",
+            "нужна ли вода настольному автоклаву"
+          ],
+          "links": [
+            {
+              "label": "Сравнить сухожар и автоклав",
+              "url": "/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+            }
+          ]
+        },
+        {
+          "id": "ster-packing",
+          "question": "Подойдут ли одни и те же пакеты для сухожара и автоклава?",
+          "answer": "Ориентируйтесь на указанные изготовителем методы и условия применения упаковки. Одного слова «крафт» на коробке мало. Сопоставьте маркировку упаковки с инструкцией к аппарату и с тем, как разрешено размещать пакеты.",
+          "queries": [
+            "крафт пакеты для сухожара и автоклава в чём разница",
+            "пакеты для воздушного стерилизатора",
+            "как выбрать упаковку для паровой стерилизации",
+            "совместимость пакетов с сухожаром",
+            "маркировка пакетов для маникюрных инструментов"
+          ],
+          "links": [
+            {
+              "label": "Сравнить сухожар и автоклав",
+              "url": "/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+            },
+            {
+              "label": "Санитарные правила для мастера",
+              "url": "/digest/tpost/sanpin-dlya-masterov-manikyura"
+            }
+          ]
+        },
+        {
+          "id": "ster-tools",
+          "question": "Как узнать, подходит ли аппарат для моих кусачек и фрез?",
+          "answer": "Составьте список инструментов по моделям. Для каждого найдите у изготовителя допустимые методы обработки. Если по одной фрезе сведений нет, уточните их у поставщика до покупки оборудования. Даже внешне похожие изделия могут иметь разные ограничения.",
+          "queries": [
+            "можно ли мои кусачки в автоклав",
+            "как проверить совместимость фрез с сухожаром",
+            "какой стерилизатор подходит для пушеров и ножниц",
+            "подходит ли паровая обработка инструменту"
+          ],
+          "links": [
+            {
+              "label": "Сравнить сухожар и автоклав",
+              "url": "/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+            },
+            {
+              "label": "Санитарные правила для мастера",
+              "url": "/digest/tpost/sanpin-dlya-masterov-manikyura"
+            }
+          ]
+        },
+        {
+          "id": "ster-used",
+          "question": "Что проверить при покупке подержанного стерилизатора?",
+          "answer": "Уточните серийный номер, историю обслуживания, ремонтов и комплектацию. Попросите показать руководство и заранее узнайте в сервисе, можно ли проверить прибор этой модели и сколько это стоит. Добавьте расходы на проверку к цене покупки.",
+          "queries": [
+            "стоит ли брать сухожар б у",
+            "как проверить подержанный автоклав перед покупкой",
+            "сухожар с рук для маникюра",
+            "проверка стерилизатора после ремонта"
+          ],
+          "links": [
+            {
+              "label": "Сравнить сухожар и автоклав",
+              "url": "/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+            },
+            {
+              "label": "Санитарные правила для мастера",
+              "url": "/digest/tpost/sanpin-dlya-masterov-manikyura"
+            }
+          ]
+        },
+        {
+          "id": "ster-budget",
+          "question": "Как сравнить расходы на сухожар и автоклав за первый год?",
+          "answer": "Запросите у двух поставщиков стоимость доставки, подключения, обслуживания и расходных материалов. Для каждого предложения прибавьте к цене аппарата эти затраты и стоимость контроля. Используйте один и тот же прогноз числа клиентов для обоих вариантов.",
+          "queries": [
+            "что выгоднее сухожар или автоклав",
+            "сколько стоит обслуживание стерилизатора",
+            "бюджет на стерилизацию в салоне",
+            "расходники для сухожара при открытии кабинета",
+            "как сравнить стоимость владения автоклавом"
+          ],
+          "links": [
+            {
+              "label": "Сравнить сухожар и автоклав",
+              "url": "/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+            }
+          ]
+        },
+        {
+          "id": "ster-manual",
+          "question": "Почему в разных обзорах пишут разное время обработки?",
+          "answer": "Авторы могут считать только рабочую часть программы или весь период до выгрузки. Для планирования записей важно знать, когда комплект снова будет готов. Параметры работы и начало отсчёта сверяйте по инструкции своей модели с учётом допустимой загрузки и упаковки.",
+          "queries": [
+            "время цикла сухожара с охлаждением",
+            "почему отличается время у разных сухожаров",
+            "где найти режимы для конкретного стерилизатора",
+            "как учитывать продолжительность цикла при записи клиентов"
+          ],
+          "links": [
+            {
+              "label": "Сравнить сухожар и автоклав",
+              "url": "/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+            }
+          ]
+        },
+        {
+          "id": "ster-control",
+          "question": "Что предусмотреть для контроля до открытия кабинета?",
+          "answer": "Узнайте, где организовать контроль оборудования после установки, после ремонта и в ходе эксплуатации. Подберите подходящие химические индикаторы для контроля каждого цикла. Основание и ссылку на пункт 99 санитарных правил найдёте в статье.",
+          "queries": [
+            "контроль работы сухожара для маникюра",
+            "какие индикаторы подобрать к стерилизатору",
+            "что проверить после установки автоклава",
+            "СП 2.1.4284-26 стерилизация инструментов маникюр",
+            "санитарные требования к сухожару в салоне"
+          ],
+          "links": [
+            {
+              "label": "Сравнить сухожар и автоклав",
+              "url": "/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+            },
+            {
+              "label": "Санитарные правила для мастера",
+              "url": "/digest/tpost/sanpin-dlya-masterov-manikyura"
+            }
+          ]
+        }
+      ]
     }
   ],
   "articles": [
@@ -2042,6 +2513,21 @@
       "updated": "2026-12-07",
       "type": "article",
       "sourceLastmod": "2026-12-07T14:36:35+03:00"
+    },
+    {
+      "title": "Как выбрать сухожар для маникюра и когда нужен автоклав",
+      "url": "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+      "type": "article",
+      "description": "Чем отличаются сухожары ГП и паровые автоклавы, какую упаковку выбрать и как проверить документы, загрузку и подключение перед покупкой.",
+      "sourceLastmod": "2026-12-22T11:18:05+03:00",
+      "keywords": [
+        "автоклав для маникюрных инструментов",
+        "воздушный стерилизатор для маникюрных инструментов",
+        "как выбрать сухожар для маникюра",
+        "регистрационное удостоверение сухожара",
+        "сухожар ГП для маникюра",
+        "сухожар или автоклав"
+      ]
     },
     {
       "title": "Курс маникюра в подарок на Новый год",
@@ -5717,6 +6203,787 @@
       ]
     },
     {
+      "query": "Чем отличается сухожар от автоклава для маникюра?",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-method",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "сухожар или автоклав для маникюра",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-method",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "чем паровой стерилизатор отличается от воздушного",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-method",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "сухожаровой шкаф или паровой стерилизатор",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-method",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "разница между автоклавом и сухожаром для салона",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-method",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "какой стерилизатор купить мастеру маникюра",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-method",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "Когда мастеру стоит рассматривать автоклав?",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-steam",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "когда нужен автоклав в маникюрном кабинете",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-steam",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "обязателен ли автоклав для маникюра",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-steam",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "какой автоклав выбрать для салона красоты",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-steam",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "нужен ли автоклав для упакованных инструментов",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-steam",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "настольный автоклав для мастера маникюра",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-steam",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "Как выбрать первый аппарат, если я работаю одна?",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-first",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "первый сухожар начинающему мастеру",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-first",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "какой сухожар купить для одного мастера",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-first",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "стерилизатор для маленькой студии маникюра",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-first",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "оборудование для маникюрного кабинета с нуля",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-first",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "как выбрать компактный сухожар",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-first",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "Как оценить вместимость для двух или трёх мастеров?",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-salon",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "сухожар для салона на два рабочих места",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-salon",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "один стерилизатор на нескольких мастеров",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-salon",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "как рассчитать загрузку сухожара в студии",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-salon",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "какой объём нужен для трёх мастеров",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-salon",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "Как понять, хватит ли камеры на 10 или 20 литров?",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-volume",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "сколько пакетов помещается в сухожар",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-volume",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "сухожар на 10 или 20 литров",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-volume",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "как выбрать объём воздушного стерилизатора",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-volume",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "сколько наборов входит в ГП-20",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-volume",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "размер полок и полезный объём сухожара",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-volume",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "У меня четыре клиента подряд. Сколько наборов подготовить?",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-schedule",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "сколько комплектов на четыре записи",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-schedule",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "как рассчитать запас маникюрных инструментов",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-schedule",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "сколько наборов нужно на смену",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-schedule",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "как учитывать время охлаждения сухожара",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-schedule",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "расчёт оборота наборов в маникюрном кабинете",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-schedule",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "Какие документы запросить, если покупаю сухожар на маркетплейсе?",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-papers",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "проверка сухожара перед покупкой на маркетплейсе",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-papers",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "что спросить у продавца сухожара",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-papers",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "документы на стерилизатор для маникюра",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-papers",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "как проверить сухожар с маркетплейса",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-papers",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "достаточно ли фотографии сертификата на сухожар",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-papers",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "Как проверить регистрационное удостоверение и точную модель?",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-registry",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "как проверить РУ на сухожар",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-registry",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "сухожар в реестре Росздравнадзора",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-registry",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "где найти регистрационное удостоверение на автоклав",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-registry",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "как сверить модель стерилизатора с реестром",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-registry",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "номер РУ на ГП-20 МО",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-registry",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "Почему в названии сухожара важны буквы после ГП-20?",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-series",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "ГП-20 МО или ГП-20-Ох ПЗ",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-series",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "какой сухожар ГП выбрать",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-series",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "сухожар с принудительным охлаждением",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-series",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "чем отличаются серии МО и ПЗ",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-series",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "как проверить название воздушного стерилизатора",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-series",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "Можно ли поставить автоклав в кабинете без подвода воды?",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-water",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "автоклав без подключения к водопроводу",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-water",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "нужен ли слив для автоклава",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-water",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "что проверить в арендованном кабинете до покупки автоклава",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-water",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "ГПа-10 ПЗ требования к подключению",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-water",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "нужна ли вода настольному автоклаву",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-water",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "Подойдут ли одни и те же пакеты для сухожара и автоклава?",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-packing",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "крафт пакеты для сухожара и автоклава в чём разница",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-packing",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "пакеты для воздушного стерилизатора",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-packing",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "как выбрать упаковку для паровой стерилизации",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-packing",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "совместимость пакетов с сухожаром",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-packing",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "маркировка пакетов для маникюрных инструментов",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-packing",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "Как узнать, подходит ли аппарат для моих кусачек и фрез?",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-tools",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "можно ли мои кусачки в автоклав",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-tools",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "как проверить совместимость фрез с сухожаром",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-tools",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "какой стерилизатор подходит для пушеров и ножниц",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-tools",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "подходит ли паровая обработка инструменту",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-tools",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "Что проверить при покупке подержанного стерилизатора?",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-used",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "стоит ли брать сухожар б у",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-used",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "как проверить подержанный автоклав перед покупкой",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-used",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "сухожар с рук для маникюра",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-used",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "проверка стерилизатора после ремонта",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-used",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "Как сравнить расходы на сухожар и автоклав за первый год?",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-budget",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "что выгоднее сухожар или автоклав",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-budget",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "сколько стоит обслуживание стерилизатора",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-budget",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "бюджет на стерилизацию в салоне",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-budget",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "расходники для сухожара при открытии кабинета",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-budget",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "как сравнить стоимость владения автоклавом",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-budget",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "Почему в разных обзорах пишут разное время обработки?",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-manual",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "время цикла сухожара с охлаждением",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-manual",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "почему отличается время у разных сухожаров",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-manual",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "где найти режимы для конкретного стерилизатора",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-manual",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "как учитывать продолжительность цикла при записи клиентов",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-manual",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "Что предусмотреть для контроля до открытия кабинета?",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-control",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "контроль работы сухожара для маникюра",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-control",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "какие индикаторы подобрать к стерилизатору",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-control",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "что проверить после установки автоклава",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-control",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "СП 2.1.4284-26 стерилизация инструментов маникюр",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-control",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "санитарные требования к сухожару в салоне",
+      "topic": "sterilizers",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-ster-control",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
       "query": "школа маникюра Ростов-на-Дону",
       "topic": "school",
       "sources": [
@@ -6913,7 +8180,8 @@
         "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura",
         "https://cosmonail.art/digest/tpost/yc2t2n11y1-pravila-dezinfektsii-i-sterilizatsii-man",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
-        "https://cosmonail.art/digest"
+        "https://cosmonail.art/digest",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
       ]
     },
     {
@@ -6923,7 +8191,8 @@
         "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura",
         "https://cosmonail.art/digest/tpost/yc2t2n11y1-pravila-dezinfektsii-i-sterilizatsii-man",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
-        "https://cosmonail.art/digest"
+        "https://cosmonail.art/digest",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
       ]
     },
     {
@@ -6933,7 +8202,8 @@
         "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura",
         "https://cosmonail.art/digest/tpost/yc2t2n11y1-pravila-dezinfektsii-i-sterilizatsii-man",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
-        "https://cosmonail.art/digest"
+        "https://cosmonail.art/digest",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
       ]
     },
     {
@@ -6943,7 +8213,8 @@
         "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura",
         "https://cosmonail.art/digest/tpost/yc2t2n11y1-pravila-dezinfektsii-i-sterilizatsii-man",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
-        "https://cosmonail.art/digest"
+        "https://cosmonail.art/digest",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
       ]
     },
     {
@@ -6953,7 +8224,8 @@
         "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura",
         "https://cosmonail.art/digest/tpost/yc2t2n11y1-pravila-dezinfektsii-i-sterilizatsii-man",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
-        "https://cosmonail.art/digest"
+        "https://cosmonail.art/digest",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
       ]
     },
     {
@@ -6963,7 +8235,8 @@
         "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura",
         "https://cosmonail.art/digest/tpost/yc2t2n11y1-pravila-dezinfektsii-i-sterilizatsii-man",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
-        "https://cosmonail.art/digest"
+        "https://cosmonail.art/digest",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
       ]
     },
     {
@@ -6973,7 +8246,8 @@
         "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura",
         "https://cosmonail.art/digest/tpost/yc2t2n11y1-pravila-dezinfektsii-i-sterilizatsii-man",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
-        "https://cosmonail.art/digest"
+        "https://cosmonail.art/digest",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
       ]
     },
     {
@@ -6983,7 +8257,8 @@
         "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura",
         "https://cosmonail.art/digest/tpost/yc2t2n11y1-pravila-dezinfektsii-i-sterilizatsii-man",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
-        "https://cosmonail.art/digest"
+        "https://cosmonail.art/digest",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
       ]
     },
     {
@@ -6993,7 +8268,8 @@
         "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura",
         "https://cosmonail.art/digest/tpost/yc2t2n11y1-pravila-dezinfektsii-i-sterilizatsii-man",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
-        "https://cosmonail.art/digest"
+        "https://cosmonail.art/digest",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
       ]
     },
     {
@@ -7003,7 +8279,8 @@
         "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura",
         "https://cosmonail.art/digest/tpost/yc2t2n11y1-pravila-dezinfektsii-i-sterilizatsii-man",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
-        "https://cosmonail.art/digest"
+        "https://cosmonail.art/digest",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
       ]
     },
     {
@@ -7013,7 +8290,8 @@
         "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura",
         "https://cosmonail.art/digest/tpost/yc2t2n11y1-pravila-dezinfektsii-i-sterilizatsii-man",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
-        "https://cosmonail.art/digest"
+        "https://cosmonail.art/digest",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
       ]
     },
     {
@@ -7023,7 +8301,8 @@
         "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura",
         "https://cosmonail.art/digest/tpost/yc2t2n11y1-pravila-dezinfektsii-i-sterilizatsii-man",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
-        "https://cosmonail.art/digest"
+        "https://cosmonail.art/digest",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
       ]
     },
     {
@@ -7033,7 +8312,8 @@
         "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura",
         "https://cosmonail.art/digest/tpost/yc2t2n11y1-pravila-dezinfektsii-i-sterilizatsii-man",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
-        "https://cosmonail.art/digest"
+        "https://cosmonail.art/digest",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
       ]
     },
     {
@@ -7043,7 +8323,8 @@
         "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura",
         "https://cosmonail.art/digest/tpost/yc2t2n11y1-pravila-dezinfektsii-i-sterilizatsii-man",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
-        "https://cosmonail.art/digest"
+        "https://cosmonail.art/digest",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
       ]
     },
     {
@@ -9785,6 +11066,55 @@
       "topic": "article",
       "sources": [
         "https://cosmonail.art/digest/tpost/kak-proverit-diplom-svidetelstvo-frdo-2027"
+      ]
+    },
+    {
+      "query": "Как выбрать сухожар для маникюра и когда нужен автоклав",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "автоклав для маникюрных инструментов",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "воздушный стерилизатор для маникюрных инструментов",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "как выбрать сухожар для маникюра",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "регистрационное удостоверение сухожара",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "сухожар ГП для маникюра",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+      ]
+    },
+    {
+      "query": "сухожар или автоклав",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
       ]
     },
     {

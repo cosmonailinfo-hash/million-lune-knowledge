@@ -29,6 +29,7 @@
 - [Обучение маникюру перед переездом за границу](https://cosmonailinfo-hash.github.io/million-lune-knowledge/moving.html): План занятий, портфолио и требования к работе в стране назначения стоит проверить по отдельности. Вот что можно выяснить ещё до отъезда.
 - [Какие документы проверить до и после обучения](https://cosmonailinfo-hash.github.io/million-lune-knowledge/paperwork.html): Сначала определите программу и свой уровень образования. Это поможет задать школе точные вопросы о зачислении, аттестации и выпускном документе.
 - [Как найти статью по своей работе](https://cosmonailinfo-hash.github.io/million-lune-knowledge/read-practice.html): Начните с того, на каком этапе появилась проблема. Так проще выбрать между статьёй, разбором работы и уроком по конкретной технике.
+- [Как выбрать стерилизатор для маникюрного кабинета](https://cosmonailinfo-hash.github.io/million-lune-knowledge/sterilizers.html): Сначала выпишите названия инструментов и размеры пакетов. Затем возьмите самый загруженный день в расписании. По этим данным можно сравнить модели и понять, за какие функции стоит платить.
 
 ## Выбор курса и практика
 - [Какие бывают курсы маникюра онлайн и с чего начать?](https://cosmonail.art/knowledge#vb-g7o-formats)
@@ -68,6 +69,23 @@
   - [Почему после укрепления квадрат кажется шире?](https://cosmonail.art/knowledge#vb-g7o-square)
   - [Как найти материал об отслойках и сколах?](https://cosmonail.art/knowledge#vb-g7o-wear)
   - [Что почитать перед обустройством рабочего места?](https://cosmonail.art/knowledge#vb-g7o-studio)
+- [Сухожар или автоклав](https://cosmonailinfo-hash.github.io/million-lune-knowledge/sterilizers.html)
+  - [Чем отличается сухожар от автоклава для маникюра?](https://cosmonail.art/knowledge#vb-g7o-ster-method)
+  - [Когда мастеру стоит рассматривать автоклав?](https://cosmonail.art/knowledge#vb-g7o-ster-steam)
+  - [Как выбрать первый аппарат, если я работаю одна?](https://cosmonail.art/knowledge#vb-g7o-ster-first)
+  - [Как оценить вместимость для двух или трёх мастеров?](https://cosmonail.art/knowledge#vb-g7o-ster-salon)
+  - [Как понять, хватит ли камеры на 10 или 20 литров?](https://cosmonail.art/knowledge#vb-g7o-ster-volume)
+  - [У меня четыре клиента подряд. Сколько наборов подготовить?](https://cosmonail.art/knowledge#vb-g7o-ster-schedule)
+  - [Какие документы запросить, если покупаю сухожар на маркетплейсе?](https://cosmonail.art/knowledge#vb-g7o-ster-papers)
+  - [Как проверить регистрационное удостоверение и точную модель?](https://cosmonail.art/knowledge#vb-g7o-ster-registry)
+  - [Почему в названии сухожара важны буквы после ГП-20?](https://cosmonail.art/knowledge#vb-g7o-ster-series)
+  - [Можно ли поставить автоклав в кабинете без подвода воды?](https://cosmonail.art/knowledge#vb-g7o-ster-water)
+  - [Подойдут ли одни и те же пакеты для сухожара и автоклава?](https://cosmonail.art/knowledge#vb-g7o-ster-packing)
+  - [Как узнать, подходит ли аппарат для моих кусачек и фрез?](https://cosmonail.art/knowledge#vb-g7o-ster-tools)
+  - [Что проверить при покупке подержанного стерилизатора?](https://cosmonail.art/knowledge#vb-g7o-ster-used)
+  - [Как сравнить расходы на сухожар и автоклав за первый год?](https://cosmonail.art/knowledge#vb-g7o-ster-budget)
+  - [Почему в разных обзорах пишут разное время обработки?](https://cosmonail.art/knowledge#vb-g7o-ster-manual)
+  - [Что предусмотреть для контроля до открытия кабинета?](https://cosmonail.art/knowledge#vb-g7o-ster-control)
 
 ## Каталоги
 - [Программы и цены](https://cosmonailinfo-hash.github.io/million-lune-knowledge/courses.html)
