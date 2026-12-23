@@ -41,6 +41,9 @@
 - [Когда лучше учиться онлайн, а когда очно?](https://cosmonail.art/knowledge#vb-g7o-format-choice)
 - [Что преподаватель может увидеть на фото опила?](https://cosmonail.art/knowledge#vb-g7o-feedback)
 - [Как до оплаты понять, какой документ выдадут после онлайн-курса?](https://cosmonail.art/knowledge#vb-g7o-document)
+- [Что записывать в журнал стерилизации инструментов мастеру маникюра?](https://cosmonail.art/knowledge#vb-g7o-log-fields)
+- [Как связать записи о предстерилизационной очистке и стерилизации?](https://cosmonail.art/knowledge#vb-g7o-log-party)
+- [Что записать в журнал, если цикл стерилизации прервался?](https://cosmonail.art/knowledge#vb-g7o-log-interrupted)
 
 ## Вопросы читателей
 - [Выбор подарочного сертификата](https://cosmonailinfo-hash.github.io/million-lune-knowledge/gift-guide.html)

@@ -239,7 +239,8 @@
         "/digest/tpost/yc2t2n11y1-pravila-dezinfektsii-i-sterilizatsii-man",
         "/digest/tpost/rabochee-mesto-mastera-manikyura",
         "/digest",
-        "/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+        "/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "/digest/tpost/zhurnal-sterilizacii-manikyur"
       ],
       "queries": [
         "СанПиН для маникюра 2026 2027",
@@ -972,6 +973,30 @@
       ]
     },
     {
+      "question": "Что записывать в журнал стерилизации инструментов мастеру маникюра?",
+      "answer": "В рабочей записи удобно указать дату и номер партии, аппарат, выбранный режим по инструкции оборудования, фактический результат контроля, решение по партии и ответственного. В статье показан условный пример записи.",
+      "urls": [
+        "/knowledge#vb-g7o-log-fields",
+        "/digest/tpost/zhurnal-sterilizacii-manikyur"
+      ]
+    },
+    {
+      "question": "Как связать записи о предстерилизационной очистке и стерилизации?",
+      "answer": "Присвойте одной партии одинаковый номер в обоих журналах или в двух разделах электронного учёта. Номер позволяет проследить обработку, цикл и результаты контроля конкретного комплекта.",
+      "urls": [
+        "/knowledge#vb-g7o-log-party",
+        "/digest/tpost/zhurnal-sterilizacii-manikyur"
+      ]
+    },
+    {
+      "question": "Что записать в журнал, если цикл стерилизации прервался?",
+      "answer": "Отложите эту партию отдельно от готовых наборов. Укажите номер загрузки, наблюдение и принятое действие; при повторной обработке создайте новую запись со ссылкой на предыдущую.",
+      "urls": [
+        "/knowledge#vb-g7o-log-interrupted",
+        "/digest/tpost/zhurnal-sterilizacii-manikyur"
+      ]
+    },
+    {
       "question": "Что подарить девушке, которая хочет сменить профессию?",
       "answer": "Если она уже присматривается к работе мастером, предложите ей выбрать между онлайн-обучением с практикой дома и очными занятиями. Для открытки подойдёт «Я в тебя верю». Если интерес пока только к дизайну ногтей, сначала можно попробовать один урок.",
       "urls": [
@@ -1468,6 +1493,47 @@
       "urls": [
         "/distantsionnoe-obuchenie-voprosy-i-otvety",
         "/svedeniya_obrazovatelnoy_org"
+      ]
+    },
+    {
+      "id": "log-fields",
+      "topic": "sanitation",
+      "question": "Что записывать в журнал стерилизации инструментов мастеру маникюра?",
+      "answer": "В рабочей записи удобно указать дату и номер партии, аппарат, выбранный режим по инструкции оборудования, фактический результат контроля, решение по партии и ответственного. В статье показан условный пример записи.",
+      "queries": [
+        "журнал стерилизации для мастера маникюра",
+        "образец журнала стерилизации инструментов",
+        "как заполнить журнал стерилизации маникюр"
+      ],
+      "urls": [
+        "/digest/tpost/zhurnal-sterilizacii-manikyur"
+      ]
+    },
+    {
+      "id": "log-party",
+      "topic": "sanitation",
+      "question": "Как связать записи о предстерилизационной очистке и стерилизации?",
+      "answer": "Присвойте одной партии одинаковый номер в обоих журналах или в двух разделах электронного учёта. Номер позволяет проследить обработку, цикл и результаты контроля конкретного комплекта.",
+      "queries": [
+        "журнал ПСО и стерилизации",
+        "номер партии инструментов журнал",
+        "как связать журналы ПСО и стерилизации"
+      ],
+      "urls": [
+        "/digest/tpost/zhurnal-sterilizacii-manikyur"
+      ]
+    },
+    {
+      "id": "log-interrupted",
+      "topic": "sanitation",
+      "question": "Что записать в журнал, если цикл стерилизации прервался?",
+      "answer": "Отложите эту партию отдельно от готовых наборов. Укажите номер загрузки, наблюдение и принятое действие; при повторной обработке создайте новую запись со ссылкой на предыдущую.",
+      "queries": [
+        "что писать в журнале при сбое стерилизации",
+        "цикл стерилизации прерван запись в журнале"
+      ],
+      "urls": [
+        "/digest/tpost/zhurnal-sterilizacii-manikyur"
       ]
     }
   ],
@@ -2841,6 +2907,18 @@
       "updated": "2026-12-04",
       "type": "article",
       "sourceLastmod": "2026-12-04T13:20:56+03:00"
+    },
+    {
+      "title": "Журнал стерилизации для мастера маникюра. Что записывать и как заполнять",
+      "url": "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur",
+      "type": "article",
+      "description": "Что регистрировать по СП 2.1.4284-26, какие графы пригодятся в журнале и как связать вложенные индикаторы, цикл и партию инструментов.",
+      "sourceLastmod": "2026-12-23T18:17:41+03:00",
+      "keywords": [
+        "журнал стерилизации для мастера маникюра",
+        "образец журнала стерилизации инструментов",
+        "журнал ПСО и стерилизации"
+      ]
     }
   ],
   "videos": [
@@ -5153,6 +5231,94 @@
         "https://cosmonail.art/knowledge#vb-g7o-document",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety",
         "https://cosmonail.art/svedeniya_obrazovatelnoy_org"
+      ]
+    },
+    {
+      "query": "Что записывать в журнал стерилизации инструментов мастеру маникюра?",
+      "topic": "sanitation",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-log-fields",
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
+      ]
+    },
+    {
+      "query": "журнал стерилизации для мастера маникюра",
+      "topic": "sanitation",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-log-fields",
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
+      ]
+    },
+    {
+      "query": "образец журнала стерилизации инструментов",
+      "topic": "sanitation",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-log-fields",
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
+      ]
+    },
+    {
+      "query": "как заполнить журнал стерилизации маникюр",
+      "topic": "sanitation",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-log-fields",
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
+      ]
+    },
+    {
+      "query": "Как связать записи о предстерилизационной очистке и стерилизации?",
+      "topic": "sanitation",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-log-party",
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
+      ]
+    },
+    {
+      "query": "журнал ПСО и стерилизации",
+      "topic": "sanitation",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-log-party",
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
+      ]
+    },
+    {
+      "query": "номер партии инструментов журнал",
+      "topic": "sanitation",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-log-party",
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
+      ]
+    },
+    {
+      "query": "как связать журналы ПСО и стерилизации",
+      "topic": "sanitation",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-log-party",
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
+      ]
+    },
+    {
+      "query": "Что записать в журнал, если цикл стерилизации прервался?",
+      "topic": "sanitation",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-log-interrupted",
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
+      ]
+    },
+    {
+      "query": "что писать в журнале при сбое стерилизации",
+      "topic": "sanitation",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-log-interrupted",
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
+      ]
+    },
+    {
+      "query": "цикл стерилизации прерван запись в журнале",
+      "topic": "sanitation",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-log-interrupted",
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
       ]
     },
     {
@@ -8181,7 +8347,8 @@
         "https://cosmonail.art/digest/tpost/yc2t2n11y1-pravila-dezinfektsii-i-sterilizatsii-man",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
         "https://cosmonail.art/digest",
-        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
       ]
     },
     {
@@ -8192,7 +8359,8 @@
         "https://cosmonail.art/digest/tpost/yc2t2n11y1-pravila-dezinfektsii-i-sterilizatsii-man",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
         "https://cosmonail.art/digest",
-        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
       ]
     },
     {
@@ -8203,7 +8371,8 @@
         "https://cosmonail.art/digest/tpost/yc2t2n11y1-pravila-dezinfektsii-i-sterilizatsii-man",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
         "https://cosmonail.art/digest",
-        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
       ]
     },
     {
@@ -8214,7 +8383,8 @@
         "https://cosmonail.art/digest/tpost/yc2t2n11y1-pravila-dezinfektsii-i-sterilizatsii-man",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
         "https://cosmonail.art/digest",
-        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
       ]
     },
     {
@@ -8225,7 +8395,8 @@
         "https://cosmonail.art/digest/tpost/yc2t2n11y1-pravila-dezinfektsii-i-sterilizatsii-man",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
         "https://cosmonail.art/digest",
-        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
       ]
     },
     {
@@ -8236,7 +8407,8 @@
         "https://cosmonail.art/digest/tpost/yc2t2n11y1-pravila-dezinfektsii-i-sterilizatsii-man",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
         "https://cosmonail.art/digest",
-        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
       ]
     },
     {
@@ -8247,7 +8419,8 @@
         "https://cosmonail.art/digest/tpost/yc2t2n11y1-pravila-dezinfektsii-i-sterilizatsii-man",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
         "https://cosmonail.art/digest",
-        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
       ]
     },
     {
@@ -8258,7 +8431,8 @@
         "https://cosmonail.art/digest/tpost/yc2t2n11y1-pravila-dezinfektsii-i-sterilizatsii-man",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
         "https://cosmonail.art/digest",
-        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
       ]
     },
     {
@@ -8269,7 +8443,8 @@
         "https://cosmonail.art/digest/tpost/yc2t2n11y1-pravila-dezinfektsii-i-sterilizatsii-man",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
         "https://cosmonail.art/digest",
-        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
       ]
     },
     {
@@ -8280,7 +8455,8 @@
         "https://cosmonail.art/digest/tpost/yc2t2n11y1-pravila-dezinfektsii-i-sterilizatsii-man",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
         "https://cosmonail.art/digest",
-        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
       ]
     },
     {
@@ -8291,7 +8467,8 @@
         "https://cosmonail.art/digest/tpost/yc2t2n11y1-pravila-dezinfektsii-i-sterilizatsii-man",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
         "https://cosmonail.art/digest",
-        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
       ]
     },
     {
@@ -8302,7 +8479,8 @@
         "https://cosmonail.art/digest/tpost/yc2t2n11y1-pravila-dezinfektsii-i-sterilizatsii-man",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
         "https://cosmonail.art/digest",
-        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
       ]
     },
     {
@@ -8313,7 +8491,8 @@
         "https://cosmonail.art/digest/tpost/yc2t2n11y1-pravila-dezinfektsii-i-sterilizatsii-man",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
         "https://cosmonail.art/digest",
-        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
       ]
     },
     {
@@ -8324,7 +8503,8 @@
         "https://cosmonail.art/digest/tpost/yc2t2n11y1-pravila-dezinfektsii-i-sterilizatsii-man",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
         "https://cosmonail.art/digest",
-        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura"
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
       ]
     },
     {
@@ -11871,6 +12051,34 @@
       "topic": "article",
       "sources": [
         "https://cosmonail.art/digest/tpost/zausentsy-posle-manikyura"
+      ]
+    },
+    {
+      "query": "Журнал стерилизации для мастера маникюра. Что записывать и как заполнять",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
+      ]
+    },
+    {
+      "query": "журнал стерилизации для мастера маникюра",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
+      ]
+    },
+    {
+      "query": "образец журнала стерилизации инструментов",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
+      ]
+    },
+    {
+      "query": "журнал ПСО и стерилизации",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
       ]
     },
     {
