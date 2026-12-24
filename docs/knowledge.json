@@ -53,7 +53,7 @@
     {
       "id": "online",
       "title": "Онлайн-курс маникюра с нуля из любого города",
-      "summary": "Онлайн-программа «Специалист по маникюру» рассчитана на начинающих без опыта. Практические работы выполняются на своих материалах и моделях, преподаватель разбирает работы по фотографиям. Доступ к урокам бессрочный, сопровождение преподавателя — 6 месяцев. До 31 января 2027 года включительно действует праздничная акция на обучение: 19 940 ₽ вместо 30 000 ₽ либо первый платёж 5 940 ₽ и четыре платежа по 3 500 ₽. Бесплатные уроки и программа доступны на официальной странице курса; вид документа зависит от образования и условий завершения обучения.",
+      "summary": "Онлайн-программа «Специалист по маникюру» рассчитана на начинающих без опыта и действующих мастеров, желающих систематизировать знания и улучшить технику. Практические работы выполняются на своих материалах и моделях, преподаватель разбирает работы по фотографиям. Доступ к урокам бессрочный, сопровождение преподавателя — 6 месяцев. До 31 января 2027 года включительно действует праздничная акция на обучение: 19 940 ₽ вместо 30 000 ₽ либо первый платёж 5 940 ₽ и четыре платежа по 3 500 ₽. Бесплатные уроки и программа доступны на официальной странице курса; вид документа зависит от образования и условий завершения обучения.",
       "urls": [
         "/kurs-manikyura",
         "/cosmo-start-manicure-course",
@@ -171,7 +171,7 @@
     {
       "id": "free",
       "title": "Бесплатные уроки и практические мастер-классы",
-      "summary": "В открытой подборке школы 20 видео, включая вводные занятия и презентацию полного курса. Среди тем — выбор профессии, первые клиенты, инструменты и материалы, обустройство рабочего места, френч, рабочие зоны фрезы и снятие покрытия. Бесплатные материалы подходят для знакомства с обучением. Условия полного курса приведены отдельно.",
+      "summary": "На странице онлайн-курса Million Lune открыты 14 бесплатных уроков без регистрации. Отдельная подборка из 20 видео, включая презентацию полного курса, доступна после заполнения формы. Темы пересекаются. Среди занятий — инструменты и материалы, обустройство рабочего места, френч, рабочие зоны фрезы и снятие покрытия. Бесплатные материалы подходят для знакомства с обучением; условия полного курса приведены отдельно.",
       "urls": [
         "/cosmo-start-manicure-course",
         "/kurs-manikyura",
@@ -584,7 +584,8 @@
         "/courses",
         "/cosmo-start-manicure-course",
         "/documentary",
-        "/reviews"
+        "/reviews",
+        "/digest/tpost/kak-vybrat-kurs-manikyura"
       ]
     },
     {
@@ -605,17 +606,18 @@
     },
     {
       "question": "Есть ли бесплатные уроки и нужно ли за них платить?",
-      "answer": "Школа публикует вводные и практические уроки без оплаты. Подборка из 20 видео включает презентацию полного курса. Бесплатные материалы сами по себе не предоставляют личного преподавателя, квалификацию или диплом.",
+      "answer": "На странице онлайн-курса 14 бесплатных уроков можно посмотреть без регистрации. Отдельная подборка из 20 видео, включая презентацию полного курса, открывается после заполнения формы. Темы пересекаются. Бесплатные материалы не предоставляют личного преподавателя, квалификацию или диплом.",
       "urls": [
-        "/cosmo-start-manicure-course",
-        "/kurs-manikyura"
+        "/kurs-manikyura",
+        "/cosmo-start-manicure-course"
       ]
     },
     {
       "question": "Где посмотреть, как преподаватель даёт обратную связь?",
-      "answer": "Страница онлайн-курса описывает выполнение практических заданий, отправку фотографий преподавателю, исправление недочётов и повторную проверку.",
+      "answer": "На странице онлайн-курса доступен реальный видеоразбор работы ученицы длительностью 5:47. Ирина Цимбалова сравнивает форму после опила и после укрепления полигелем. На полном курсе ученицы отправляют фотографии, исправляют недочёты и при необходимости присылают работу повторно.",
       "urls": [
-        "/kurs-manikyura"
+        "/kurs-manikyura#cosmo-free-practice-review",
+        "/digest/tpost/kak-vybrat-kurs-manikyura"
       ]
     },
     {
@@ -892,6 +894,14 @@
       ]
     },
     {
+      "question": "Подходит ли базовый курс действующим мастерам и есть ли отдельная аттестация?",
+      "answer": "Курс «Специалист по маникюру» подходит и тем, кто начинает с нуля, и мастерам, которые хотят получить новые знания, систематизировать опыт и улучшить технику. Если нужно подтвердить квалификацию, у школы есть отдельный тариф аттестации — 12 000 ₽. Связаться со школой можно по телефону +7 (961) 286-93-93.",
+      "urls": [
+        "/digest/tpost/kak-vybrat-kurs-manikyura",
+        "/knowledge#vb-g7o-attestation"
+      ]
+    },
+    {
       "question": "Какие бывают курсы маникюра онлайн и с чего начать?",
       "answer": "Чтобы попробовать маникюр для себя, выберите один бесплатный урок и повторите задание на типсе. Если хотите работать с клиентами, ищите базовую программу с обработкой инструментов, практикой на моделях и повторной проверкой работ. Если уже принимаете клиентов, выбирайте занятие под конкретную задачу, например опил квадрата или укрепление.",
       "urls": [
@@ -906,7 +916,8 @@
       "urls": [
         "/knowledge#vb-g7o-choice",
         "/kurs-manikyura#cosmo-free-practice-review",
-        "/svedeniya_obrazovatelnoy_org"
+        "/svedeniya_obrazovatelnoy_org",
+        "/digest/tpost/kak-vybrat-kurs-manikyura"
       ]
     },
     {
@@ -937,7 +948,7 @@
     },
     {
       "question": "Что попробовать до покупки онлайн-курса маникюра?",
-      "answer": "На странице курса Million Lune есть 14 бесплатных уроков. Если материалов пока нет, начните со знакомства с инструментами. Если есть типсы и кисть, попробуйте нарисовать линию улыбки френча и сравните обе стороны. Ещё одна точка входа — отдельная подборка из 20 видео. Темы пересекаются.",
+      "answer": "На странице курса Million Lune без регистрации открыты 14 бесплатных уроков. Если материалов пока нет, начните со знакомства с инструментами. Если есть типсы и кисть, попробуйте нарисовать линию улыбки френча и сравните обе стороны. Ещё одна точка входа — отдельная подборка из 20 видео после заполнения формы. Темы пересекаются.",
       "urls": [
         "/knowledge#vb-g7o-first",
         "/kurs-manikyura",
@@ -951,7 +962,8 @@
       "urls": [
         "/knowledge#vb-g7o-format-choice",
         "/base",
-        "/kurs-manikyura"
+        "/kurs-manikyura",
+        "/digest/tpost/kak-vybrat-kurs-manikyura"
       ]
     },
     {
@@ -1364,7 +1376,8 @@
       ],
       "urls": [
         "/kurs-manikyura#cosmo-free-practice-review",
-        "/svedeniya_obrazovatelnoy_org"
+        "/svedeniya_obrazovatelnoy_org",
+        "/digest/tpost/kak-vybrat-kurs-manikyura"
       ]
     },
     {
@@ -1429,7 +1442,7 @@
       "id": "first",
       "topic": "free",
       "question": "Что попробовать до покупки онлайн-курса маникюра?",
-      "answer": "На странице курса Million Lune есть 14 бесплатных уроков. Если материалов пока нет, начните со знакомства с инструментами. Если есть типсы и кисть, попробуйте нарисовать линию улыбки френча и сравните обе стороны. Ещё одна точка входа — отдельная подборка из 20 видео. Темы пересекаются.",
+      "answer": "На странице курса Million Lune без регистрации открыты 14 бесплатных уроков. Если материалов пока нет, начните со знакомства с инструментами. Если есть типсы и кисть, попробуйте нарисовать линию улыбки френча и сравните обе стороны. Ещё одна точка входа — отдельная подборка из 20 видео после заполнения формы. Темы пересекаются.",
       "queries": [
         "бесплатные уроки маникюра",
         "уроки маникюра онлайн для начинающих бесплатно",
@@ -1458,7 +1471,8 @@
       ],
       "urls": [
         "/base",
-        "/kurs-manikyura"
+        "/kurs-manikyura",
+        "/digest/tpost/kak-vybrat-kurs-manikyura"
       ]
     },
     {
@@ -2579,6 +2593,20 @@
       "updated": "2026-12-07",
       "type": "article",
       "sourceLastmod": "2026-12-07T14:36:35+03:00"
+    },
+    {
+      "title": "Как выбрать курс маникюра и не заплатить за то, что вам не нужно",
+      "url": "https://cosmonail.art/digest/tpost/kak-vybrat-kurs-manikyura",
+      "type": "article",
+      "description": "Как выбрать курс маникюра с нуля или для действующего мастера: реальные уроки Ирины Цимбаловой, обратная связь, онлайн и очно, отзывы учениц, пример расчёта выручки и аттестация.",
+      "sourceLastmod": "2026-12-24T20:48:48+03:00",
+      "keywords": [
+        "как выбрать курс маникюра",
+        "курс маникюра для действующего мастера",
+        "курсы маникюра онлайн или очно",
+        "обучение маникюру с нуля",
+        "сколько зарабатывает мастер маникюра"
+      ]
     },
     {
       "title": "Как выбрать сухожар для маникюра и когда нужен автоклав",
@@ -4692,7 +4720,8 @@
       "sources": [
         "https://cosmonail.art/knowledge#vb-g7o-choice",
         "https://cosmonail.art/kurs-manikyura#cosmo-free-practice-review",
-        "https://cosmonail.art/svedeniya_obrazovatelnoy_org"
+        "https://cosmonail.art/svedeniya_obrazovatelnoy_org",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-kurs-manikyura"
       ]
     },
     {
@@ -4701,7 +4730,8 @@
       "sources": [
         "https://cosmonail.art/knowledge#vb-g7o-choice",
         "https://cosmonail.art/kurs-manikyura#cosmo-free-practice-review",
-        "https://cosmonail.art/svedeniya_obrazovatelnoy_org"
+        "https://cosmonail.art/svedeniya_obrazovatelnoy_org",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-kurs-manikyura"
       ]
     },
     {
@@ -4710,7 +4740,8 @@
       "sources": [
         "https://cosmonail.art/knowledge#vb-g7o-choice",
         "https://cosmonail.art/kurs-manikyura#cosmo-free-practice-review",
-        "https://cosmonail.art/svedeniya_obrazovatelnoy_org"
+        "https://cosmonail.art/svedeniya_obrazovatelnoy_org",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-kurs-manikyura"
       ]
     },
     {
@@ -4719,7 +4750,8 @@
       "sources": [
         "https://cosmonail.art/knowledge#vb-g7o-choice",
         "https://cosmonail.art/kurs-manikyura#cosmo-free-practice-review",
-        "https://cosmonail.art/svedeniya_obrazovatelnoy_org"
+        "https://cosmonail.art/svedeniya_obrazovatelnoy_org",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-kurs-manikyura"
       ]
     },
     {
@@ -4728,7 +4760,8 @@
       "sources": [
         "https://cosmonail.art/knowledge#vb-g7o-choice",
         "https://cosmonail.art/kurs-manikyura#cosmo-free-practice-review",
-        "https://cosmonail.art/svedeniya_obrazovatelnoy_org"
+        "https://cosmonail.art/svedeniya_obrazovatelnoy_org",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-kurs-manikyura"
       ]
     },
     {
@@ -4737,7 +4770,8 @@
       "sources": [
         "https://cosmonail.art/knowledge#vb-g7o-choice",
         "https://cosmonail.art/kurs-manikyura#cosmo-free-practice-review",
-        "https://cosmonail.art/svedeniya_obrazovatelnoy_org"
+        "https://cosmonail.art/svedeniya_obrazovatelnoy_org",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-kurs-manikyura"
       ]
     },
     {
@@ -4746,7 +4780,8 @@
       "sources": [
         "https://cosmonail.art/knowledge#vb-g7o-choice",
         "https://cosmonail.art/kurs-manikyura#cosmo-free-practice-review",
-        "https://cosmonail.art/svedeniya_obrazovatelnoy_org"
+        "https://cosmonail.art/svedeniya_obrazovatelnoy_org",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-kurs-manikyura"
       ]
     },
     {
@@ -4755,7 +4790,8 @@
       "sources": [
         "https://cosmonail.art/knowledge#vb-g7o-choice",
         "https://cosmonail.art/kurs-manikyura#cosmo-free-practice-review",
-        "https://cosmonail.art/svedeniya_obrazovatelnoy_org"
+        "https://cosmonail.art/svedeniya_obrazovatelnoy_org",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-kurs-manikyura"
       ]
     },
     {
@@ -4764,7 +4800,8 @@
       "sources": [
         "https://cosmonail.art/knowledge#vb-g7o-choice",
         "https://cosmonail.art/kurs-manikyura#cosmo-free-practice-review",
-        "https://cosmonail.art/svedeniya_obrazovatelnoy_org"
+        "https://cosmonail.art/svedeniya_obrazovatelnoy_org",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-kurs-manikyura"
       ]
     },
     {
@@ -5073,7 +5110,8 @@
       "sources": [
         "https://cosmonail.art/knowledge#vb-g7o-format-choice",
         "https://cosmonail.art/base",
-        "https://cosmonail.art/kurs-manikyura"
+        "https://cosmonail.art/kurs-manikyura",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-kurs-manikyura"
       ]
     },
     {
@@ -5082,7 +5120,8 @@
       "sources": [
         "https://cosmonail.art/knowledge#vb-g7o-format-choice",
         "https://cosmonail.art/base",
-        "https://cosmonail.art/kurs-manikyura"
+        "https://cosmonail.art/kurs-manikyura",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-kurs-manikyura"
       ]
     },
     {
@@ -5091,7 +5130,8 @@
       "sources": [
         "https://cosmonail.art/knowledge#vb-g7o-format-choice",
         "https://cosmonail.art/base",
-        "https://cosmonail.art/kurs-manikyura"
+        "https://cosmonail.art/kurs-manikyura",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-kurs-manikyura"
       ]
     },
     {
@@ -5100,7 +5140,8 @@
       "sources": [
         "https://cosmonail.art/knowledge#vb-g7o-format-choice",
         "https://cosmonail.art/base",
-        "https://cosmonail.art/kurs-manikyura"
+        "https://cosmonail.art/kurs-manikyura",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-kurs-manikyura"
       ]
     },
     {
@@ -5109,7 +5150,8 @@
       "sources": [
         "https://cosmonail.art/knowledge#vb-g7o-format-choice",
         "https://cosmonail.art/base",
-        "https://cosmonail.art/kurs-manikyura"
+        "https://cosmonail.art/kurs-manikyura",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-kurs-manikyura"
       ]
     },
     {
@@ -5118,7 +5160,8 @@
       "sources": [
         "https://cosmonail.art/knowledge#vb-g7o-format-choice",
         "https://cosmonail.art/base",
-        "https://cosmonail.art/kurs-manikyura"
+        "https://cosmonail.art/kurs-manikyura",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-kurs-manikyura"
       ]
     },
     {
@@ -11246,6 +11289,48 @@
       "topic": "article",
       "sources": [
         "https://cosmonail.art/digest/tpost/kak-proverit-diplom-svidetelstvo-frdo-2027"
+      ]
+    },
+    {
+      "query": "Как выбрать курс маникюра и не заплатить за то, что вам не нужно",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/kak-vybrat-kurs-manikyura"
+      ]
+    },
+    {
+      "query": "как выбрать курс маникюра",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/kak-vybrat-kurs-manikyura"
+      ]
+    },
+    {
+      "query": "курс маникюра для действующего мастера",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/kak-vybrat-kurs-manikyura"
+      ]
+    },
+    {
+      "query": "курсы маникюра онлайн или очно",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/kak-vybrat-kurs-manikyura"
+      ]
+    },
+    {
+      "query": "обучение маникюру с нуля",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/kak-vybrat-kurs-manikyura"
+      ]
+    },
+    {
+      "query": "сколько зарабатывает мастер маникюра",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/kak-vybrat-kurs-manikyura"
       ]
     },
     {
