@@ -2833,15 +2833,14 @@
       "url": "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura",
       "type": "article",
       "description": "Рынок красоты растёт, а клиенты записываются реже. Как мастеру маникюра считать выручку, привлекать новых клиентов и перестроить работу: реальные данные и чек-лист.",
-      "sourceLastmod": "2026-12-24T22:30:45+03:00",
+      "sourceLastmod": "2026-12-24T22:35:11+03:00",
       "keywords": [
-        "как мастеру маникюра найти клиентов",
         "как привлечь клиентов мастеру маникюра",
         "как сохранить доход мастеру маникюра",
         "маникюр без покрытия спрос",
         "почему клиенты реже ходят на маникюр",
         "рынок маникюра 2027",
-        "сколько зарабатывает м",
+        "сколько зарабатывает мастер маникюра",
         "спрос на услуги маникюра 2026"
       ]
     },
@@ -11546,7 +11545,8 @@
       "query": "сколько зарабатывает мастер маникюра",
       "topic": "article",
       "sources": [
-        "https://cosmonail.art/digest/tpost/kak-vybrat-kurs-manikyura"
+        "https://cosmonail.art/digest/tpost/kak-vybrat-kurs-manikyura",
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
     },
     {
@@ -11928,13 +11928,6 @@
       ]
     },
     {
-      "query": "как мастеру маникюра найти клиентов",
-      "topic": "article",
-      "sources": [
-        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
-      ]
-    },
-    {
       "query": "как привлечь клиентов мастеру маникюра",
       "topic": "article",
       "sources": [
@@ -11964,13 +11957,6 @@
     },
     {
       "query": "рынок маникюра 2027",
-      "topic": "article",
-      "sources": [
-        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
-      ]
-    },
-    {
-      "query": "сколько зарабатывает м",
       "topic": "article",
       "sources": [
         "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
