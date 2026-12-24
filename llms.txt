@@ -44,6 +44,9 @@
 - [Что записывать в журнал стерилизации инструментов мастеру маникюра?](https://cosmonail.art/knowledge#vb-g7o-log-fields)
 - [Как связать записи о предстерилизационной очистке и стерилизации?](https://cosmonail.art/knowledge#vb-g7o-log-party)
 - [Что записать в журнал, если цикл стерилизации прервался?](https://cosmonail.art/knowledge#vb-g7o-log-interrupted)
+- [Почему оборот индустрии красоты растёт, а мастер маникюра может зарабатывать меньше?](https://cosmonail.art/knowledge#vb-g7o-market-turnover)
+- [Как рассчитать потери выручки мастера, если клиенты стали приходить реже?](https://cosmonail.art/knowledge#vb-g7o-visit-revenue)
+- [Есть ли спрос на мастеров маникюра и педикюра?](https://cosmonail.art/knowledge#vb-g7o-nail-demand-2026)
 
 ## Вопросы читателей
 - [Выбор подарочного сертификата](https://cosmonailinfo-hash.github.io/million-lune-knowledge/gift-guide.html)

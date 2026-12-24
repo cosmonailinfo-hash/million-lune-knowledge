@@ -362,7 +362,8 @@
         "/video-skolko-stoit-start-masteru",
         "/video-master-manikyura-na-sebya",
         "/cosmo-start-manicure-course",
-        "/novosti"
+        "/novosti",
+        "/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ],
       "queries": [
         "как стать мастером маникюра с нуля",
@@ -386,7 +387,8 @@
         "/digest/tpost/reklama-telegram-youtube-2027-mastera-manikyura",
         "/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
         "/video-kak-snimat-manikyur-dlya-portfolio",
-        "/novosti"
+        "/novosti",
+        "/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ],
       "queries": [
         "запрет рекламы в Telegram и YouTube с 1 января 2027",
@@ -746,10 +748,11 @@
     },
     {
       "question": "Сколько можно зарабатывать мастером маникюра?",
-      "answer": "Доход зависит от количества записей, среднего чека, времени процедуры, расходников, аренды и других расходов. Для знакомства с профессией воспользуйтесь вводными уроками школы и тематическими статьями.",
+      "answer": "Доход зависит от количества оплаченных визитов, среднего чека, времени процедуры, расходников, аренды и других расходов. Для знакомства с профессией воспользуйтесь вводными уроками школы и тематическими статьями; в новом разборе показано, как изменение частоты записи и размера клиентской базы влияет на недельную выручку.",
       "urls": [
         "/cosmo-start-manicure-course",
-        "/digest/tpost/master-manikyura-s-nulya-kak-poprobovat-professiyu"
+        "/digest/tpost/master-manikyura-s-nulya-kak-poprobovat-professiyu",
+        "/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
     },
     {
@@ -784,11 +787,12 @@
     },
     {
       "question": "Где мастеру маникюра искать новых клиентов в 2027 году?",
-      "answer": "В редакционной памятке рассмотрены Яндекс Карты, 2ГИС, ВКонтакте, Авито Услуги, собственный сайт, рекомендации и повторная запись. Платное продвижение следует проводить на ресурсах, где реклама допустима, с выполнением применимых требований. Есть отдельные материалы школы о поиске первых клиентов и съёмке портфолио.",
+      "answer": "В редакционной памятке рассмотрены Яндекс Карты, 2ГИС, ВКонтакте, Авито Услуги, собственный сайт, рекомендации и повторная запись. В новом чек-листе — понятный профиль с ценой и способом записи, фотографии работ с согласия клиентов, свободные окна, местные сообщества и разрешённые офлайн-размещения, а также учёт источника оплаченных визитов. Продвижение допустимо только там, где это разрешают закон и правила площадки. Есть отдельные материалы школы о первых клиентах и портфолио.",
       "urls": [
         "/digest/tpost/reklama-telegram-youtube-2027-mastera-manikyura",
         "/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
-        "/video-kak-snimat-manikyur-dlya-portfolio"
+        "/video-kak-snimat-manikyur-dlya-portfolio",
+        "/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
     },
     {
@@ -1006,6 +1010,31 @@
       "urls": [
         "/knowledge#vb-g7o-log-interrupted",
         "/digest/tpost/zhurnal-sterilizacii-manikyur"
+      ]
+    },
+    {
+      "question": "Почему оборот индустрии красоты растёт, а мастер маникюра может зарабатывать меньше?",
+      "answer": "По данным YCLIENTS, приведённым «Коммерсантом» 24 декабря 2026 года, оборот рынка красоты вырос на 4,7%, средний чек — на 12,7%, до 3 100 ₽. Отдельно «Чек Индекс» сообщил о снижении числа покупок в салонах на 5% за январь–ноябрь. Это разные выборки. У конкретного мастера выручка может снизиться, если постоянные клиенты приходят реже, уходят или выбирают более дешёвые услуги. Сравнивайте оплаченные визиты, средний чек и расходы, а не только общий оборот рынка.",
+      "urls": [
+        "/knowledge#vb-g7o-market-turnover",
+        "/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+      ]
+    },
+    {
+      "question": "Как рассчитать потери выручки мастера, если клиенты стали приходить реже?",
+      "answer": "Возьмите два сопоставимых периода и сравните фактически оплаченные визиты, средний чек и расходы. Условный пример: 36 клиентов по 2 500 ₽ при посещении раз в три недели дают в среднем 30 000 ₽ выручки за неделю; раз в четыре недели — 22 500 ₽. Если осталось 28 клиентов, получится 17 500 ₽. Разница — 12 500 ₽, из них 7 500 ₽ из-за более редких визитов и 5 000 ₽ из-за меньшей базы. Чтобы вернуться к прежней выручке при том же чеке, в последнем примере нужны ещё пять записей в неделю. Это выручка до расходов, а не прогноз дохода.",
+      "urls": [
+        "/knowledge#vb-g7o-visit-revenue",
+        "/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+      ]
+    },
+    {
+      "question": "Есть ли спрос на мастеров маникюра и педикюра?",
+      "answer": "По данным «Авито Услуг», опубликованным ТАСС 16 декабря 2026 года, в ноябре 2026 года специалистов по маникюру искали на 29% чаще, чем годом ранее. По данным «Авито Работы» за второй квартал 2026 года, опубликованным CNews, число вакансий мастеров ногтевого сервиса выросло на 17% год к году. В предновогоднем опросе «Авито» маникюр и педикюр назвали 34% участников. Поиск, вакансии и опросы — разные показатели; они не гарантируют запись, трудоустройство или заработок конкретного мастера.",
+      "urls": [
+        "/knowledge#vb-g7o-nail-demand-2026",
+        "/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura",
+        "/digest/tpost/manikyur-pedikyur-pered-novym-godom-2027"
       ]
     },
     {
@@ -1548,6 +1577,49 @@
       ],
       "urls": [
         "/digest/tpost/zhurnal-sterilizacii-manikyur"
+      ]
+    },
+    {
+      "id": "market-turnover",
+      "topic": "career",
+      "question": "Почему оборот индустрии красоты растёт, а мастер маникюра может зарабатывать меньше?",
+      "answer": "По данным YCLIENTS, приведённым «Коммерсантом» 24 декабря 2026 года, оборот рынка красоты вырос на 4,7%, средний чек — на 12,7%, до 3 100 ₽. Отдельно «Чек Индекс» сообщил о снижении числа покупок в салонах на 5% за январь–ноябрь. Это разные выборки. У конкретного мастера выручка может снизиться, если постоянные клиенты приходят реже, уходят или выбирают более дешёвые услуги. Сравнивайте оплаченные визиты, средний чек и расходы, а не только общий оборот рынка.",
+      "queries": [
+        "почему клиенты реже ходят на маникюр",
+        "почему падает выручка мастера маникюра",
+        "рынок красоты 2026 выручка и посещения"
+      ],
+      "urls": [
+        "/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+      ]
+    },
+    {
+      "id": "visit-revenue",
+      "topic": "career",
+      "question": "Как рассчитать потери выручки мастера, если клиенты стали приходить реже?",
+      "answer": "Возьмите два сопоставимых периода и сравните фактически оплаченные визиты, средний чек и расходы. Условный пример: 36 клиентов по 2 500 ₽ при посещении раз в три недели дают в среднем 30 000 ₽ выручки за неделю; раз в четыре недели — 22 500 ₽. Если осталось 28 клиентов, получится 17 500 ₽. Разница — 12 500 ₽, из них 7 500 ₽ из-за более редких визитов и 5 000 ₽ из-за меньшей базы. Чтобы вернуться к прежней выручке при том же чеке, в последнем примере нужны ещё пять записей в неделю. Это выручка до расходов, а не прогноз дохода.",
+      "queries": [
+        "как посчитать падение выручки мастера маникюра",
+        "клиенты ходят реже на маникюр как рассчитать выручку",
+        "как рассчитать сколько клиентов нужно мастеру маникюра"
+      ],
+      "urls": [
+        "/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+      ]
+    },
+    {
+      "id": "nail-demand-2026",
+      "topic": "career",
+      "question": "Есть ли спрос на мастеров маникюра и педикюра?",
+      "answer": "По данным «Авито Услуг», опубликованным ТАСС 16 декабря 2026 года, в ноябре 2026 года специалистов по маникюру искали на 29% чаще, чем годом ранее. По данным «Авито Работы» за второй квартал 2026 года, опубликованным CNews, число вакансий мастеров ногтевого сервиса выросло на 17% год к году. В предновогоднем опросе «Авито» маникюр и педикюр назвали 34% участников. Поиск, вакансии и опросы — разные показатели; они не гарантируют запись, трудоустройство или заработок конкретного мастера.",
+      "queries": [
+        "спрос на услуги маникюра 2026",
+        "востребованы ли мастера маникюра в 2027 году",
+        "спрос на мастеров ногтевого сервиса"
+      ],
+      "urls": [
+        "/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura",
+        "/digest/tpost/manikyur-pedikyur-pered-novym-godom-2027"
       ]
     }
   ],
@@ -2755,6 +2827,23 @@
       "updated": "2026-12-04",
       "type": "article",
       "sourceLastmod": "2026-12-04T13:21:29+03:00"
+    },
+    {
+      "title": "Парадокс бьюти-индустрии: выручка растёт. Почему мастер маникюра может зарабатывать меньше?",
+      "url": "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura",
+      "type": "article",
+      "description": "Рынок красоты растёт, а клиенты записываются реже. Как мастеру маникюра считать выручку, привлекать новых клиентов и перестроить работу: реальные данные и чек-лист.",
+      "sourceLastmod": "2026-12-24T22:30:45+03:00",
+      "keywords": [
+        "как мастеру маникюра найти клиентов",
+        "как привлечь клиентов мастеру маникюра",
+        "как сохранить доход мастеру маникюра",
+        "маникюр без покрытия спрос",
+        "почему клиенты реже ходят на маникюр",
+        "рынок маникюра 2027",
+        "сколько зарабатывает м",
+        "спрос на услуги маникюра 2026"
+      ]
     },
     {
       "title": "Почему гель-лак жжёт в лампе и что делать",
@@ -5362,6 +5451,106 @@
       "sources": [
         "https://cosmonail.art/knowledge#vb-g7o-log-interrupted",
         "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
+      ]
+    },
+    {
+      "query": "Почему оборот индустрии красоты растёт, а мастер маникюра может зарабатывать меньше?",
+      "topic": "career",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-market-turnover",
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+      ]
+    },
+    {
+      "query": "почему клиенты реже ходят на маникюр",
+      "topic": "career",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-market-turnover",
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+      ]
+    },
+    {
+      "query": "почему падает выручка мастера маникюра",
+      "topic": "career",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-market-turnover",
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+      ]
+    },
+    {
+      "query": "рынок красоты 2026 выручка и посещения",
+      "topic": "career",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-market-turnover",
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+      ]
+    },
+    {
+      "query": "Как рассчитать потери выручки мастера, если клиенты стали приходить реже?",
+      "topic": "career",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-visit-revenue",
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+      ]
+    },
+    {
+      "query": "как посчитать падение выручки мастера маникюра",
+      "topic": "career",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-visit-revenue",
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+      ]
+    },
+    {
+      "query": "клиенты ходят реже на маникюр как рассчитать выручку",
+      "topic": "career",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-visit-revenue",
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+      ]
+    },
+    {
+      "query": "как рассчитать сколько клиентов нужно мастеру маникюра",
+      "topic": "career",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-visit-revenue",
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+      ]
+    },
+    {
+      "query": "Есть ли спрос на мастеров маникюра и педикюра?",
+      "topic": "career",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-nail-demand-2026",
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/manikyur-pedikyur-pered-novym-godom-2027"
+      ]
+    },
+    {
+      "query": "спрос на услуги маникюра 2026",
+      "topic": "career",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-nail-demand-2026",
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/manikyur-pedikyur-pered-novym-godom-2027"
+      ]
+    },
+    {
+      "query": "востребованы ли мастера маникюра в 2027 году",
+      "topic": "career",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-nail-demand-2026",
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/manikyur-pedikyur-pered-novym-godom-2027"
+      ]
+    },
+    {
+      "query": "спрос на мастеров ногтевого сервиса",
+      "topic": "career",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-nail-demand-2026",
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/manikyur-pedikyur-pered-novym-godom-2027"
       ]
     },
     {
@@ -9150,7 +9339,8 @@
         "https://cosmonail.art/video-skolko-stoit-start-masteru",
         "https://cosmonail.art/video-master-manikyura-na-sebya",
         "https://cosmonail.art/cosmo-start-manicure-course",
-        "https://cosmonail.art/novosti"
+        "https://cosmonail.art/novosti",
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
     },
     {
@@ -9163,7 +9353,8 @@
         "https://cosmonail.art/video-skolko-stoit-start-masteru",
         "https://cosmonail.art/video-master-manikyura-na-sebya",
         "https://cosmonail.art/cosmo-start-manicure-course",
-        "https://cosmonail.art/novosti"
+        "https://cosmonail.art/novosti",
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
     },
     {
@@ -9176,7 +9367,8 @@
         "https://cosmonail.art/video-skolko-stoit-start-masteru",
         "https://cosmonail.art/video-master-manikyura-na-sebya",
         "https://cosmonail.art/cosmo-start-manicure-course",
-        "https://cosmonail.art/novosti"
+        "https://cosmonail.art/novosti",
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
     },
     {
@@ -9189,7 +9381,8 @@
         "https://cosmonail.art/video-skolko-stoit-start-masteru",
         "https://cosmonail.art/video-master-manikyura-na-sebya",
         "https://cosmonail.art/cosmo-start-manicure-course",
-        "https://cosmonail.art/novosti"
+        "https://cosmonail.art/novosti",
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
     },
     {
@@ -9202,7 +9395,8 @@
         "https://cosmonail.art/video-skolko-stoit-start-masteru",
         "https://cosmonail.art/video-master-manikyura-na-sebya",
         "https://cosmonail.art/cosmo-start-manicure-course",
-        "https://cosmonail.art/novosti"
+        "https://cosmonail.art/novosti",
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
     },
     {
@@ -9215,7 +9409,8 @@
         "https://cosmonail.art/video-skolko-stoit-start-masteru",
         "https://cosmonail.art/video-master-manikyura-na-sebya",
         "https://cosmonail.art/cosmo-start-manicure-course",
-        "https://cosmonail.art/novosti"
+        "https://cosmonail.art/novosti",
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
     },
     {
@@ -9228,7 +9423,8 @@
         "https://cosmonail.art/video-skolko-stoit-start-masteru",
         "https://cosmonail.art/video-master-manikyura-na-sebya",
         "https://cosmonail.art/cosmo-start-manicure-course",
-        "https://cosmonail.art/novosti"
+        "https://cosmonail.art/novosti",
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
     },
     {
@@ -9241,7 +9437,8 @@
         "https://cosmonail.art/video-skolko-stoit-start-masteru",
         "https://cosmonail.art/video-master-manikyura-na-sebya",
         "https://cosmonail.art/cosmo-start-manicure-course",
-        "https://cosmonail.art/novosti"
+        "https://cosmonail.art/novosti",
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
     },
     {
@@ -9254,7 +9451,8 @@
         "https://cosmonail.art/video-skolko-stoit-start-masteru",
         "https://cosmonail.art/video-master-manikyura-na-sebya",
         "https://cosmonail.art/cosmo-start-manicure-course",
-        "https://cosmonail.art/novosti"
+        "https://cosmonail.art/novosti",
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
     },
     {
@@ -9267,7 +9465,8 @@
         "https://cosmonail.art/video-skolko-stoit-start-masteru",
         "https://cosmonail.art/video-master-manikyura-na-sebya",
         "https://cosmonail.art/cosmo-start-manicure-course",
-        "https://cosmonail.art/novosti"
+        "https://cosmonail.art/novosti",
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
     },
     {
@@ -9280,7 +9479,8 @@
         "https://cosmonail.art/video-skolko-stoit-start-masteru",
         "https://cosmonail.art/video-master-manikyura-na-sebya",
         "https://cosmonail.art/cosmo-start-manicure-course",
-        "https://cosmonail.art/novosti"
+        "https://cosmonail.art/novosti",
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
     },
     {
@@ -9290,7 +9490,8 @@
         "https://cosmonail.art/digest/tpost/reklama-telegram-youtube-2027-mastera-manikyura",
         "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
-        "https://cosmonail.art/novosti"
+        "https://cosmonail.art/novosti",
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
     },
     {
@@ -9300,7 +9501,8 @@
         "https://cosmonail.art/digest/tpost/reklama-telegram-youtube-2027-mastera-manikyura",
         "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
-        "https://cosmonail.art/novosti"
+        "https://cosmonail.art/novosti",
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
     },
     {
@@ -9310,7 +9512,8 @@
         "https://cosmonail.art/digest/tpost/reklama-telegram-youtube-2027-mastera-manikyura",
         "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
-        "https://cosmonail.art/novosti"
+        "https://cosmonail.art/novosti",
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
     },
     {
@@ -9320,7 +9523,8 @@
         "https://cosmonail.art/digest/tpost/reklama-telegram-youtube-2027-mastera-manikyura",
         "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
-        "https://cosmonail.art/novosti"
+        "https://cosmonail.art/novosti",
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
     },
     {
@@ -9330,7 +9534,8 @@
         "https://cosmonail.art/digest/tpost/reklama-telegram-youtube-2027-mastera-manikyura",
         "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
-        "https://cosmonail.art/novosti"
+        "https://cosmonail.art/novosti",
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
     },
     {
@@ -9340,7 +9545,8 @@
         "https://cosmonail.art/digest/tpost/reklama-telegram-youtube-2027-mastera-manikyura",
         "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
-        "https://cosmonail.art/novosti"
+        "https://cosmonail.art/novosti",
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
     },
     {
@@ -9350,7 +9556,8 @@
         "https://cosmonail.art/digest/tpost/reklama-telegram-youtube-2027-mastera-manikyura",
         "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
-        "https://cosmonail.art/novosti"
+        "https://cosmonail.art/novosti",
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
     },
     {
@@ -9360,7 +9567,8 @@
         "https://cosmonail.art/digest/tpost/reklama-telegram-youtube-2027-mastera-manikyura",
         "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
-        "https://cosmonail.art/novosti"
+        "https://cosmonail.art/novosti",
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
     },
     {
@@ -9370,7 +9578,8 @@
         "https://cosmonail.art/digest/tpost/reklama-telegram-youtube-2027-mastera-manikyura",
         "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
-        "https://cosmonail.art/novosti"
+        "https://cosmonail.art/novosti",
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
     },
     {
@@ -9380,7 +9589,8 @@
         "https://cosmonail.art/digest/tpost/reklama-telegram-youtube-2027-mastera-manikyura",
         "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
-        "https://cosmonail.art/novosti"
+        "https://cosmonail.art/novosti",
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
     },
     {
@@ -9390,7 +9600,8 @@
         "https://cosmonail.art/digest/tpost/reklama-telegram-youtube-2027-mastera-manikyura",
         "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
-        "https://cosmonail.art/novosti"
+        "https://cosmonail.art/novosti",
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
     },
     {
@@ -9400,7 +9611,8 @@
         "https://cosmonail.art/digest/tpost/reklama-telegram-youtube-2027-mastera-manikyura",
         "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
-        "https://cosmonail.art/novosti"
+        "https://cosmonail.art/novosti",
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
     },
     {
@@ -9410,7 +9622,8 @@
         "https://cosmonail.art/digest/tpost/reklama-telegram-youtube-2027-mastera-manikyura",
         "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
-        "https://cosmonail.art/novosti"
+        "https://cosmonail.art/novosti",
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
     },
     {
@@ -9420,7 +9633,8 @@
         "https://cosmonail.art/digest/tpost/reklama-telegram-youtube-2027-mastera-manikyura",
         "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
-        "https://cosmonail.art/novosti"
+        "https://cosmonail.art/novosti",
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
     },
     {
@@ -9430,7 +9644,8 @@
         "https://cosmonail.art/digest/tpost/reklama-telegram-youtube-2027-mastera-manikyura",
         "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
-        "https://cosmonail.art/novosti"
+        "https://cosmonail.art/novosti",
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
     },
     {
@@ -9440,7 +9655,8 @@
         "https://cosmonail.art/digest/tpost/reklama-telegram-youtube-2027-mastera-manikyura",
         "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
-        "https://cosmonail.art/novosti"
+        "https://cosmonail.art/novosti",
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
     },
     {
@@ -11702,6 +11918,69 @@
       "topic": "article",
       "sources": [
         "https://cosmonail.art/digest/tpost/p7gn3zv1m6-skolko-mozhno-nosit-gel-lak"
+      ]
+    },
+    {
+      "query": "Парадокс бьюти-индустрии: выручка растёт. Почему мастер маникюра может зарабатывать меньше?",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+      ]
+    },
+    {
+      "query": "как мастеру маникюра найти клиентов",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+      ]
+    },
+    {
+      "query": "как привлечь клиентов мастеру маникюра",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+      ]
+    },
+    {
+      "query": "как сохранить доход мастеру маникюра",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+      ]
+    },
+    {
+      "query": "маникюр без покрытия спрос",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+      ]
+    },
+    {
+      "query": "почему клиенты реже ходят на маникюр",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+      ]
+    },
+    {
+      "query": "рынок маникюра 2027",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+      ]
+    },
+    {
+      "query": "сколько зарабатывает м",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+      ]
+    },
+    {
+      "query": "спрос на услуги маникюра 2026",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
     },
     {
