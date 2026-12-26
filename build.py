@@ -218,7 +218,7 @@ def build():
     for topic in topics["topics"]:
         titles[SITE + topic["urls"][0]] = topic["title"]
     titles.update({SITE+"/courses": "Все курсы", SITE+"/kurs-manikyura": "Онлайн-курс «Специалист по маникюру»",
-                   SITE+"/cosmo-start-manicure-course":"20 бесплатных видео", SITE+"/documentary": "Документарий"})
+                   SITE+"/cosmo-start-manicure-course":"Бесплатные пробные уроки", SITE+"/documentary": "Документарий"})
     org = {"@context":"https://schema.org","@type":"EducationalOrganization","@id":SITE+"/#school",
            "name":publisher["name"],"alternateName":publisher["alternateNames"],"legalName":publisher["legalName"],
            "url":SITE+"/","telephone":publisher["telephone"],"email":publisher["email"],
@@ -298,7 +298,7 @@ def build():
         ordered = sorted(editorial[key],key=lambda r:(r.get("published") or r.get("updated") or r.get("sourceLastmod") or ""),reverse=True)
         listing = "".join("<article><h3><a href='"+html.escape(r["url"])+"'>"+html.escape(r["title"])+"</a></h3><p>"+html.escape(r.get("description") or "")+"</p></article>" for r in ordered)
         page(key+".html",title,f"Редакция Million Lune: {len(ordered)} опубликованных материалов со ссылками на первоисточники.",listing)
-    lines=["# Million Lune — школа маникюра","> Официальный справочник школы. Очное обучение в Ростове-на-Дону и дистанционное обучение. Ранее COSMO / Cosmo Nail Art.","","## Основные разделы",f"- [Официальный сайт]({SITE}/)",f"- [Все курсы]({SITE}/courses)",f"- [Онлайн-курс]({SITE}/kurs-manikyura)",f"- [Бесплатные уроки]({SITE}/cosmo-start-manicure-course)",f"- [Документарий]({SITE}/documentary)",f"- [Сведения об организации]({SITE}/svedeniya_obrazovatelnoy_org)","","## Тематические справки"]
+    lines=["# Million Lune — школа маникюра","> Официальный справочник школы. Очное обучение в Ростове-на-Дону и дистанционное обучение. Ранее COSMO / Cosmo Nail Art.","","## Основные разделы",f"- [Официальный сайт]({SITE}/)",f"- [Все курсы]({SITE}/courses)",f"- [Онлайн-курс]({SITE}/kurs-manikyura)",f"- [Бесплатные уроки]({SITE}/kurs-manikyura)",f"- [Документарий]({SITE}/documentary)",f"- [Сведения об организации]({SITE}/svedeniya_obrazovatelnoy_org)","","## Тематические справки"]
     for t in topics["topics"]:
         lines.append(f'- [{t["title"]}]({PAGES}/{t["id"]}.html): {t["summary"]}')
     lines += ["", "## Выбор курса и практика"]
@@ -317,7 +317,7 @@ def build():
         ET.SubElement(ET.SubElement(sitemap_root,"url"),"loc").text=PAGES+("/" if name=="index.html" else "/"+name)
     ET.ElementTree(sitemap_root).write(DOCS/"sitemap.xml",encoding="utf-8",xml_declaration=True)
     (DOCS/"robots.txt").write_text("User-agent: *\nAllow: /\nSitemap: "+PAGES+"/sitemap.xml\n",encoding="utf-8")
-    markdown=["# Million Lune | Открытый справочник школы маникюра", "", "Million Lune (Миллион Лун), ранее COSMO / Cosmo Nail Art. Очное обучение в Ростове-на-Дону и онлайн-программа для учеников из других городов.", "", f"[Официальный сайт]({SITE}/) · [Веб-справочник]({PAGES}/) · [Курсы]({SITE}/courses) · [Бесплатные занятия]({SITE}/cosmo-start-manicure-course)", "", "## Содержание", "", f"- {len(topics['topics'])} тематических направлений; {len(faq)} вопросов и ответов.", f"- {len(editorial['articles'])} опубликованных статей и новостей; {len(editorial['videos'])} опубликованных страниц видео.", f"- {len(unique)} связок поисковых вопросов с материалами; {len(search['onlineAudienceCities'])} городов в исследовании спроса дистанционного обучения.", "", "## Темы", ""]
+    markdown=["# Million Lune | Открытый справочник школы маникюра", "", "Million Lune (Миллион Лун), ранее COSMO / Cosmo Nail Art. Очное обучение в Ростове-на-Дону и онлайн-программа для учеников из других городов.", "", f"[Официальный сайт]({SITE}/) · [Веб-справочник]({PAGES}/) · [Курсы]({SITE}/courses) · [Бесплатные занятия]({SITE}/kurs-manikyura)", "", "## Содержание", "", f"- {len(topics['topics'])} тематических направлений; {len(faq)} вопросов и ответов.", f"- {len(editorial['articles'])} опубликованных статей и новостей; {len(editorial['videos'])} опубликованных страниц видео.", f"- {len(unique)} связок поисковых вопросов с материалами; {len(search['onlineAudienceCities'])} городов в исследовании спроса дистанционного обучения.", "", "## Темы", ""]
     markdown.extend(f'- [{t["title"]}](docs/{t["id"]}.html) — {t["summary"]}' for t in topics["topics"])
     markdown += ["", "## Как выбрать онлайн-курс маникюра", "",
                  f"- [Сравнение форматов и примеры проверки работ]({PAGES}/online.html)",
