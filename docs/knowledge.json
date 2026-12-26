@@ -53,10 +53,9 @@
     {
       "id": "online",
       "title": "Онлайн-курс маникюра с нуля из любого города",
-      "summary": "Онлайн-программа «Специалист по маникюру» рассчитана на начинающих без опыта и действующих мастеров, желающих систематизировать знания и улучшить технику. Практические работы выполняются на своих материалах и моделях, преподаватель разбирает работы по фотографиям. Доступ к урокам бессрочный, сопровождение преподавателя — 6 месяцев. До 31 января 2027 года включительно действует праздничная акция на обучение: 19 940 ₽ вместо 30 000 ₽ либо первый платёж 5 940 ₽ и четыре платежа по 3 500 ₽. Бесплатные уроки и программа доступны на официальной странице курса; вид документа зависит от образования и условий завершения обучения.",
+      "summary": "Онлайн-программа «Специалист по маникюру» рассчитана на начинающих без опыта и действующих мастеров, желающих систематизировать знания и улучшить технику. Практические работы выполняются на своих материалах и моделях, преподаватель разбирает работы по фотографиям. Доступ к урокам бессрочный, сопровождение преподавателя — 6 месяцев. До 31 января 2027 года включительно действует праздничная акция на обучение: 19 940 ₽ вместо 30 000 ₽ либо первый платёж 5 940 ₽ и четыре платежа по 3 500 ₽. На официальной странице курса доступны его программа, презентация и регистрация на 14 бесплатных пробных уроков; вид документа зависит от образования и условий завершения обучения.",
       "urls": [
         "/kurs-manikyura",
-        "/cosmo-start-manicure-course",
         "/program-manicure",
         "/distantsionnoe-obuchenie-voprosy-i-otvety"
       ],
@@ -171,9 +170,8 @@
     {
       "id": "free",
       "title": "Бесплатные уроки и практические мастер-классы",
-      "summary": "На странице онлайн-курса Million Lune открыты 14 бесплатных уроков без регистрации. Отдельная подборка из 20 видео, включая презентацию полного курса, доступна после заполнения формы. Темы пересекаются. Среди занятий — инструменты и материалы, обустройство рабочего места, френч, рабочие зоны фрезы и снятие покрытия. Бесплатные материалы подходят для знакомства с обучением; условия полного курса приведены отдельно.",
+      "summary": "На официальной странице онлайн-курса Million Lune можно получить доступ к 14 бесплатным пробным урокам после регистрации. Дополнительно в пробном кабинете доступны две бонусные лекции: «Сколько может зарабатывать мастер маникюра?» и «Как найти первых клиентов?». На странице курса также можно посмотреть 16-минутную презентацию Ирины Цимбаловой без регистрации. Среди занятий — инструменты и материалы, обустройство рабочего места, френч, рабочие зоны фрезы и снятие покрытия. Бесплатные материалы подходят для знакомства с обучением; условия полного курса приведены отдельно.",
       "urls": [
-        "/cosmo-start-manicure-course",
         "/kurs-manikyura",
         "/digest",
         "/praktika-manikyura-video",
@@ -200,7 +198,6 @@
         "/digest/tpost/10-nahodok-dlya-manikyura-na-wildberries-chast-1",
         "/digest/tpost/chto-kupit-dlya-manikyura-s-nulya",
         "/digest/tpost/rabochee-mesto-mastera-manikyura",
-        "/cosmo-start-manicure-course",
         "/kurs-manikyura",
         "/video-skolko-stoit-start-masteru"
       ],
@@ -361,7 +358,7 @@
         "/video-kak-snimat-manikyur-dlya-portfolio",
         "/video-skolko-stoit-start-masteru",
         "/video-master-manikyura-na-sebya",
-        "/cosmo-start-manicure-course",
+        "/kurs-manikyura",
         "/novosti",
         "/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ],
@@ -490,9 +487,9 @@
     }
   ],
   "courses": {
-    "checkedOn": "2026-12-19",
-    "source": "Официальная страница онлайн-курса Million Lune, проверенная 19.12.2026; остальные цены — по сверке публичного прайса 17.12.2026.",
-    "note": "Стоимость онлайн-курса указана с учётом датированной акции. После завершения акции сверяйте цену и условия оплаты на официальной странице. Остальные программы — по сверке на 17 декабря 2026 года.",
+    "checkedOn": "2026-12-26",
+    "source": "Официальная страница онлайн-курса Million Lune и предложение после регистрации в пробном кабинете, проверены 26.12.2026; остальные цены — по сверке публичного прайса 17.12.2026.",
+    "note": "Стоимость онлайн-курса указана с учётом датированной акции. Условия оплаты доступны в пробном кабинете после регистрации на официальной странице курса; после окончания акции действует обычная цена 30 000 ₽. Сверяйте актуальные условия. Остальные программы — по сверке на 17 декабря 2026 года.",
     "catalog": "https://cosmonail.art/courses",
     "items": [
       {
@@ -500,7 +497,7 @@
         "category": "Онлайн курс",
         "priceRUB": 19940,
         "url": "https://cosmonail.art/kurs-manikyura",
-        "access": "Бессрочный доступ к урокам онлайн-курса; 6 месяцев сопровождения преподавателя.",
+        "access": "Бессрочный доступ к урокам онлайн-курса; 6 месяцев проверки работ и сопровождения преподавателя.",
         "promotion": {
           "title": "Праздничная акция на обучение",
           "regularPriceRUB": 30000,
@@ -584,7 +581,7 @@
       "answer": "Сравните учебную программу, количество и формат практики, обратную связь преподавателя, условия выдачи документов, опубликованные сведения об образовательной организации и отзывы. В Million Lune можно начать знакомство с бесплатных уроков.",
       "urls": [
         "/courses",
-        "/cosmo-start-manicure-course",
+        "/kurs-manikyura",
         "/documentary",
         "/reviews",
         "/digest/tpost/kak-vybrat-kurs-manikyura"
@@ -608,10 +605,9 @@
     },
     {
       "question": "Есть ли бесплатные уроки и нужно ли за них платить?",
-      "answer": "На странице онлайн-курса 14 бесплатных уроков можно посмотреть без регистрации. Отдельная подборка из 20 видео, включая презентацию полного курса, открывается после заполнения формы. Темы пересекаются. Бесплатные материалы не предоставляют личного преподавателя, квалификацию или диплом.",
+      "answer": "На официальной странице онлайн-курса Million Lune можно получить доступ к 14 бесплатным пробным урокам после регистрации. Дополнительно в пробном кабинете доступны две бонусные лекции: «Сколько может зарабатывать мастер маникюра?» и «Как найти первых клиентов?». На странице курса также можно посмотреть 16-минутную презентацию Ирины Цимбаловой без регистрации. Бесплатные материалы не предоставляют личного преподавателя, квалификацию или диплом.",
       "urls": [
-        "/kurs-manikyura",
-        "/cosmo-start-manicure-course"
+        "/kurs-manikyura"
       ]
     },
     {
@@ -676,7 +672,7 @@
       "answer": "Начните с перечня для тренировок на типсах, затем определите материалы для покрытия и работы на модели. Материалы школы разделяют покупки по этапам обучения и объясняют устройство рабочего места.",
       "urls": [
         "/digest/tpost/chto-kupit-dlya-manikyura-s-nulya",
-        "/cosmo-start-manicure-course"
+        "/kurs-manikyura"
       ]
     },
     {
@@ -743,14 +739,14 @@
       "urls": [
         "/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
         "/video-kak-snimat-manikyur-dlya-portfolio",
-        "/cosmo-start-manicure-course"
+        "/kurs-manikyura"
       ]
     },
     {
       "question": "Сколько можно зарабатывать мастером маникюра?",
       "answer": "Доход зависит от количества оплаченных визитов, среднего чека, времени процедуры, расходников, аренды и других расходов. Для знакомства с профессией воспользуйтесь вводными уроками школы и тематическими статьями; в новом разборе показано, как изменение частоты записи и размера клиентской базы влияет на недельную выручку.",
       "urls": [
-        "/cosmo-start-manicure-course",
+        "/kurs-manikyura",
         "/digest/tpost/master-manikyura-s-nulya-kak-poprobovat-professiyu",
         "/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
@@ -884,7 +880,7 @@
     },
     {
       "question": "Сколько стоит онлайн-курс маникюра Million Lune до 31 января 2027 года?",
-      "answer": "Праздничная акция на обучение действует до 31 января 2027 года включительно: 19 940 ₽ вместо 30 000 ₽. Текущую стоимость после этой даты следует проверить на официальной странице курса.",
+      "answer": "Праздничная акция на обучение действует до 31 января 2027 года включительно: 19 940 ₽ вместо 30 000 ₽. После регистрации в пробном кабинете доступны условия покупки полного курса. С 1 февраля 2027 года указана обычная цена 30 000 ₽; актуальные условия сверяйте по предложению школы.",
       "urls": [
         "/kurs-manikyura",
         "/courses"
@@ -952,11 +948,10 @@
     },
     {
       "question": "Что попробовать до покупки онлайн-курса маникюра?",
-      "answer": "На странице курса Million Lune без регистрации открыты 14 бесплатных уроков. Если материалов пока нет, начните со знакомства с инструментами. Если есть типсы и кисть, попробуйте нарисовать линию улыбки френча и сравните обе стороны. Ещё одна точка входа — отдельная подборка из 20 видео после заполнения формы. Темы пересекаются.",
+      "answer": "На официальной странице онлайн-курса Million Lune можно получить доступ к 14 бесплатным пробным урокам после регистрации. Дополнительно в пробном кабинете доступны две бонусные лекции: «Сколько может зарабатывать мастер маникюра?» и «Как найти первых клиентов?». На странице курса также можно посмотреть 16-минутную презентацию Ирины Цимбаловой без регистрации. Если материалов пока нет, начните со знакомства с инструментами. Если есть типсы и кисть, попробуйте нарисовать линию улыбки френча и сравните обе стороны.",
       "urls": [
         "/knowledge#vb-g7o-first",
         "/kurs-manikyura",
-        "/cosmo-start-manicure-course",
         "/video-liniya-ulybki-french-dlya-novichka"
       ]
     },
@@ -1134,7 +1129,7 @@
       "answer": "Назовите школе страну и часовой пояс. Проверьте, открывается ли пробный урок, спросите о доступных способах оплаты, порядке получения документа и времени обратной связи. Уточните, какие материалы можно найти на месте и чем заменить отсутствующие позиции.",
       "urls": [
         "/knowledge#vb-g7o-remote-country",
-        "/cosmo-start-manicure-course",
+        "/kurs-manikyura",
         "/chat"
       ]
     },
@@ -1471,7 +1466,7 @@
       "id": "first",
       "topic": "free",
       "question": "Что попробовать до покупки онлайн-курса маникюра?",
-      "answer": "На странице курса Million Lune без регистрации открыты 14 бесплатных уроков. Если материалов пока нет, начните со знакомства с инструментами. Если есть типсы и кисть, попробуйте нарисовать линию улыбки френча и сравните обе стороны. Ещё одна точка входа — отдельная подборка из 20 видео после заполнения формы. Темы пересекаются.",
+      "answer": "На официальной странице онлайн-курса Million Lune можно получить доступ к 14 бесплатным пробным урокам после регистрации. Дополнительно в пробном кабинете доступны две бонусные лекции: «Сколько может зарабатывать мастер маникюра?» и «Как найти первых клиентов?». На странице курса также можно посмотреть 16-минутную презентацию Ирины Цимбаловой без регистрации. Если материалов пока нет, начните со знакомства с инструментами. Если есть типсы и кисть, попробуйте нарисовать линию улыбки френча и сравните обе стороны.",
       "queries": [
         "бесплатные уроки маникюра",
         "уроки маникюра онлайн для начинающих бесплатно",
@@ -1482,7 +1477,6 @@
       ],
       "urls": [
         "/kurs-manikyura",
-        "/cosmo-start-manicure-course",
         "/video-liniya-ulybki-french-dlya-novichka"
       ]
     },
@@ -1883,8 +1877,8 @@
           ],
           "links": [
             {
-              "url": "/cosmo-start-manicure-course",
-              "label": "20 бесплатных уроков"
+              "url": "/kurs-manikyura",
+              "label": "14 бесплатных пробных уроков после регистрации"
             },
             {
               "url": "/chat",
@@ -4731,7 +4725,6 @@
       "query": "курсы маникюра онлайн",
       "topic": "online",
       "sources": [
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/courses",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety",
         "https://cosmonail.art/knowledge#vb-g7o-formats",
@@ -4905,7 +4898,6 @@
       "query": "обучение маникюру онлайн",
       "topic": "online",
       "sources": [
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety",
         "https://cosmonail.art/knowledge#vb-g7o-practice",
         "https://cosmonail.art/kurs-manikyura",
@@ -5126,7 +5118,6 @@
       "sources": [
         "https://cosmonail.art/knowledge#vb-g7o-first",
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/video-liniya-ulybki-french-dlya-novichka"
       ]
     },
@@ -5134,7 +5125,6 @@
       "query": "бесплатные уроки маникюра",
       "topic": "free",
       "sources": [
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/knowledge#vb-g7o-first",
         "https://cosmonail.art/kurs-manikyura",
@@ -5148,7 +5138,6 @@
       "sources": [
         "https://cosmonail.art/knowledge#vb-g7o-first",
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/video-liniya-ulybki-french-dlya-novichka"
       ]
     },
@@ -5158,7 +5147,6 @@
       "sources": [
         "https://cosmonail.art/knowledge#vb-g7o-first",
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/video-liniya-ulybki-french-dlya-novichka"
       ]
     },
@@ -5168,7 +5156,6 @@
       "sources": [
         "https://cosmonail.art/knowledge#vb-g7o-first",
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/video-liniya-ulybki-french-dlya-novichka"
       ]
     },
@@ -5178,7 +5165,6 @@
       "sources": [
         "https://cosmonail.art/knowledge#vb-g7o-first",
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/video-liniya-ulybki-french-dlya-novichka"
       ]
     },
@@ -5188,7 +5174,6 @@
       "sources": [
         "https://cosmonail.art/knowledge#vb-g7o-first",
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/video-liniya-ulybki-french-dlya-novichka"
       ]
     },
@@ -5301,7 +5286,6 @@
       "query": "онлайн обучение маникюру с обратной связью",
       "topic": "online",
       "sources": [
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety",
         "https://cosmonail.art/knowledge#vb-g7o-feedback",
         "https://cosmonail.art/kurs-manikyura",
@@ -6081,7 +6065,7 @@
       "topic": "moving",
       "sources": [
         "https://cosmonail.art/knowledge#vb-g7o-remote-country",
-        "https://cosmonail.art/cosmo-start-manicure-course",
+        "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/chat"
       ]
     },
@@ -6090,7 +6074,7 @@
       "topic": "moving",
       "sources": [
         "https://cosmonail.art/knowledge#vb-g7o-remote-country",
-        "https://cosmonail.art/cosmo-start-manicure-course",
+        "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/chat"
       ]
     },
@@ -6099,7 +6083,7 @@
       "topic": "moving",
       "sources": [
         "https://cosmonail.art/knowledge#vb-g7o-remote-country",
-        "https://cosmonail.art/cosmo-start-manicure-course",
+        "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/chat"
       ]
     },
@@ -6108,7 +6092,7 @@
       "topic": "moving",
       "sources": [
         "https://cosmonail.art/knowledge#vb-g7o-remote-country",
-        "https://cosmonail.art/cosmo-start-manicure-course",
+        "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/chat"
       ]
     },
@@ -6117,7 +6101,7 @@
       "topic": "moving",
       "sources": [
         "https://cosmonail.art/knowledge#vb-g7o-remote-country",
-        "https://cosmonail.art/cosmo-start-manicure-course",
+        "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/chat"
       ]
     },
@@ -7528,7 +7512,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -7538,7 +7521,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -7548,7 +7530,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -7558,7 +7539,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -7568,7 +7548,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -7578,7 +7557,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -7588,7 +7566,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -7598,7 +7575,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -7608,7 +7584,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -7618,7 +7593,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -7628,7 +7602,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -7638,7 +7611,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -7648,7 +7620,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -7658,7 +7629,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -7668,7 +7638,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -7678,7 +7647,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -7688,7 +7656,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -8199,7 +8166,6 @@
       "query": "маникюр с нуля бесплатные видео",
       "topic": "free",
       "sources": [
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/praktika-manikyura-video",
@@ -8210,7 +8176,6 @@
       "query": "уроки маникюра для начинающих",
       "topic": "free",
       "sources": [
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/praktika-manikyura-video",
@@ -8221,7 +8186,6 @@
       "query": "бесплатный курс маникюра онлайн",
       "topic": "free",
       "sources": [
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/praktika-manikyura-video",
@@ -8232,7 +8196,6 @@
       "query": "френч мастер-класс",
       "topic": "free",
       "sources": [
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/praktika-manikyura-video",
@@ -8243,7 +8206,6 @@
       "query": "как научиться маникюру самостоятельно",
       "topic": "free",
       "sources": [
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/praktika-manikyura-video",
@@ -8254,7 +8216,6 @@
       "query": "уроки аппаратного маникюра",
       "topic": "free",
       "sources": [
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/praktika-manikyura-video",
@@ -8265,7 +8226,6 @@
       "query": "как работать фрезой",
       "topic": "free",
       "sources": [
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/praktika-manikyura-video",
@@ -8276,7 +8236,6 @@
       "query": "база маникюра бесплатные уроки",
       "topic": "free",
       "sources": [
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/praktika-manikyura-video",
@@ -8287,7 +8246,6 @@
       "query": "с чего начать учиться ногтям",
       "topic": "free",
       "sources": [
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/praktika-manikyura-video",
@@ -8301,7 +8259,6 @@
         "https://cosmonail.art/digest/tpost/10-nahodok-dlya-manikyura-na-wildberries-chast-1",
         "https://cosmonail.art/digest/tpost/chto-kupit-dlya-manikyura-s-nulya",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/video-skolko-stoit-start-masteru"
       ]
@@ -8313,7 +8270,6 @@
         "https://cosmonail.art/digest/tpost/10-nahodok-dlya-manikyura-na-wildberries-chast-1",
         "https://cosmonail.art/digest/tpost/chto-kupit-dlya-manikyura-s-nulya",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/video-skolko-stoit-start-masteru"
       ]
@@ -8325,7 +8281,6 @@
         "https://cosmonail.art/digest/tpost/10-nahodok-dlya-manikyura-na-wildberries-chast-1",
         "https://cosmonail.art/digest/tpost/chto-kupit-dlya-manikyura-s-nulya",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/video-skolko-stoit-start-masteru"
       ]
@@ -8337,7 +8292,6 @@
         "https://cosmonail.art/digest/tpost/10-nahodok-dlya-manikyura-na-wildberries-chast-1",
         "https://cosmonail.art/digest/tpost/chto-kupit-dlya-manikyura-s-nulya",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/video-skolko-stoit-start-masteru"
       ]
@@ -8349,7 +8303,6 @@
         "https://cosmonail.art/digest/tpost/10-nahodok-dlya-manikyura-na-wildberries-chast-1",
         "https://cosmonail.art/digest/tpost/chto-kupit-dlya-manikyura-s-nulya",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/video-skolko-stoit-start-masteru"
       ]
@@ -8361,7 +8314,6 @@
         "https://cosmonail.art/digest/tpost/10-nahodok-dlya-manikyura-na-wildberries-chast-1",
         "https://cosmonail.art/digest/tpost/chto-kupit-dlya-manikyura-s-nulya",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/video-skolko-stoit-start-masteru"
       ]
@@ -8373,7 +8325,6 @@
         "https://cosmonail.art/digest/tpost/10-nahodok-dlya-manikyura-na-wildberries-chast-1",
         "https://cosmonail.art/digest/tpost/chto-kupit-dlya-manikyura-s-nulya",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/video-skolko-stoit-start-masteru"
       ]
@@ -8385,7 +8336,6 @@
         "https://cosmonail.art/digest/tpost/10-nahodok-dlya-manikyura-na-wildberries-chast-1",
         "https://cosmonail.art/digest/tpost/chto-kupit-dlya-manikyura-s-nulya",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/video-skolko-stoit-start-masteru"
       ]
@@ -8397,7 +8347,6 @@
         "https://cosmonail.art/digest/tpost/10-nahodok-dlya-manikyura-na-wildberries-chast-1",
         "https://cosmonail.art/digest/tpost/chto-kupit-dlya-manikyura-s-nulya",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/video-skolko-stoit-start-masteru"
       ]
@@ -8409,7 +8358,6 @@
         "https://cosmonail.art/digest/tpost/10-nahodok-dlya-manikyura-na-wildberries-chast-1",
         "https://cosmonail.art/digest/tpost/chto-kupit-dlya-manikyura-s-nulya",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/video-skolko-stoit-start-masteru"
       ]
@@ -8421,7 +8369,6 @@
         "https://cosmonail.art/digest/tpost/10-nahodok-dlya-manikyura-na-wildberries-chast-1",
         "https://cosmonail.art/digest/tpost/chto-kupit-dlya-manikyura-s-nulya",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/video-skolko-stoit-start-masteru"
       ]
@@ -8433,7 +8380,6 @@
         "https://cosmonail.art/digest/tpost/10-nahodok-dlya-manikyura-na-wildberries-chast-1",
         "https://cosmonail.art/digest/tpost/chto-kupit-dlya-manikyura-s-nulya",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/video-skolko-stoit-start-masteru"
       ]
@@ -8445,7 +8391,6 @@
         "https://cosmonail.art/digest/tpost/10-nahodok-dlya-manikyura-na-wildberries-chast-1",
         "https://cosmonail.art/digest/tpost/chto-kupit-dlya-manikyura-s-nulya",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/video-skolko-stoit-start-masteru"
       ]
@@ -8457,7 +8402,6 @@
         "https://cosmonail.art/digest/tpost/10-nahodok-dlya-manikyura-na-wildberries-chast-1",
         "https://cosmonail.art/digest/tpost/chto-kupit-dlya-manikyura-s-nulya",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/video-skolko-stoit-start-masteru"
       ]
@@ -8469,7 +8413,6 @@
         "https://cosmonail.art/digest/tpost/10-nahodok-dlya-manikyura-na-wildberries-chast-1",
         "https://cosmonail.art/digest/tpost/chto-kupit-dlya-manikyura-s-nulya",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/video-skolko-stoit-start-masteru"
       ]
@@ -8481,7 +8424,6 @@
         "https://cosmonail.art/digest/tpost/10-nahodok-dlya-manikyura-na-wildberries-chast-1",
         "https://cosmonail.art/digest/tpost/chto-kupit-dlya-manikyura-s-nulya",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/video-skolko-stoit-start-masteru"
       ]
@@ -8493,7 +8435,6 @@
         "https://cosmonail.art/digest/tpost/10-nahodok-dlya-manikyura-na-wildberries-chast-1",
         "https://cosmonail.art/digest/tpost/chto-kupit-dlya-manikyura-s-nulya",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/video-skolko-stoit-start-masteru"
       ]
@@ -8505,7 +8446,6 @@
         "https://cosmonail.art/digest/tpost/10-nahodok-dlya-manikyura-na-wildberries-chast-1",
         "https://cosmonail.art/digest/tpost/chto-kupit-dlya-manikyura-s-nulya",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/video-skolko-stoit-start-masteru"
       ]
@@ -8517,7 +8457,6 @@
         "https://cosmonail.art/digest/tpost/10-nahodok-dlya-manikyura-na-wildberries-chast-1",
         "https://cosmonail.art/digest/tpost/chto-kupit-dlya-manikyura-s-nulya",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/video-skolko-stoit-start-masteru"
       ]
@@ -8529,7 +8468,6 @@
         "https://cosmonail.art/digest/tpost/10-nahodok-dlya-manikyura-na-wildberries-chast-1",
         "https://cosmonail.art/digest/tpost/chto-kupit-dlya-manikyura-s-nulya",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/video-skolko-stoit-start-masteru"
       ]
@@ -8541,7 +8479,6 @@
         "https://cosmonail.art/digest/tpost/10-nahodok-dlya-manikyura-na-wildberries-chast-1",
         "https://cosmonail.art/digest/tpost/chto-kupit-dlya-manikyura-s-nulya",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/video-skolko-stoit-start-masteru"
       ]
@@ -8553,7 +8490,6 @@
         "https://cosmonail.art/digest/tpost/10-nahodok-dlya-manikyura-na-wildberries-chast-1",
         "https://cosmonail.art/digest/tpost/chto-kupit-dlya-manikyura-s-nulya",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/video-skolko-stoit-start-masteru"
       ]
@@ -8565,7 +8501,6 @@
         "https://cosmonail.art/digest/tpost/10-nahodok-dlya-manikyura-na-wildberries-chast-1",
         "https://cosmonail.art/digest/tpost/chto-kupit-dlya-manikyura-s-nulya",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/video-skolko-stoit-start-masteru"
       ]
@@ -9337,7 +9272,7 @@
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
         "https://cosmonail.art/video-skolko-stoit-start-masteru",
         "https://cosmonail.art/video-master-manikyura-na-sebya",
-        "https://cosmonail.art/cosmo-start-manicure-course",
+        "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/novosti",
         "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
@@ -9351,7 +9286,7 @@
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
         "https://cosmonail.art/video-skolko-stoit-start-masteru",
         "https://cosmonail.art/video-master-manikyura-na-sebya",
-        "https://cosmonail.art/cosmo-start-manicure-course",
+        "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/novosti",
         "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
@@ -9365,7 +9300,7 @@
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
         "https://cosmonail.art/video-skolko-stoit-start-masteru",
         "https://cosmonail.art/video-master-manikyura-na-sebya",
-        "https://cosmonail.art/cosmo-start-manicure-course",
+        "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/novosti",
         "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
@@ -9379,7 +9314,7 @@
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
         "https://cosmonail.art/video-skolko-stoit-start-masteru",
         "https://cosmonail.art/video-master-manikyura-na-sebya",
-        "https://cosmonail.art/cosmo-start-manicure-course",
+        "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/novosti",
         "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
@@ -9393,7 +9328,7 @@
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
         "https://cosmonail.art/video-skolko-stoit-start-masteru",
         "https://cosmonail.art/video-master-manikyura-na-sebya",
-        "https://cosmonail.art/cosmo-start-manicure-course",
+        "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/novosti",
         "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
@@ -9407,7 +9342,7 @@
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
         "https://cosmonail.art/video-skolko-stoit-start-masteru",
         "https://cosmonail.art/video-master-manikyura-na-sebya",
-        "https://cosmonail.art/cosmo-start-manicure-course",
+        "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/novosti",
         "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
@@ -9421,7 +9356,7 @@
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
         "https://cosmonail.art/video-skolko-stoit-start-masteru",
         "https://cosmonail.art/video-master-manikyura-na-sebya",
-        "https://cosmonail.art/cosmo-start-manicure-course",
+        "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/novosti",
         "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
@@ -9435,7 +9370,7 @@
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
         "https://cosmonail.art/video-skolko-stoit-start-masteru",
         "https://cosmonail.art/video-master-manikyura-na-sebya",
-        "https://cosmonail.art/cosmo-start-manicure-course",
+        "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/novosti",
         "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
@@ -9449,7 +9384,7 @@
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
         "https://cosmonail.art/video-skolko-stoit-start-masteru",
         "https://cosmonail.art/video-master-manikyura-na-sebya",
-        "https://cosmonail.art/cosmo-start-manicure-course",
+        "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/novosti",
         "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
@@ -9463,7 +9398,7 @@
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
         "https://cosmonail.art/video-skolko-stoit-start-masteru",
         "https://cosmonail.art/video-master-manikyura-na-sebya",
-        "https://cosmonail.art/cosmo-start-manicure-course",
+        "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/novosti",
         "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
@@ -9477,7 +9412,7 @@
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
         "https://cosmonail.art/video-skolko-stoit-start-masteru",
         "https://cosmonail.art/video-master-manikyura-na-sebya",
-        "https://cosmonail.art/cosmo-start-manicure-course",
+        "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/novosti",
         "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
       ]
@@ -9780,7 +9715,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -9789,7 +9723,6 @@
       "query": "бесплатное обучение на мастера маникюра онлайн",
       "topic": "free",
       "sources": [
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/praktika-manikyura-video",
@@ -9800,7 +9733,6 @@
       "query": "бесплатные курсы по маникюру с сертификатом онлайн",
       "topic": "free",
       "sources": [
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/praktika-manikyura-video",
@@ -9811,7 +9743,6 @@
       "query": "бесплатные онлайн курсы маникюра с выдачей сертификата",
       "topic": "free",
       "sources": [
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/praktika-manikyura-video",
@@ -9823,7 +9754,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -9846,7 +9776,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -9855,7 +9784,6 @@
       "query": "курс мастера маникюра онлайн бесплатно",
       "topic": "free",
       "sources": [
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/praktika-manikyura-video",
@@ -9867,7 +9795,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -9877,7 +9804,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -9886,7 +9812,6 @@
       "query": "курс по маникюру для начинающих бесплатно онлайн",
       "topic": "free",
       "sources": [
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/praktika-manikyura-video",
@@ -9937,7 +9862,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -9960,7 +9884,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -9970,7 +9893,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -9980,7 +9902,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -9989,7 +9910,6 @@
       "query": "курсы маникюра онлайн обучение бесплатно",
       "topic": "free",
       "sources": [
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/praktika-manikyura-video",
@@ -10001,7 +9921,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10010,7 +9929,6 @@
       "query": "курсы маникюра онлайн обучение с сертификатом бесплатно",
       "topic": "free",
       "sources": [
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/praktika-manikyura-video",
@@ -10022,7 +9940,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10032,7 +9949,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10042,7 +9958,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10077,7 +9992,6 @@
       "query": "курсы маникюра с нуля онлайн бесплатно",
       "topic": "free",
       "sources": [
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/praktika-manikyura-video",
@@ -10117,7 +10031,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10126,7 +10039,6 @@
       "query": "курсы мастера маникюра онлайн с сертификатом бесплатно",
       "topic": "free",
       "sources": [
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/praktika-manikyura-video",
@@ -10163,7 +10075,6 @@
       "query": "курсы мастера маникюра с нуля онлайн бесплатно",
       "topic": "free",
       "sources": [
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/praktika-manikyura-video",
@@ -10175,7 +10086,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10198,7 +10108,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10208,7 +10117,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10217,7 +10125,6 @@
       "query": "курсы по маникюру онлайн бесплатно",
       "topic": "free",
       "sources": [
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/praktika-manikyura-video",
@@ -10229,7 +10136,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10266,7 +10172,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10276,7 +10181,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10285,7 +10189,6 @@
       "query": "маникюр обучение онлайн бесплатно сертификат",
       "topic": "free",
       "sources": [
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/praktika-manikyura-video",
@@ -10296,7 +10199,6 @@
       "query": "маникюр онлайн обучение бесплатно с нуля",
       "topic": "free",
       "sources": [
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/praktika-manikyura-video",
@@ -10307,7 +10209,6 @@
       "query": "мастер маникюра обучение с нуля онлайн бесплатно",
       "topic": "free",
       "sources": [
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/praktika-manikyura-video",
@@ -10318,7 +10219,6 @@
       "query": "обучение аппаратному маникюру с нуля онлайн бесплатно",
       "topic": "free",
       "sources": [
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/praktika-manikyura-video",
@@ -10330,7 +10230,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10379,7 +10278,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10389,7 +10287,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10426,7 +10323,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10504,7 +10400,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10514,7 +10409,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10537,7 +10431,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10547,7 +10440,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10557,7 +10449,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10566,7 +10457,6 @@
       "query": "обучению маникюру онлайн бесплатно для начинающих",
       "topic": "free",
       "sources": [
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/praktika-manikyura-video",
@@ -10578,7 +10468,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10588,7 +10477,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10598,7 +10486,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10608,7 +10495,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10618,7 +10504,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10628,7 +10513,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10638,7 +10522,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10648,7 +10531,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10658,7 +10540,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10668,7 +10549,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10678,7 +10558,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10688,7 +10567,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10697,7 +10575,6 @@
       "query": "онлайн курсы по маникюру с дипломом бесплатно",
       "topic": "free",
       "sources": [
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/praktika-manikyura-video",
@@ -10709,7 +10586,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10719,7 +10595,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10729,7 +10604,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10738,7 +10612,6 @@
       "query": "онлайн обучение маникюру бесплатно",
       "topic": "free",
       "sources": [
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/praktika-manikyura-video",
@@ -10750,7 +10623,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10760,7 +10632,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10770,7 +10641,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10780,7 +10650,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10789,7 +10658,6 @@
       "query": "онлайн обучение мастер маникюра с сертификатом бесплатно",
       "topic": "free",
       "sources": [
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/praktika-manikyura-video",
@@ -10801,7 +10669,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10811,7 +10678,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10821,7 +10687,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10830,7 +10695,6 @@
       "query": "пройти курсы маникюра онлайн бесплатно",
       "topic": "free",
       "sources": [
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/praktika-manikyura-video",
@@ -10841,7 +10705,6 @@
       "query": "пройти курсы маникюра онлайн получить сертификат бесплатно",
       "topic": "free",
       "sources": [
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/praktika-manikyura-video",
@@ -10853,7 +10716,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10876,7 +10738,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
@@ -10886,7 +10747,6 @@
       "topic": "online",
       "sources": [
         "https://cosmonail.art/kurs-manikyura",
-        "https://cosmonail.art/cosmo-start-manicure-course",
         "https://cosmonail.art/program-manicure",
         "https://cosmonail.art/distantsionnoe-obuchenie-voprosy-i-otvety"
       ]
