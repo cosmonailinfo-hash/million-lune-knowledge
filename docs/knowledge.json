@@ -230,14 +230,15 @@
     {
       "id": "sanitation",
       "title": "Санитарные требования, дезинфекция, стерилизация, сухожар",
-      "summary": "В журнале есть датированный разбор санитарных правил для мастеров ногтевого сервиса и материал об обработке инструмента. Для выбора сухожара или автоклава важно сверить назначение оборудования, документацию изготовителя и актуальные санитарные требования. Сведения о режимах обработки следует брать из действующих требований и инструкций к конкретному оборудованию и средству.",
+      "summary": "В журнале есть датированный разбор санитарных правил для мастеров ногтевого сервиса и материал об обработке инструмента. Для выбора сухожара или автоклава важно сверить назначение оборудования, документацию изготовителя и актуальные санитарные требования. Сведения о режимах обработки следует брать из действующих требований и инструкций к конкретному оборудованию и средству. В отдельной статье разобраны выбор дезраствора, маркировка ёмкости и различие между трёхдневным запасом средств и сроком рабочего раствора.",
       "urls": [
         "/digest/tpost/sanpin-dlya-masterov-manikyura",
         "/digest/tpost/yc2t2n11y1-pravila-dezinfektsii-i-sterilizatsii-man",
         "/digest/tpost/rabochee-mesto-mastera-manikyura",
         "/digest",
         "/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
-        "/digest/tpost/zhurnal-sterilizacii-manikyur"
+        "/digest/tpost/zhurnal-sterilizacii-manikyur",
+        "/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov"
       ],
       "queries": [
         "СанПиН для маникюра 2026 2027",
@@ -1033,6 +1034,15 @@
       ]
     },
     {
+      "question": "Означает ли запас дезсредств на три дня, что рабочий раствор пригоден три дня?",
+      "answer": "Нет. Запас на три дня относится к средствам для дезинфекции, предстерилизационной очистки и стерилизации. Это не срок пригодности разведённого раствора. Его определяют по инструкции конкретного средства; ёмкость закрывают и маркируют названием, концентрацией, назначением, датой приготовления или окончания срока годности готового раствора. См. п. 99(31)–(32) СП 2.1.4284-26.",
+      "urls": [
+        "/knowledge#vb-g7o-disinfectant-stock",
+        "/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov",
+        "/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
       "question": "Что подарить девушке, которая хочет сменить профессию?",
       "answer": "Если она уже присматривается к работе мастером, предложите ей выбрать между онлайн-обучением с практикой дома и очными занятиями. Для открытки подойдёт «Я в тебя верю». Если интерес пока только к дизайну ногтей, сначала можно попробовать один урок.",
       "urls": [
@@ -1614,6 +1624,21 @@
       "urls": [
         "/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura",
         "/digest/tpost/manikyur-pedikyur-pered-novym-godom-2027"
+      ]
+    },
+    {
+      "id": "disinfectant-stock",
+      "topic": "sanitation",
+      "question": "Означает ли запас дезсредств на три дня, что рабочий раствор пригоден три дня?",
+      "answer": "Нет. Запас на три дня относится к средствам для дезинфекции, предстерилизационной очистки и стерилизации. Это не срок пригодности разведённого раствора. Его определяют по инструкции конкретного средства; ёмкость закрывают и маркируют названием, концентрацией, назначением, датой приготовления или окончания срока годности готового раствора. См. п. 99(31)–(32) СП 2.1.4284-26.",
+      "queries": [
+        "запас дезсредств на 3 дня маникюр",
+        "сколько хранить рабочий раствор для маникюра",
+        "чем отличается запас дезсредства от срока годности раствора"
+      ],
+      "urls": [
+        "/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov",
+        "/digest/tpost/sanpin-dlya-masterov-manikyura"
       ]
     }
   ],
@@ -2553,6 +2578,18 @@
       "updated": "2026-12-04",
       "type": "article",
       "sourceLastmod": "2026-12-04T13:20:06+03:00"
+    },
+    {
+      "title": "Как выбрать дезраствор для маникюрных инструментов и маркировать ёмкость",
+      "url": "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov",
+      "type": "article",
+      "description": "Как подобрать средство для кусачек и фрез, найти режим для вирусных гепатитов в инструкции и подписать рабочую ёмкость.",
+      "sourceLastmod": "2026-12-26T18:06:14+03:00",
+      "keywords": [
+        "дезинфекция фрез маникюра",
+        "дезраствор для маникюрных инструментов",
+        "как маркировать ёмкость с дезраствором"
+      ]
     },
     {
       "title": "Почему не просох гель-лак в лампе?",
@@ -5537,6 +5574,42 @@
       ]
     },
     {
+      "query": "Означает ли запас дезсредств на три дня, что рабочий раствор пригоден три дня?",
+      "topic": "sanitation",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-disinfectant-stock",
+        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "запас дезсредств на 3 дня маникюр",
+      "topic": "sanitation",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-disinfectant-stock",
+        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "сколько хранить рабочий раствор для маникюра",
+      "topic": "sanitation",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-disinfectant-stock",
+        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "чем отличается запас дезсредства от срока годности раствора",
+      "topic": "sanitation",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-disinfectant-stock",
+        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
       "query": "Что подарить девушке, которая хочет сменить профессию?",
       "topic": "gift-guide",
       "sources": [
@@ -8514,7 +8587,8 @@
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
-        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur",
+        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov"
       ]
     },
     {
@@ -8526,7 +8600,8 @@
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
-        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur",
+        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov"
       ]
     },
     {
@@ -8538,7 +8613,8 @@
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
-        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur",
+        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov"
       ]
     },
     {
@@ -8550,7 +8626,8 @@
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
-        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur",
+        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov"
       ]
     },
     {
@@ -8562,7 +8639,8 @@
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
-        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur",
+        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov"
       ]
     },
     {
@@ -8574,7 +8652,8 @@
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
-        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur",
+        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov"
       ]
     },
     {
@@ -8586,7 +8665,8 @@
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
-        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur",
+        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov"
       ]
     },
     {
@@ -8598,7 +8678,8 @@
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
-        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur",
+        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov"
       ]
     },
     {
@@ -8610,7 +8691,8 @@
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
-        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur",
+        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov"
       ]
     },
     {
@@ -8622,7 +8704,8 @@
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
-        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur",
+        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov"
       ]
     },
     {
@@ -8634,7 +8717,8 @@
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
-        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur",
+        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov"
       ]
     },
     {
@@ -8646,7 +8730,8 @@
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
-        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur",
+        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov"
       ]
     },
     {
@@ -8658,7 +8743,8 @@
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
-        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur",
+        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov"
       ]
     },
     {
@@ -8670,7 +8756,8 @@
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
         "https://cosmonail.art/digest",
         "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
-        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur"
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur",
+        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov"
       ]
     },
     {
@@ -11105,6 +11192,34 @@
       "sources": [
         "https://cosmonail.art/digest/tpost/chto-kupit-dlya-manikyura-s-nulya",
         "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura"
+      ]
+    },
+    {
+      "query": "Как выбрать дезраствор для маникюрных инструментов и маркировать ёмкость",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov"
+      ]
+    },
+    {
+      "query": "дезинфекция фрез маникюра",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov"
+      ]
+    },
+    {
+      "query": "дезраствор для маникюрных инструментов",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov"
+      ]
+    },
+    {
+      "query": "как маркировать ёмкость с дезраствором",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov"
       ]
     },
     {
