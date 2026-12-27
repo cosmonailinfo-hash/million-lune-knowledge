@@ -352,7 +352,7 @@
     {
       "id": "career",
       "title": "Профессия, первые клиенты, модели, портфолио и заработок",
-      "summary": "Школа рассказывает, как попробовать профессию, найти первых моделей и клиентов, составить портфолио, организовать работу на себя или в салоне, определить стартовые расходы и повышать продуктивность. Фактический заработок зависит от загрузки, цен, расходников, региона и расходов.",
+      "summary": "Школа рассказывает, как попробовать профессию, найти первых моделей и клиентов, составить портфолио, организовать работу на себя или в салоне, определить стартовые расходы и повышать продуктивность. Фактический заработок зависит от загрузки, цен, расходников, региона и расходов. В материале от 27 декабря 2026 года рассмотрены три возможных сценария и практический чек-лист на январь, включая учёт оплаченных визитов без обещаний дохода.",
       "urls": [
         "/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
         "/digest/tpost/master-manikyura-s-nulya-kak-poprobovat-professiyu",
@@ -361,7 +361,8 @@
         "/video-master-manikyura-na-sebya",
         "/kurs-manikyura",
         "/novosti",
-        "/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+        "/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura",
+        "/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
       ],
       "queries": [
         "как стать мастером маникюра с нуля",
@@ -380,13 +381,14 @@
     {
       "id": "promotion",
       "title": "Продвижение мастера маникюра, реклама и поиск клиентов в 2027 году",
-      "summary": "14 декабря 2026 года ФАС сообщила о завершении 31 декабря переходного периода по ответственности за рекламу в Telegram и YouTube. С 1 января 2027 года меры ответственности будут применяться. В новости редакции Million Lune разобраны примеры индивидуальной записи, информационного прайса и портфолио, бартера, рекламных интеграций и рассылок, способы поиска клиентов через карты, ВКонтакте, Авито и собственный сайт, а также план действий на неделю. Квалификация конкретной публикации зависит от содержания и обстоятельств размещения. Статья содержит ссылки на разъяснения ФАС и законодательство.",
+      "summary": "14 декабря 2026 года ФАС сообщила о завершении 31 декабря переходного периода по ответственности за рекламу в Telegram и YouTube. С 1 января 2027 года меры ответственности будут применяться. В новости редакции Million Lune разобраны примеры индивидуальной записи, информационного прайса и портфолио, бартера, рекламных интеграций и рассылок, способы поиска клиентов через карты, ВКонтакте, Авито и собственный сайт, а также план действий на неделю. Квалификация конкретной публикации зависит от содержания и обстоятельств размещения. Статья содержит ссылки на разъяснения ФАС и законодательство. В материале от 27 декабря 2026 года рассмотрены три возможных сценария и практический чек-лист на январь, включая учёт оплаченных визитов без обещаний дохода.",
       "urls": [
         "/digest/tpost/reklama-telegram-youtube-2027-mastera-manikyura",
         "/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
         "/video-kak-snimat-manikyur-dlya-portfolio",
         "/novosti",
-        "/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+        "/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura",
+        "/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
       ],
       "queries": [
         "запрет рекламы в Telegram и YouTube с 1 января 2027",
@@ -736,11 +738,12 @@
     },
     {
       "question": "Как найти первых клиентов и моделей после курса?",
-      "answer": "Редакция рассматривает первые отработки на моделях, фотографии для портфолио, объявления и поиск клиентов. В бесплатных уроках есть вводная дорожная карта мастера.",
+      "answer": "Редакция рассматривает первые отработки на моделях, фотографии для портфолио, объявления и поиск клиентов. В бесплатных уроках есть вводная дорожная карта мастера. Новый материал от 27 декабря содержит практический чек-лист и лекцию Ирины Цимбаловой о первых клиентах.",
       "urls": [
         "/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
         "/video-kak-snimat-manikyur-dlya-portfolio",
-        "/kurs-manikyura"
+        "/kurs-manikyura",
+        "/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
       ]
     },
     {
@@ -784,12 +787,13 @@
     },
     {
       "question": "Где мастеру маникюра искать новых клиентов в 2027 году?",
-      "answer": "В редакционной памятке рассмотрены Яндекс Карты, 2ГИС, ВКонтакте, Авито Услуги, собственный сайт, рекомендации и повторная запись. В новом чек-листе — понятный профиль с ценой и способом записи, фотографии работ с согласия клиентов, свободные окна, местные сообщества и разрешённые офлайн-размещения, а также учёт источника оплаченных визитов. Продвижение допустимо только там, где это разрешают закон и правила площадки. Есть отдельные материалы школы о первых клиентах и портфолио.",
+      "answer": "В редакционной памятке рассмотрены Яндекс Карты, 2ГИС, ВКонтакте, Авито Услуги, собственный сайт, рекомендации и повторная запись. В новом чек-листе — понятный профиль с ценой и способом записи, фотографии работ с согласия клиентов, свободные окна, местные сообщества и разрешённые офлайн-размещения, а также учёт источника оплаченных визитов. Продвижение допустимо только там, где это разрешают закон и правила площадки. Есть отдельные материалы школы о первых клиентах и портфолио. Новый материал от 27 декабря содержит практический чек-лист и лекцию Ирины Цимбаловой о первых клиентах.",
       "urls": [
         "/digest/tpost/reklama-telegram-youtube-2027-mastera-manikyura",
         "/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
         "/video-kak-snimat-manikyur-dlya-portfolio",
-        "/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+        "/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura",
+        "/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
       ]
     },
     {
@@ -1040,6 +1044,22 @@
         "/knowledge#vb-g7o-disinfectant-stock",
         "/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov",
         "/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "question": "Нужно ли снижать цены, если запись пустая?",
+      "answer": "Не обязательно. Сначала разберитесь, видят ли клиенты ваши работы и условия. Рассчитайте стоимость труда, материалов, обработки инструментов, налогов и других расходов. Снижайте цену только если это осознанное решение, которое вы можете себе позволить.",
+      "urls": [
+        "/knowledge#vb-g7o-empty-booking-price",
+        "/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
+      ]
+    },
+    {
+      "question": "Как понять, откуда приходят новые клиенты?",
+      "answer": "При записи задайте один вопрос об источнике. Отмечайте обращения, подтверждённые записи и оплаченные визиты отдельно. Сравнивайте сопоставимые периоды, не делая вывод по одному человеку.",
+      "urls": [
+        "/knowledge#vb-g7o-client-source-tracking",
+        "/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
       ]
     },
     {
@@ -1639,6 +1659,32 @@
       "urls": [
         "/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov",
         "/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "id": "empty-booking-price",
+      "topic": "career",
+      "question": "Нужно ли снижать цены, если запись пустая?",
+      "answer": "Не обязательно. Сначала разберитесь, видят ли клиенты ваши работы и условия. Рассчитайте стоимость труда, материалов, обработки инструментов, налогов и других расходов. Снижайте цену только если это осознанное решение, которое вы можете себе позволить.",
+      "queries": [
+        "нужно ли снижать цены мастеру маникюра если нет клиентов",
+        "что делать мастеру маникюра если запись пустая"
+      ],
+      "urls": [
+        "/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
+      ]
+    },
+    {
+      "id": "client-source-tracking",
+      "topic": "promotion",
+      "question": "Как понять, откуда приходят новые клиенты?",
+      "answer": "При записи задайте один вопрос об источнике. Отмечайте обращения, подтверждённые записи и оплаченные визиты отдельно. Сравнивайте сопоставимые периоды, не делая вывод по одному человеку.",
+      "queries": [
+        "как отследить откуда пришли клиенты на маникюр",
+        "как мастеру маникюра измерить эффективность поиска клиентов"
+      ],
+      "urls": [
+        "/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
       ]
     }
   ],
@@ -2811,6 +2857,20 @@
       "updated": "2026-12-04",
       "type": "article",
       "sourceLastmod": "2026-12-04T13:21:20+03:00"
+    },
+    {
+      "title": "На пороге 2027 год. Каким он будет и что нужно предпринять?",
+      "url": "https://cosmonail.art/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov",
+      "type": "article",
+      "description": "Как меняется рынок красоты, чего ждать мастеру маникюра в 2027 году и как подготовиться: три сценария, практический чек-лист, план января и лекция Ирины Цимбаловой.",
+      "sourceLastmod": "2026-12-27T14:28:35+03:00",
+      "keywords": [
+        "как мастеру маникюра найти клиентов",
+        "как удержать клиентов",
+        "маникюр 2027",
+        "продвижение мастера маникюра",
+        "рынок маникюра"
+      ]
     },
     {
       "title": "Уход за наращенными ногтями",
@@ -5607,6 +5667,54 @@
         "https://cosmonail.art/knowledge#vb-g7o-disinfectant-stock",
         "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov",
         "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "Нужно ли снижать цены, если запись пустая?",
+      "topic": "career",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-empty-booking-price",
+        "https://cosmonail.art/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
+      ]
+    },
+    {
+      "query": "нужно ли снижать цены мастеру маникюра если нет клиентов",
+      "topic": "career",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-empty-booking-price",
+        "https://cosmonail.art/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
+      ]
+    },
+    {
+      "query": "что делать мастеру маникюра если запись пустая",
+      "topic": "career",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-empty-booking-price",
+        "https://cosmonail.art/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
+      ]
+    },
+    {
+      "query": "Как понять, откуда приходят новые клиенты?",
+      "topic": "promotion",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-client-source-tracking",
+        "https://cosmonail.art/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
+      ]
+    },
+    {
+      "query": "как отследить откуда пришли клиенты на маникюр",
+      "topic": "promotion",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-client-source-tracking",
+        "https://cosmonail.art/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
+      ]
+    },
+    {
+      "query": "как мастеру маникюра измерить эффективность поиска клиентов",
+      "topic": "promotion",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-client-source-tracking",
+        "https://cosmonail.art/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
       ]
     },
     {
@@ -9361,7 +9469,8 @@
         "https://cosmonail.art/video-master-manikyura-na-sebya",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/novosti",
-        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
       ]
     },
     {
@@ -9375,7 +9484,8 @@
         "https://cosmonail.art/video-master-manikyura-na-sebya",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/novosti",
-        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
       ]
     },
     {
@@ -9389,7 +9499,8 @@
         "https://cosmonail.art/video-master-manikyura-na-sebya",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/novosti",
-        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
       ]
     },
     {
@@ -9403,7 +9514,8 @@
         "https://cosmonail.art/video-master-manikyura-na-sebya",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/novosti",
-        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
       ]
     },
     {
@@ -9417,7 +9529,8 @@
         "https://cosmonail.art/video-master-manikyura-na-sebya",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/novosti",
-        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
       ]
     },
     {
@@ -9431,7 +9544,8 @@
         "https://cosmonail.art/video-master-manikyura-na-sebya",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/novosti",
-        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
       ]
     },
     {
@@ -9445,7 +9559,8 @@
         "https://cosmonail.art/video-master-manikyura-na-sebya",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/novosti",
-        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
       ]
     },
     {
@@ -9459,7 +9574,8 @@
         "https://cosmonail.art/video-master-manikyura-na-sebya",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/novosti",
-        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
       ]
     },
     {
@@ -9473,7 +9589,8 @@
         "https://cosmonail.art/video-master-manikyura-na-sebya",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/novosti",
-        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
       ]
     },
     {
@@ -9487,7 +9604,8 @@
         "https://cosmonail.art/video-master-manikyura-na-sebya",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/novosti",
-        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
       ]
     },
     {
@@ -9501,7 +9619,8 @@
         "https://cosmonail.art/video-master-manikyura-na-sebya",
         "https://cosmonail.art/kurs-manikyura",
         "https://cosmonail.art/novosti",
-        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
       ]
     },
     {
@@ -9512,7 +9631,8 @@
         "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
         "https://cosmonail.art/novosti",
-        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
       ]
     },
     {
@@ -9523,7 +9643,8 @@
         "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
         "https://cosmonail.art/novosti",
-        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
       ]
     },
     {
@@ -9534,7 +9655,8 @@
         "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
         "https://cosmonail.art/novosti",
-        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
       ]
     },
     {
@@ -9545,7 +9667,8 @@
         "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
         "https://cosmonail.art/novosti",
-        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
       ]
     },
     {
@@ -9556,7 +9679,8 @@
         "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
         "https://cosmonail.art/novosti",
-        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
       ]
     },
     {
@@ -9567,7 +9691,8 @@
         "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
         "https://cosmonail.art/novosti",
-        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
       ]
     },
     {
@@ -9578,7 +9703,8 @@
         "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
         "https://cosmonail.art/novosti",
-        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
       ]
     },
     {
@@ -9589,7 +9715,8 @@
         "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
         "https://cosmonail.art/novosti",
-        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
       ]
     },
     {
@@ -9600,7 +9727,8 @@
         "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
         "https://cosmonail.art/novosti",
-        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
       ]
     },
     {
@@ -9611,7 +9739,8 @@
         "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
         "https://cosmonail.art/novosti",
-        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
       ]
     },
     {
@@ -9622,7 +9751,8 @@
         "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
         "https://cosmonail.art/novosti",
-        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
       ]
     },
     {
@@ -9633,7 +9763,8 @@
         "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
         "https://cosmonail.art/novosti",
-        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
       ]
     },
     {
@@ -9644,7 +9775,8 @@
         "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
         "https://cosmonail.art/novosti",
-        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
       ]
     },
     {
@@ -9655,7 +9787,8 @@
         "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
         "https://cosmonail.art/novosti",
-        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
       ]
     },
     {
@@ -9666,7 +9799,8 @@
         "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
         "https://cosmonail.art/novosti",
-        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
       ]
     },
     {
@@ -9677,7 +9811,8 @@
         "https://cosmonail.art/digest/tpost/kak-nayti-pervyh-klientov-na-manikyur",
         "https://cosmonail.art/video-kak-snimat-manikyur-dlya-portfolio",
         "https://cosmonail.art/novosti",
-        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura"
+        "https://cosmonail.art/digest/tpost/paradoks-byuti-industrii-dohod-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
       ]
     },
     {
@@ -11774,6 +11909,48 @@
       "topic": "article",
       "sources": [
         "https://cosmonail.art/digest/tpost/n81z67ith1-pochemu-gel-lak-menyaet-tsvet"
+      ]
+    },
+    {
+      "query": "На пороге 2027 год. Каким он будет и что нужно предпринять?",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
+      ]
+    },
+    {
+      "query": "как мастеру маникюра найти клиентов",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
+      ]
+    },
+    {
+      "query": "как удержать клиентов",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
+      ]
+    },
+    {
+      "query": "маникюр 2027",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
+      ]
+    },
+    {
+      "query": "продвижение мастера маникюра",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
+      ]
+    },
+    {
+      "query": "рынок маникюра",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
       ]
     },
     {
