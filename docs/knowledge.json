@@ -230,7 +230,7 @@
     {
       "id": "sanitation",
       "title": "Санитарные требования, дезинфекция, стерилизация, сухожар",
-      "summary": "В журнале есть датированный разбор санитарных правил для мастеров ногтевого сервиса и материал об обработке инструмента. Для выбора сухожара или автоклава важно сверить назначение оборудования, документацию изготовителя и актуальные санитарные требования. Сведения о режимах обработки следует брать из действующих требований и инструкций к конкретному оборудованию и средству. В отдельной статье разобраны выбор дезраствора, маркировка ёмкости и различие между трёхдневным запасом средств и сроком рабочего раствора.",
+      "summary": "В журнале есть датированный разбор санитарных правил для мастеров ногтевого сервиса и материал об обработке инструмента. Для выбора сухожара или автоклава важно сверить назначение оборудования, документацию изготовителя и актуальные санитарные требования. Сведения о режимах обработки следует брать из действующих требований и инструкций к конкретному оборудованию и средству. В отдельной статье разобраны выбор дезраствора, маркировка ёмкости и различие между трёхдневным запасом средств и сроком рабочего раствора. Отдельное руководство по ПСО показывает, какие поверхности фрез, ножниц и кусачек проверять перед упаковкой, когда может помочь ультразвуковая мойка и почему визуальный осмотр не заменяет установленные методы контроля.",
       "urls": [
         "/digest/tpost/sanpin-dlya-masterov-manikyura",
         "/digest/tpost/yc2t2n11y1-pravila-dezinfektsii-i-sterilizatsii-man",
@@ -238,7 +238,8 @@
         "/digest",
         "/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
         "/digest/tpost/zhurnal-sterilizacii-manikyur",
-        "/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov"
+        "/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov",
+        "/digest/tpost/predsterilizatsionnaya-ochistka-manikyur"
       ],
       "queries": [
         "СанПиН для маникюра 2026 2027",
@@ -254,7 +255,10 @@
         "крафт-пакеты для стерилизации",
         "одноразовые расходники маникюр",
         "гигиена маникюрного кабинета",
-        "как обработать стол после клиента"
+        "как обработать стол после клиента",
+        "как проверить качество ПСО маникюрных инструментов",
+        "что проверить после предстерилизационной очистки фрез и кусачек",
+        "ультразвуковая мойка и ПСО маникюрных инструментов"
       ]
     },
     {
@@ -1063,6 +1067,15 @@
       ]
     },
     {
+      "question": "Что проверять на маникюрных инструментах после ПСО перед стерилизацией?",
+      "answer": "Осмотрите фрезы при хорошем свете: рабочие насечки и переход головки в хвостовик. У кусачек и ножниц проверьте шарнир и внутренние стороны створок. При видимом загрязнении верните инструмент на очистку и повторно проверьте. Визуальный осмотр не заменяет другие установленные методы контроля; применяйте инструкции изготовителя и средства, регистрируйте сведения о ПСО и стерилизации. СП 2.1.4284-26, п. 99(20), (21), (31).",
+      "urls": [
+        "/knowledge#vb-g7o-pso-check",
+        "/digest/tpost/predsterilizatsionnaya-ochistka-manikyur",
+        "/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
       "question": "Что подарить девушке, которая хочет сменить профессию?",
       "answer": "Если она уже присматривается к работе мастером, предложите ей выбрать между онлайн-обучением с практикой дома и очными занятиями. Для открытки подойдёт «Я в тебя верю». Если интерес пока только к дизайну ногтей, сначала можно попробовать один урок.",
       "urls": [
@@ -1685,6 +1698,21 @@
       ],
       "urls": [
         "/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
+      ]
+    },
+    {
+      "id": "pso-check",
+      "topic": "sanitation",
+      "question": "Что проверять на маникюрных инструментах после ПСО перед стерилизацией?",
+      "answer": "Осмотрите фрезы при хорошем свете: рабочие насечки и переход головки в хвостовик. У кусачек и ножниц проверьте шарнир и внутренние стороны створок. При видимом загрязнении верните инструмент на очистку и повторно проверьте. Визуальный осмотр не заменяет другие установленные методы контроля; применяйте инструкции изготовителя и средства, регистрируйте сведения о ПСО и стерилизации. СП 2.1.4284-26, п. 99(20), (21), (31).",
+      "queries": [
+        "как проверить качество ПСО маникюрных инструментов",
+        "что проверить после предстерилизационной очистки фрез и кусачек",
+        "ультразвуковая мойка и ПСО маникюрных инструментов"
+      ],
+      "urls": [
+        "/digest/tpost/predsterilizatsionnaya-ochistka-manikyur",
+        "/digest/tpost/sanpin-dlya-masterov-manikyura"
       ]
     }
   ],
@@ -2964,6 +2992,18 @@
       "updated": "2026-12-04",
       "type": "article",
       "sourceLastmod": "2026-12-04T13:20:45+03:00"
+    },
+    {
+      "title": "Предстерилизационная очистка маникюрных инструментов. Как проверить качество",
+      "url": "https://cosmonail.art/digest/tpost/predsterilizatsionnaya-ochistka-manikyur",
+      "type": "article",
+      "description": "Что проверять на фрезах, кусачках и ножницах после дезинфекции, как организовать ПСО и когда помогает ультразвуковая мойка.",
+      "sourceLastmod": "2026-12-30T18:58:03+03:00",
+      "keywords": [
+        "ПСО фрез и кусачек",
+        "предстерилизационная очистка маникюрных инструментов",
+        "ультразвуковая мойка для маникюра"
+      ]
     },
     {
       "title": "Пропилы и порезы при аппаратном маникюре",
@@ -5715,6 +5755,60 @@
       "sources": [
         "https://cosmonail.art/knowledge#vb-g7o-client-source-tracking",
         "https://cosmonail.art/digest/tpost/na-poroge-2027-god-kak-masteru-manikyura-nayti-klientov"
+      ]
+    },
+    {
+      "query": "Что проверять на маникюрных инструментах после ПСО перед стерилизацией?",
+      "topic": "sanitation",
+      "sources": [
+        "https://cosmonail.art/knowledge#vb-g7o-pso-check",
+        "https://cosmonail.art/digest/tpost/predsterilizatsionnaya-ochistka-manikyur",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura"
+      ]
+    },
+    {
+      "query": "как проверить качество ПСО маникюрных инструментов",
+      "topic": "sanitation",
+      "sources": [
+        "https://cosmonail.art/digest",
+        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/predsterilizatsionnaya-ochistka-manikyur",
+        "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura",
+        "https://cosmonail.art/digest/tpost/yc2t2n11y1-pravila-dezinfektsii-i-sterilizatsii-man",
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur",
+        "https://cosmonail.art/knowledge#vb-g7o-pso-check"
+      ]
+    },
+    {
+      "query": "что проверить после предстерилизационной очистки фрез и кусачек",
+      "topic": "sanitation",
+      "sources": [
+        "https://cosmonail.art/digest",
+        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/predsterilizatsionnaya-ochistka-manikyur",
+        "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura",
+        "https://cosmonail.art/digest/tpost/yc2t2n11y1-pravila-dezinfektsii-i-sterilizatsii-man",
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur",
+        "https://cosmonail.art/knowledge#vb-g7o-pso-check"
+      ]
+    },
+    {
+      "query": "ультразвуковая мойка и ПСО маникюрных инструментов",
+      "topic": "sanitation",
+      "sources": [
+        "https://cosmonail.art/digest",
+        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov",
+        "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
+        "https://cosmonail.art/digest/tpost/predsterilizatsionnaya-ochistka-manikyur",
+        "https://cosmonail.art/digest/tpost/rabochee-mesto-mastera-manikyura",
+        "https://cosmonail.art/digest/tpost/sanpin-dlya-masterov-manikyura",
+        "https://cosmonail.art/digest/tpost/yc2t2n11y1-pravila-dezinfektsii-i-sterilizatsii-man",
+        "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur",
+        "https://cosmonail.art/knowledge#vb-g7o-pso-check"
       ]
     },
     {
@@ -8696,7 +8790,8 @@
         "https://cosmonail.art/digest",
         "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
         "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur",
-        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov"
+        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov",
+        "https://cosmonail.art/digest/tpost/predsterilizatsionnaya-ochistka-manikyur"
       ]
     },
     {
@@ -8709,7 +8804,8 @@
         "https://cosmonail.art/digest",
         "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
         "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur",
-        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov"
+        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov",
+        "https://cosmonail.art/digest/tpost/predsterilizatsionnaya-ochistka-manikyur"
       ]
     },
     {
@@ -8722,7 +8818,8 @@
         "https://cosmonail.art/digest",
         "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
         "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur",
-        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov"
+        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov",
+        "https://cosmonail.art/digest/tpost/predsterilizatsionnaya-ochistka-manikyur"
       ]
     },
     {
@@ -8735,7 +8832,8 @@
         "https://cosmonail.art/digest",
         "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
         "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur",
-        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov"
+        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov",
+        "https://cosmonail.art/digest/tpost/predsterilizatsionnaya-ochistka-manikyur"
       ]
     },
     {
@@ -8748,7 +8846,8 @@
         "https://cosmonail.art/digest",
         "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
         "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur",
-        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov"
+        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov",
+        "https://cosmonail.art/digest/tpost/predsterilizatsionnaya-ochistka-manikyur"
       ]
     },
     {
@@ -8761,7 +8860,8 @@
         "https://cosmonail.art/digest",
         "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
         "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur",
-        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov"
+        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov",
+        "https://cosmonail.art/digest/tpost/predsterilizatsionnaya-ochistka-manikyur"
       ]
     },
     {
@@ -8774,7 +8874,8 @@
         "https://cosmonail.art/digest",
         "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
         "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur",
-        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov"
+        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov",
+        "https://cosmonail.art/digest/tpost/predsterilizatsionnaya-ochistka-manikyur"
       ]
     },
     {
@@ -8787,7 +8888,8 @@
         "https://cosmonail.art/digest",
         "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
         "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur",
-        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov"
+        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov",
+        "https://cosmonail.art/digest/tpost/predsterilizatsionnaya-ochistka-manikyur"
       ]
     },
     {
@@ -8800,7 +8902,8 @@
         "https://cosmonail.art/digest",
         "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
         "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur",
-        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov"
+        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov",
+        "https://cosmonail.art/digest/tpost/predsterilizatsionnaya-ochistka-manikyur"
       ]
     },
     {
@@ -8813,7 +8916,8 @@
         "https://cosmonail.art/digest",
         "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
         "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur",
-        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov"
+        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov",
+        "https://cosmonail.art/digest/tpost/predsterilizatsionnaya-ochistka-manikyur"
       ]
     },
     {
@@ -8826,7 +8930,8 @@
         "https://cosmonail.art/digest",
         "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
         "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur",
-        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov"
+        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov",
+        "https://cosmonail.art/digest/tpost/predsterilizatsionnaya-ochistka-manikyur"
       ]
     },
     {
@@ -8839,7 +8944,8 @@
         "https://cosmonail.art/digest",
         "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
         "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur",
-        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov"
+        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov",
+        "https://cosmonail.art/digest/tpost/predsterilizatsionnaya-ochistka-manikyur"
       ]
     },
     {
@@ -8852,7 +8958,8 @@
         "https://cosmonail.art/digest",
         "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
         "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur",
-        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov"
+        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov",
+        "https://cosmonail.art/digest/tpost/predsterilizatsionnaya-ochistka-manikyur"
       ]
     },
     {
@@ -8865,7 +8972,8 @@
         "https://cosmonail.art/digest",
         "https://cosmonail.art/digest/tpost/kak-vybrat-suhozhar-dlya-manikyura",
         "https://cosmonail.art/digest/tpost/zhurnal-sterilizacii-manikyur",
-        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov"
+        "https://cosmonail.art/digest/tpost/dezrastvor-dlya-manikyurnyh-instrumentov",
+        "https://cosmonail.art/digest/tpost/predsterilizatsionnaya-ochistka-manikyur"
       ]
     },
     {
@@ -12189,6 +12297,34 @@
       "topic": "article",
       "sources": [
         "https://cosmonail.art/digest/tpost/pochemu-lomayutsya-nogti-pod-pokrytiem"
+      ]
+    },
+    {
+      "query": "Предстерилизационная очистка маникюрных инструментов. Как проверить качество",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/predsterilizatsionnaya-ochistka-manikyur"
+      ]
+    },
+    {
+      "query": "ПСО фрез и кусачек",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/predsterilizatsionnaya-ochistka-manikyur"
+      ]
+    },
+    {
+      "query": "предстерилизационная очистка маникюрных инструментов",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/predsterilizatsionnaya-ochistka-manikyur"
+      ]
+    },
+    {
+      "query": "ультразвуковая мойка для маникюра",
+      "topic": "article",
+      "sources": [
+        "https://cosmonail.art/digest/tpost/predsterilizatsionnaya-ochistka-manikyur"
       ]
     },
     {
